@@ -177,7 +177,7 @@ Sieć w Racławicach obsługuje **ZWiK w Miechowie Sp. z o.o.**, dlatego pytania
 | 2 | K | Straty w **% i m³/rok** osobno dla każdego systemu; sposób obliczenia; woda na cele własne i ppoż. | 45,63% dla całości, bez metody i roku | 3.1, 9.2 |
 | 3 | K | **Długość, średnica, materiał i rok budowy** każdego odcinka sieci | 83,2 km PE/PVC i 2,0 km ocynku; **brak wieku** | 2.5 |
 | 4 | K | **Rejestr awarii 2022–2026**: data, odcinek, przyczyna, czas usunięcia, liczba osób bez wody | Liczby roczne: 3, 6, 2, 3 (2023–2026); 3 rury wznoszące w 2022 r. | 3.2 |
-| 5 | K | Moc i liczba pomp w każdym obiekcie; dobór 4 agregatów; godziny pracy na zapasie paliwa | Brak agregatów i SZR | 3.4, 8.3 |
+| 5 | K | Moc i liczba pomp w każdym obiekcie; dobór 4 agregatów; godziny pracy na zapasie paliwa | Brak SZR i stałych agregatów; jeden mobilny 50 kW (C.7) | 3.4, 8.3 |
 | 6 | K | Obliczenia hydrauliczne odcinka 1,6 km: trasa, średnica, liczba odbiorców | Długość ok. 1,6 km | 8.6 |
 | 7 | K | Stan zbiorników i możliwość grawitacyjnego poboru wody bez prądu | Pojemność i materiał | 2.4, 4.3 |
 | 8 | W | **Parametry jakości**: wyniki badań 2023–2026, decyzje sanepidu z wartościami, czasem trwania i liczbą odbiorców | Rok, miejscowość i rodzaj przekroczenia | 3.3 |
@@ -197,7 +197,7 @@ Sieć w Racławicach obsługuje **ZWiK w Miechowie Sp. z o.o.**, dlatego pytania
 | 2 | K | Stan dokumentacji: PFU, prawo do nieruchomości, plan miejscowy lub decyzja lokalizacyjna | „Brak dokumentacji” | 11.1 |
 | 3 | K | Decyzje o zakresie z tabeli B.6 | Pięć modułów | 8 |
 | 4 | W | Przerwa w zasilaniu z 2025 r.: data, zasięg, liczba osób bez wody, podjęte działania | 2–3 dni; zasięg „cała gmina” niepotwierdzony | 3.2, 5.3 |
-| 5 | W | Zdarzenie w Kościejowie: data, liczba osób, sposób dowozu wody | 4–5 dni | 3.2 |
+| 5 | W | Zdarzenie w Kościejowie: potwierdzenie danych i czasu trwania | 4–5 dni według kwestionariusza; 17.04.2025 i ok. 700 osób według wyniku wyszukiwania (C.7) | 3.2 |
 | 6 | W | Liczba mieszkańców i osób przyłączonych w każdej miejscowości | 2 361 (GUS), 2 391 (ewidencja), 84% | 2.1, 2.3 |
 | 7 | W | Nazwy i adresy obiektów priorytetowych, własne źródła wody i zasilania | Kategorie i liczby osób | 4.2 |
 | 8 | W | Gminny plan zarządzania kryzysowego, analiza klimatyczna | Strategia 2022–2030 już pobrana z BIP; pozostałych plików brak | 5 |
@@ -231,15 +231,29 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 | W | Strategia wymienia ŚDS w Kościejowie, ale żadnego domu pomocy społecznej | **Gmina:** jaka placówka kryje się pod „Domy opieki / DPS – 69 osób”? |
 | Ś | Długość sieci: 85,0 km (s. 9) i 83,27 km (s. 81); ZWiK: 85,2 km | Przyjęto 85,2 km. |
 
-## C.7. Skutek doprecyzowania metody oceny ryzyka
+## C.7. Ustalenia z prac nad rozdziałem 5 (29.12.2026)
+
+| Waga | Ustalenie | Skutek lub pytanie |
+|---|---|---|
+| K | Gmina kupiła w 2025 r. mobilny agregat FD 65F-Q, 50 kW, za 104 550 zł z Programu Ochrony Ludności i Obrony Cywilnej (Raport o stanie gminy za 2025 r., s. 34). W kwestionariuszu na pytanie o agregaty mobilne odpowiedziano „nie”. | Sprzeczność widoczna dla oceniających, bo raport jest publiczny. **Gmina:** do czego służy agregat, kiedy go dostarczono, czy zasili pompy? Zakup 4 kolejnych trzeba uzasadnić bilansem mocy. |
+| K | Z tego samego programu sfinansowano cysternę 5 m³ (s. 32) | Wykazać brak podwójnego finansowania i uzupełniający charakter nowych zakupów. |
+| K | Wyszukiwarka streszcza komunikat wojewody: 17.04.2025 bez wody ok. 700 osób w Głupczowie, Kościejowie i Górce Kościejowskiej. Strony nie udało się otworzyć. | W dokumencie oznaczono „do potwierdzenia”. Otworzyć: malopolska.uw.gov.pl/PressArticlePage.aspx?id=17183. |
+| W | Komunikat ZWiK zapowiadał prace na sieci 14.04.2025 (Dosłońce, Klonów, Racławice). Kwestionariusz wiąże zapowietrzenie z montażem zasuwy w Dosłońcu. | Prawdopodobnie to samo zdarzenie. **ZWiK:** potwierdzić związek i czas trwania. |
+| W | Część Gór Miechowskich zasila ujęcie Kalina Lisiniec (komunikat ZWiK z 10.08.2026) | Częściowo wyjaśnia 5 systemów przy 3 ujęciach (C.2, nr 5). |
+| W | Komunikaty z 2025 r. wskazują 3 nieplanowane zdarzenia, a rejestr operatora 2 awarie | **ZWiK:** co zalicza się do awarii? |
+| W | Projekcji klimatycznych nie pobrano: portal IOŚ-PIB ma nieprawidłowy certyfikat | Uzupełnić rozdz. 5.1 ręcznie z portalu lub z analizy klimatycznej gminy. |
+| Ś | Dane o ataku (6 godzin, ok. 2,5 tys. osób) pochodzą z omówienia raportu CERT Polska w CyberDefence24 | Przed złożeniem dokumentu sprawdzić w raporcie. |
+
+## C.8. Skutek doprecyzowania metody oceny ryzyka
 
 Rozdział 6.1 ma teraz mierzalne progi, których v6 nie miała. Oceny z v6 trzeba w rozdziale 6.2 przeliczyć:
 
 - **Brak zasilania.** v6 przyjęła P = 4. Udokumentowano jedno zdarzenie (2025 r.), co odpowiada P = 3. Wynik spada ze 100 do **75**, z klasy krytycznej do wysokiej.
-- **Zasada ostrożności** (C = 5 i W = 5) utrzymuje dla tego zdarzenia pierwszą kolejność działań. Obejmuje też sabotaż i konflikt zbrojny (R = 50).
+- **Wpływ agregatu.** Jeśli mobilny agregat może zasilić ujęcie, podatność spada z W = 5 do W = 4, a wynik do **60**. Przestaje wtedy działać zasada ostrożności. Pierwszeństwo można uzasadnić tym, że jeden agregat nie obsłuży trzech systemów, albo rozszerzyć zasadę na W ≥ 4.
+- **Zasada ostrożności** (C = 5 i W = 5) bez agregatu utrzymuje dla tego zdarzenia pierwszą kolejność działań. Obejmuje też sabotaż i konflikt zbrojny (R = 50).
 - **Rejestr przerw w zasilaniu** z ZWiK lub od operatora energetycznego może uzasadnić P = 4, jeśli takie przerwy zdarzają się co najmniej raz w roku.
 
-## C.8. Kolejność prac
+## C.9. Kolejność prac
 
 Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 
@@ -247,7 +261,7 @@ Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 |---|---|---|
 | 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
 | 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
-| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 4.1 i 6.1: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
+| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 4.1, 5 i 6.1: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
 | 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
 | 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
 | 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |

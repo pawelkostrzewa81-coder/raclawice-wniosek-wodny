@@ -1,6 +1,6 @@
 ---
 title: "Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice"
-subtitle: "Wersja robocza – rozdziały 1, 2.1, 4.1 i 6.1"
+subtitle: "Wersja robocza – rozdziały 1, 2.1, 4.1, 5 i 6.1"
 date: "Grudzień 2026 r."
 lang: pl
 ---
@@ -9,7 +9,7 @@ lang: pl
 
 ## 1.1. Cel i zakres opracowania
 
-Woda pitna jest w Gminie Racławice dobrem, którego dostawa zależy od kilku obiektów, jednej sieci energetycznej i 85,2 km rurociągów. W 2025 r. po wichurze zabrakło prądu na 2–3 dni, a ujęcia i hydrofornie nie miały żadnego zasilania rezerwowego. W latach 2025–2026 na terenie gminy trzykrotnie stwierdzono nieprawidłową jakość wody. Z sieci ubywa 45,63% wtłoczonej wody.
+Woda pitna jest w Gminie Racławice dobrem, którego dostawa zależy od kilku obiektów, jednej sieci energetycznej i 85,2 km rurociągów. W 2025 r. po wichurze zabrakło prądu na 2–3 dni, a ujęcia i hydrofornie nie miały własnego zasilania rezerwowego. W latach 2025–2026 na terenie gminy trzykrotnie stwierdzono nieprawidłową jakość wody. Z sieci ubywa 45,63% wtłoczonej wody.
 
 Celem opracowania jest ustalenie, co zagraża dostawom wody, jak poważne są te zagrożenia i jakich działań potrzebuje gmina, aby woda docierała do mieszkańców także w sytuacji kryzysowej. Dokument:
 
@@ -70,6 +70,9 @@ Podstawą merytoryczną są norma PN-EN 15975-2 (zarządzanie ryzykiem w zaopatr
 | Źródło | Zakres wykorzystania |
 |---|---|
 | Dane Gminy Racławice i ZWiK w Miechowie (kwestionariusz, 2026 r.) | Odbiorcy, sprzedaż, straty, awarie, ujęcia, zbiorniki, zasilanie, sprzęt |
+| Komunikaty i sprawozdania z badań wody publikowane przez ZWiK w Miechowie (2025–2026) | Zakłócenia dostaw, jakość wody |
+| Raport o stanie Gminy Racławice za 2025 r. | Sprzęt ochrony ludności, w tym agregat i cysterna |
+| Raport CERT Polska za 2025 r. (na podstawie omówienia w serwisie CyberDefence24) | Ataki na systemy sterowania wodociągów |
 | Bank Danych Lokalnych GUS | Liczba ludności, stopień zwodociągowania |
 | Strategia Rozwoju Gminy Racławice na lata 2022–2030 | Położenie, użytkowanie gruntów, demografia, susza, cele rozwoju |
 | Decyzja Dyrektora RZGW w Krakowie z 1 kwietnia 2026 r. zatwierdzająca taryfę | Zasady świadczenia usług i status operatora |
@@ -211,6 +214,231 @@ Uczniów, pacjentów i pracowników miejscowych placówek nie doliczono osobno. 
 Celem gminy powinna być zdolność dostarczenia wody na **poziomie niezbędnym: co najmniej 35,42 m³ na dobę przez 3 doby**, z rezerwą do 43,67 m³ na dobę na wypadek przyjęcia ewakuowanych. Wartości te są punktem odniesienia dla oceny scenariuszy kryzysowych (rozdz. 4.3) i efektów działań (rozdz. 9.1).
 
 Poziom minimalny obejmuje także potrzeby zwierząt gospodarskich, lecz wskaźnik 7,5 dm³ odnosi się do liczby ludności. W gminie rolniczej rzeczywiste potrzeby hodowli mogą być większe i wymagają osobnego ustalenia na podstawie pogłowia.
+
+# 5. Identyfikacja zagrożeń
+
+Rozdział odpowiada na trzy pytania: co może przerwać lub pogorszyć dostawy wody, jakie są na to dowody i jak gmina jest dziś zabezpieczona. Ocena punktowa ryzyka znajduje się w rozdziale 6.2.
+
+Każdemu zagrożeniu przypisano stopień udokumentowania:
+
+- **stwierdzone** – wystąpiło w gminie i jest potwierdzone danymi gminy, operatora lub służb sanitarnych,
+- **rozpoznane** – wynika z dokumentów planistycznych albo z cech systemu, lecz nie odnotowano go w zebranych danych,
+- **możliwe** – występuje w kraju lub regionie, brak danych lokalnych.
+
+## 5.1. Zagrożenia naturalne i klimatyczne
+
+### Susza
+
+Według Strategii Rozwoju Gminy gmina jest **silnie** zagrożona suszą hydrologiczną i **umiarkowanie** suszą hydrogeologiczną (s. 68). Ta druga dotyczy wód podziemnych, z których korzystają wszystkie trzy ujęcia. Suszę rolniczą Strategia zalicza do największych lokalnych problemów klimatycznych (s. 39).
+
+Obie jednolite części wód podziemnych w granicach gminy są w stanie dobrym (s. 66), a zatwierdzone zasoby ujęć wynoszą 149,5 m³/h. Zagrożeniem nie jest więc dziś brak zasobów, lecz ich niepotrzebne zużycie i większy pobór w okresach suszy. Przy stratach 45,63% **blisko połowa wody wtłoczonej do sieci nie trafia do odbiorców**. Susza uderza też w około 378 mieszkańców spoza sieci, jeśli korzystają z płytkich studni. Liczbę i stan tych studni trzeba ustalić.
+
+### Upał
+
+Upał zwiększa rozbiór wody, a jednocześnie obciąża sieć energetyczną, od której zależy praca pomp. Wyższa temperatura wody w rurach sprzyja rozwojowi drobnoustrojów. Ma to znaczenie w sieci o długości 85,2 km i niewielkim rozbiorze, w której woda płynie wolno i długo pozostaje w rurach.
+
+### Silny wiatr
+
+To najlepiej poznane w gminie zagrożenie pogodowe. W 2025 r. po wichurze zabrakło prądu na 2–3 dni. Wiatr nie uszkadza wodociągu bezpośrednio, lecz zrywa linie napowietrzne i zatrzymuje pompy (rozdz. 5.3). Powalone drzewa mogą dodatkowo utrudnić dojazd do ujęć i dowóz wody.
+
+### Intensywne opady, spływ i powódź
+
+Strategia stwierdza, że dla rzek w granicach gminy zagrożenie powodziowe nie występuje (s. 64). Powodzi rzecznej nie uznano więc za zagrożenie dla ujęć. Odrębnym zjawiskiem są krótkie, gwałtowne opady. Na stromych stokach i w wąwozach lessowych powodują spływ wody z pól, erozję i lokalne podtopienia. Mogą odsłonić rurociąg, zalać komorę lub studnię i wprowadzić do niej zanieczyszczenia. Położenie każdego obiektu względem dróg spływu należy sprawdzić w terenie.
+
+### Mróz
+
+Średnia temperatura stycznia podana w Strategii wynosi –7,2°C (s. 12). W badaniu sześciu wodociągów wiejskich zamarznięcie odpowiadało za 5% ze 115 zdarzeń. Najbardziej narażone są płytko ułożone przyłącza oraz armatura i hydranty. Mróz wydłuża też usuwanie awarii i utrudnia rozdział wody z cysterny.
+
+### Zmiana klimatu
+
+Strategia uznaje skutki zmiany klimatu za już widoczne, a adaptację za priorytet. Dla dostaw wody oznacza to równoczesny nacisk na trzy elementy: zasoby (susza), zasilanie (wiatr i upał) oraz jakość wody (opady nawalne i wysoka temperatura).
+
+> **[DO UZUPEŁNIENIA]** Projekcje liczbowe dla powiatu miechowskiego: liczba dni upalnych, opady powyżej 20 mm na dobę, długość okresów bezopadowych. Źródło: portal Klimada 2.0 Instytutu Ochrony Środowiska – PIB.
+
+## 5.2. Zagrożenia techniczne i jakościowe
+
+### Awarie sieci i ujęć
+
+Operator odnotował 14 awarii: 3 w 2023 r., 6 w 2024 r., 2 w 2025 r. i 3 w 2026 r. To około 0,04 awarii na kilometr rocznie, czyli mało w porównaniu ze skalą stosowaną w literaturze (niska awaryjność: do 0,1). **Problemem nie jest liczba awarii, lecz ich zasięg i powtarzanie się w tych samych miejscach.**
+
+**Tabela 5.1. Nieplanowane zakłócenia dostaw w latach 2025–2026**
+
+| Data | Zdarzenie | Obszar |
+|---|---|---|
+| 14.03.2025 | Awaria sieci | Dosłońce, część Klonowa, północna strona Racławic |
+| kwiecień 2025 | Zapowietrzenie sieci po montażu zasuwy przy zbiornikach w Dosłońcu | Kościejów; według doniesień także Głupczów i Górka Kościejowska, łącznie ok. 700 osób **[do potwierdzenia]** |
+| 7.05.2025 | Awaria zasuwy przyłączeniowej | Dosłońce (część) |
+| 5.03.2026 | Awaria sieci | Dosłońce, Klonów i Racławice (strony północne); możliwe spadki ciśnienia w Miroszowie, Kościejowie i Górce Kościejowskiej |
+| 1.04.2026 | Awaria zasuwy | Janowiczki, jeden budynek w Racławicach |
+| 10–11.08.2026 | Awaria ujęcia Kalina Lisiniec, położonego poza gminą | Góry Miechowskie (część) |
+
+*Źródło: komunikaty i kwestionariusz ZWiK w Miechowie. Zestawienie obejmuje zdarzenia ogłoszone publicznie, dlatego nie musi pokrywać się z rejestrem awarii operatora.*
+
+Z zestawienia wynikają trzy wnioski:
+
+1. **Dosłońce są węzłem krytycznym.** Trzy z sześciu zdarzeń dotknęły Dosłońce, a czwarte zaczęło się przy tamtejszych zbiornikach. Awaria w tym miejscu przerywa dostawy lub obniża ciśnienie w kilku miejscowościach naraz.
+2. **Zawodzi armatura.** Trzy z sześciu zdarzeń wiązały się z zasuwami, w tym jedno z ich wymianą. Prace na sieci bez możliwości zasilania z drugiej strony same stają się źródłem zagrożenia.
+3. **Brakuje połączeń zapasowych.** Mieszkańcy odcięci od podstawowego kierunku zasilania zależą od cysterny i wody w opakowaniach.
+
+W 2022 r. wystąpiły ponadto trzy awarie rur wznoszących w studniach. Taka awaria unieruchamia pompę, a jej usunięcie wymaga wyciągnięcia urządzenia ze studni.
+
+### Straty wody
+
+Straty sięgają 45,63%, czyli około 76 500 m³ rocznie przy sprzedaży 91 146 m³. Nieszczelność jest zagrożeniem z trzech powodów: pochłania rezerwę potrzebną w kryzysie, zwiększa pobór wody i zużycie energii, a przy spadku ciśnienia umożliwia zasysanie zanieczyszczeń do rur. Bez pomiaru strefowego nie wiadomo, gdzie woda ucieka. Szczególnej uwagi wymaga 2 km sieci z rur stalowych ocynkowanych w Górach Miechowskich, podatnych na korozję.
+
+### Jakość wody
+
+W ciągu dwóch lat nieprawidłowości stwierdzono **we wszystkich trzech systemach**: mikrobiologiczne w Racławicach (2025 r.) i Dziemięrzycach (2026 r.) oraz związane z chloraminami w Górach Miechowskich (2026 r.).
+
+Nie był to stan trwały. Próbki z sieci Racławice i Dziemięrzyce pobrane w lutym i marcu 2026 r. nie zawierały bakterii *Escherichia coli* ani bakterii grupy coli. Wyniki pokazują jednak, że jakość może się pogorszyć w każdym systemie, a okresowe badania wykrywają to dopiero po fakcie. Między poborem próbki a wynikiem mijały 3 dni przy badaniu podstawowym. Ciągłego pomiaru jakości wody nie ma.
+
+### Skażenie zasobu
+
+Gmina nie ma zbiorczej kanalizacji. Ścieki trafiają do 225 zbiorników bezodpływowych i 421 przydomowych oczyszczalni, a Strategia wskazuje, że bywają wykorzystywane rolniczo lub odprowadzane do gruntu bez oczyszczenia (s. 9). Użytki rolne zajmują 75,1% powierzchni, co oznacza dodatkowy dopływ nawozów i środków ochrony roślin.
+
+Obecnie nie widać tego w wodzie: w marcu 2026 r. stężenie azotanów w hydroforni w Dosłońcu wynosiło 14,4 mg/l przy wartości dopuszczalnej 50 mg/l. To dobry punkt wyjścia do ochrony zasobu. Dla ujęć w Racławicach i Dziemięrzycach brakuje informacji o strefach ochronnych. Źródłem nagłego skażenia może być też wypadek pojazdu z substancją niebezpieczną, zwłaszcza na drodze wojewódzkiej nr 783.
+
+### Pożary
+
+Sieć wodociągowa służy także do gaszenia pożarów. Przerwa w dostawie wody oznacza więc jednocześnie osłabienie ochrony przeciwpożarowej, a duży pobór z hydrantów może obniżyć ciśnienie u odbiorców. Gmina wskazała potrzebę wymiany hydrantów. Pożar może też zniszczyć rozdzielnię elektryczną hydroforni, dla której nie ma rezerwy.
+
+### Katastrofy budowlane
+
+Najpoważniejszym zdarzeniem tego rodzaju byłoby uszkodzenie zbiorników: żelbetowych 2 × 300 m³ w systemie Racławice lub stalowych 2 × 50 m³ w Dziemięrzycach. Podział na dwie komory ogranicza skutki, jeśli można je odciąć niezależnie. Zbiorniki w systemie Racławice mieszczą 86% całej retencji gminy, więc ich utrata pozbawiłaby ją niemal całego zapasu. Gmina wskazała potrzebę modernizacji zbiorników; ich stan trzeba potwierdzić przeglądem technicznym.
+
+## 5.3. Zagrożenia energetyczne i paliwowe
+
+### Przerwa w dostawie prądu
+
+Wodę podają elektryczne pompy głębinowe i zestawy hydroforowe. Bez prądu ustaje wydobycie, a tam, gdzie ciśnienie wytwarza hydrofornia, także rozprowadzanie wody. Jedyną rezerwą są wtedy zbiorniki o łącznej pojemności 700 m³.
+
+**Tabela 5.2. Na jak długo wystarczą pełne zbiorniki (700 m³)**
+
+| Założenie | Pobór na dobę | Czas |
+|---|---|---|
+| Sprzedaż powiększona o straty | ok. 459 m³ | ok. 1,5 doby |
+| Średni pobór ujęć podany przez operatora | ok. 1 287 m³ | ok. 13 godzin |
+| Przerwa z 2025 r. | – | 2–3 doby |
+
+*Obliczenie własne. Rozbieżność między dwiema wartościami poboru wymaga wyjaśnienia przez operatora.*
+
+**W obu wariantach zapas nie wystarcza na przerwę taką jak w 2025 r.** Założono przy tym pełne zbiorniki i możliwość rozprowadzenia całej wody, więc wynik jest optymistyczny. System Góry Miechowskie nie ma wykazanej retencji i może stracić wodę od razu.
+
+### Obecne zabezpieczenie
+
+W 2025 r. gmina kupiła mobilny agregat prądotwórczy o mocy 50 kW z zestawem przyłączeniowym. Przy pełnym obciążeniu pracuje on co najmniej 12 godzin bez tankowania. To istotna poprawa, ale zabezpieczenie nadal jest częściowe:
+
+- jeden agregat nie zasili równocześnie trzech oddalonych od siebie systemów,
+- żadne ujęcie ani hydrofornia nie ma stałego agregatu ani automatycznego przełączania zasilania (SZR),
+- według kwestionariusza na obiektach nie ma gniazd do podłączenia agregatu,
+- nie potwierdzono, czy moc 50 kW wystarcza do rozruchu pomp ani czy agregat jest przeznaczony dla wodociągu.
+
+### Krótkie zakłócenia i skoki napięcia
+
+Częste, krótkie zaniki napięcia także szkodzą: zatrzymują pompy, wywołują uderzenia hydrauliczne i zużywają silniki. Bez zdalnego nadzoru operator może dowiedzieć się o zatrzymaniu pompy dopiero od odbiorców.
+
+### Brak paliwa
+
+Agregat przenosi zależność z prądu na olej napędowy. Przy pracy ciągłej wymaga tankowania co najmniej dwa razy na dobę. W czasie rozległej awarii stacje paliw mogą nie działać, a paliwa potrzebują też cysterna, ciągnik i wozy OSP. Trzydniowa praca wymaga więc zapasu zgromadzonego wcześniej.
+
+## 5.4. Zagrożenia cyfrowe i telekomunikacyjne
+
+### Dziś: brak informacji
+
+Na obiektach nie ma systemu nadzoru (SCADA), telemetrii ani cyfrowej mapy sieci. Ogranicza to możliwość zdalnego ataku na sterowanie, ale tworzy inne zagrożenie: **operator nie widzi na bieżąco, co dzieje się w systemie**. Awaria, wyciek lub opróżnianie zbiornika mogą trwać niezauważone, a w kryzysie nie da się ustalić, na ile godzin wystarczy wody.
+
+### Jutro: ataki na sterowanie
+
+Wprowadzenie zdalnego sterowania usunie tę lukę, lecz otworzy nową. Zagrożenie jest realne. CERT Polska opisał w raporcie za 2025 r. atak na stację uzdatniania wody, w którym zmieniono ustawienia pomp. Opróżniono w ten sposób zbiornik i na około 6 godzin pozbawiono wody około 2,5 tys. mieszkańców, czyli liczbę zbliżoną do ludności całej Gminy Racławice. Do włamań dochodziło przez panele sterowania dostępne z internetu i chronione prostymi hasłami.
+
+Mały wodociąg nie jest więc chroniony przez swoją skalę. Zabezpieczenia trzeba zaprojektować razem z systemem, a nie dodawać później:
+
+- sieć sterowania oddzielona od internetu i sieci biurowej,
+- dostęp zdalny wyłącznie szyfrowany, z wieloskładnikowym uwierzytelnianiem,
+- rejestr zdarzeń, kopie zapasowe i procedura zgłaszania incydentów,
+- możliwość przejścia na sterowanie ręczne w każdym obiekcie.
+
+Procedur wynikających z dyrektywy NIS2 dotąd nie wdrożono. Znowelizowana ustawa o krajowym systemie cyberbezpieczeństwa obejmuje sektor zaopatrzenia w wodę. Zakres obowiązków zależy od statusu podmiotu, dlatego ZWiK i gmina powinny go formalnie ustalić.
+
+### Utrata łączności
+
+Awaria telefonii komórkowej, częsta przy długim braku prądu, utrudnia przyjmowanie zgłoszeń, wzywanie ekip i informowanie mieszkańców. Dotknie też telemetrii opartej na sieci komórkowej. Potrzebne są łączność zapasowa i sposób powiadamiania bez telefonu, na przykład przez sołtysów i jednostki OSP.
+
+## 5.5. Zagrożenia celowe i militarne
+
+Brak danych o takich zdarzeniach w gminie. Uwzględniono je, ponieważ wymaga tego § 5 rozporządzenia MSWiA, a ich skutki mogłyby objąć wszystkich odbiorców.
+
+**Tabela 5.3. Zagrożenia celowe i militarne a dostawy wody**
+
+| Zagrożenie | Możliwy przebieg | Skutek dla dostaw |
+|---|---|---|
+| Sabotaż i wandalizm | Włamanie do ujęcia, uszkodzenie pompy lub rozdzielni | Zatrzymanie jednego systemu |
+| Terroryzm | Celowe skażenie zbiornika lub studni | Wyłączenie wody do czasu badań i płukania sieci |
+| Działania hybrydowe | Jednoczesny atak na energetykę, łączność i systemy sterowania; dezinformacja o skażeniu wody | Przerwa w kilku systemach, panika i gwałtowny pobór wody |
+| Konflikt zbrojny i wojna | Zniszczenie obiektów lub sieci energetycznej, brak części, paliwa i pracowników | Długotrwała praca bez zewnętrznego wsparcia |
+| Masowa migracja | Przyjęcie osób ewakuowanych | Wzrost potrzeb do 43,67 m³ na dobę (tabela 4.3) |
+
+Obiekty wodociągowe działają bez stałej obsługi i stoją w rozproszeniu, a zdalnego nadzoru nie ma. Wtargnięcie może więc pozostać niezauważone. Stan ogrodzeń, zamknięć i oświetlenia trzeba ustalić podczas przeglądu. Szczegółowych informacji o słabych punktach zabezpieczeń nie należy publikować.
+
+Dezinformacja nie wymaga dostępu do obiektów. Fałszywa wiadomość o skażeniu może w ciągu godzin opróżnić sklepy i zbiorniki. Ochroną jest szybki, wiarygodny komunikat z jednego, znanego mieszkańcom źródła.
+
+## 5.6. Pozostałe zagrożenia
+
+### Zagrożenia z obszarów sąsiednich
+
+Bezpieczeństwo dostaw zależy też od obiektów poza granicami gminy:
+
+- **Ujęcie Kalina Lisiniec.** Zasila część Gór Miechowskich. Jego awaria w sierpniu 2026 r. pozbawiła tych mieszkańców wody, choć ujęcia na terenie gminy działały.
+- **Wspólny operator.** ZWiK w Miechowie obsługuje także inne gminy. Przy rozległym zdarzeniu jego ekipy, beczkowóz i paczkowarka będą potrzebne w wielu miejscach naraz.
+- **Sieć energetyczna.** Awaria poza gminą może odciąć prąd na jej terenie.
+- **Zasób wód podziemnych.** Zanieczyszczenie lub nadmierny pobór w gminach sąsiednich może wpłynąć na wspólny zbiornik wód.
+
+### Epidemie
+
+Epidemia ogranicza dostępność pracowników obsługujących sieć i strażaków OSP. Zarazem zwiększa znaczenie wody dla higieny i pracy ośrodka zdrowia. Odrębnym ryzykiem jest choroba przenoszona przez wodę po skażeniu mikrobiologicznym. Przy jednym systemie zasilającym kilka miejscowości objęłaby wielu odbiorców jednocześnie. Choroby zwierząt gospodarskich mogą dodatkowo zwiększyć zapotrzebowanie na wodę do dezynfekcji.
+
+### Utrudniony dojazd i wydarzenia masowe
+
+Śnieżyca, gołoledź lub osunięcie skarpy mogą odciąć drogę do ujęcia albo uniemożliwić dowóz wody. Dotyczy to zwłaszcza miejscowości z jednym dogodnym dojazdem. Na terenie gminy znajduje się pole bitwy racławickiej, uznane za Pomnik Historii. Liczba odwiedzających nie została ustalona; przy dużych uroczystościach należy ją doliczać do potrzeb wodnych.
+
+### Zależność od niewielu osób i dostawców
+
+Bez cyfrowej mapy sieci wiedza o położeniu zasuw i rurociągów pozostaje w dokumentacji papierowej i pamięci pracowników. Jej utrata wydłużyłaby każdą awarię. Podobnie działa brak pomp i armatury na miejscu, gdy zawiedzie dostawca.
+
+## 5.7. Zagrożenia łączne i podsumowanie
+
+Najgroźniejsze są zdarzenia, które wywołują się wzajemnie. Przykładowy przebieg:
+
+1. Wichura zrywa linie energetyczne i pompy stają.
+2. Po czasie od kilkunastu godzin do półtorej doby zaczyna brakować wody w zbiornikach, a ciśnienie w sieci spada.
+3. Przez nieszczelności do rur dostają się zanieczyszczenia.
+4. Po powrocie prądu woda płynie, ale nie nadaje się do picia do czasu płukania i badań.
+5. Jedna cysterna 5 m³ musi obsłużyć całą gminę, a potrzeba 35,42 m³ na dobę.
+
+Pierwszy etap wystąpił w 2025 r. Pozostałe są rozpoznanym, realnym następstwem. Dlatego zasilanie, szczelność sieci, nadzór i dystrybucję wody poza siecią należy traktować jako jeden system zabezpieczeń.
+
+**Tabela 5.4. Zestawienie zagrożeń**
+
+| Zagrożenie | Udokumentowanie | Najbardziej narażone elementy | Obecne zabezpieczenie |
+|---|---|---|---|
+| Brak zasilania, silny wiatr | Stwierdzone | Ujęcia, hydrofornie | Jeden mobilny agregat 50 kW, 700 m³ w zbiornikach |
+| Awarie sieci i armatury | Stwierdzone | Dosłońce i miejscowości zasilane przez ten węzeł | Ekipy ZWiK, cysterna |
+| Awaria ujęcia lub rury wznoszącej | Stwierdzone | Studnie, Góry Miechowskie | Naprawa doraźna |
+| Straty wody | Stwierdzone | Cała sieć, rury ocynkowane | Brak pomiaru strefowego |
+| Pogorszenie jakości wody | Stwierdzone | Wszystkie trzy systemy | Badania okresowe, dezynfekcja |
+| Susza i upał | Rozpoznane | Zasoby, mieszkańcy spoza sieci | Wydajność ujęć |
+| Opady nawalne i spływ | Rozpoznane | Studnie, komory, rurociągi na stokach | Do ustalenia w terenie |
+| Skażenie zasobu | Rozpoznane | Ujęcia w Racławicach i Dziemięrzycach | Badania okresowe; brak danych o strefach ochronnych |
+| Brak bieżącej informacji o systemie | Rozpoznane | Wszystkie obiekty | Brak |
+| Uszkodzenie zbiorników, pożar | Rozpoznane | Zbiorniki, rozdzielnie, hydranty | Dwie komory w każdym zespole, OSP |
+| Zagrożenia z obszarów sąsiednich | Stwierdzone | Góry Miechowskie | Beczkowóz i woda paczkowana ZWiK |
+| Brak paliwa lub łączności | Możliwe | Agregat, transport wody, powiadamianie | Brak potwierdzonego zapasu |
+| Cyberatak | Możliwe, wzrośnie po wdrożeniu sterowania | Przyszły system nadzoru | Brak zdalnego sterowania, brak procedur |
+| Sabotaż, działania hybrydowe, konflikt | Możliwe | Obiekty bez stałej obsługi | Do ustalenia podczas przeglądu |
+| Epidemia, brak pracowników | Możliwe | Obsługa sieci, OSP | Do ustalenia |
+| Masowa migracja | Możliwe | Zdolność dostaw | 550 miejsc w remizach, jedna cysterna |
+
+Zestawienie jest podstawą oceny ryzyka w rozdziale 6.2. Po udostępnieniu gminnego planu zarządzania kryzysowego należy sprawdzić, czy obejmuje ono wszystkie ujęte w nim zagrożenia.
 
 # 6. Ocena ryzyka
 
