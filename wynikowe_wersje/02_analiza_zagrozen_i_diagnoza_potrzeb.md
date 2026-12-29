@@ -1,6 +1,6 @@
 ---
 title: "Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice"
-subtitle: "Wersja robocza – rozdziały 1–10 (bez 6.3)"
+subtitle: "Wersja robocza – rozdziały 1–11, bez streszczenia"
 date: "Grudzień 2026 r."
 lang: pl
 ---
@@ -52,7 +52,7 @@ Zaopatrzenie w wodę jest zadaniem własnym gminy. Przepisy z ostatnich lat rozs
 | Infrastruktura i jej stan, z uwzględnieniem ochrony zabytków | 2.2–2.5, 3, 10 |
 | Zagrożenia z obszarów sąsiednich | 5.6 |
 | Liczba i skala zdarzeń | 3.2 |
-| Sposób oceny zagrożeń oraz ryzyko ich wystąpienia | 6.1, 6.2 |
+| Sposób oceny zagrożeń oraz ryzyko ich wystąpienia | 6.1–6.3 |
 | Susza, upał, silny wiatr | 5.1 |
 | Zakłócenia energetyczne, paliwowe i telekomunikacyjne | 5.3, 5.4 |
 | Skażenia, epidemie, pożary i katastrofy budowlane | 5.2, 5.6 |
@@ -930,6 +930,51 @@ Zdalny nadzór warto wdrażać równolegle z działaniami pierwszej kolejności.
 
 Po uzyskaniu brakujących danych oceny należy przeliczyć tą samą metodą. Ryzyko po wykonaniu działań przedstawi rozdział 9.3.
 
+## 6.3. Punkty krytyczne systemu
+
+Ocena z rozdziału 6.2 pokazuje, co może się wydarzyć. Ten punkt wskazuje miejsca, w których jedno zdarzenie odcina najwięcej mieszkańców.
+
+### Macierz zagrożeń
+
+**Tabela 6.8. Zagrożenia według prawdopodobieństwa i skutków**
+
+| Ocena P | C = 2 (małe) | C = 3 (średnie) | C = 4 (duże) | C = 5 (katastrofalne) |
+|---|---|---|---|---|
+| P = 5 | – | Brak bieżącej informacji | **Straty wody** | – |
+| P = 4 | Zwykłe awarie sieci | – | Pogorszenie jakości wody | – |
+| P = 3 | – | Susza i upał; obszary sąsiednie | Długotrwała awaria sieci; awaria ujęcia; opady nawalne | **Brak zasilania** |
+| P = 2 | Cyberatak; masowa migracja | Epidemia | Brak paliwa lub łączności | **Sabotaż i konflikt**; skażenie zasobu; uszkodzenie zbiorników |
+
+*Oceny P i C z tabeli 6.5. Pogrubiono zagrożenia wymagające działania w pierwszej kolejności (tabela 6.7). Żadne zagrożenie nie uzyskało oceny 1.*
+
+W prawej części tabeli znajdują się zdarzenia rzadkie, lecz o najcięższych skutkach. Wszystkie dotyczą pojedynczych obiektów albo wspólnego dla nich zasilania.
+
+### Najważniejsze punkty
+
+Punkt uznano za krytyczny, jeśli jego utrata pozbawia wody co najmniej jedną miejscowość lub uniemożliwia dowóz wody, a rozwiązania zastępczego brakuje albo jest niepewne.
+
+**Tabela 6.9. Punkty krytyczne**
+
+| Punkt | Dlaczego jest krytyczny | Skutek utraty | Obecna rezerwa |
+|---|---|---|---|
+| Zasilanie elektryczne ujęć i hydroforni | Jedna przyczyna zatrzymuje trzy systemy naraz | Brak wody w całej gminie po wyczerpaniu zapasu | Agregat mobilny, przydatność niepotwierdzona |
+| Zbiorniki i hydrofornia w Dosłońcu | 86% zapasu wody gminy, węzeł dla kilku miejscowości | Brak wody lub ciśnienia w systemie Racławice | Dwie komory; brak drugiego kierunku zasilania |
+| Ujęcie Racławice | Około 60% poboru wody w gminie według danych operatora | System działa tylko do opróżnienia zbiorników | Brak połączenia z innym systemem |
+| Ujęcie i hydrofornia Dziemięrzyce | Około 39% poboru, najdłuższa sieć | Woda kończy się po około 5–14 godzinach | 100 m³ w dwóch zbiornikach |
+| Ujęcie Góry Miechowskie | Nie wykazano zbiornika | Woda może przestać płynąć od razu | Nie wykazano |
+| Ujęcie Kalina Lisiniec | Leży poza gminą, poza jej bezpośrednią kontrolą | Brak wody w części Gór Miechowskich | Beczkowóz i woda pakowana operatora |
+| Zasuwy w rejonie Dosłońca | Trzy z sześciu zakłóceń w gminie wiązały się z zasuwami | Trzeba wyłączyć większy obszar | Nie wykazano |
+| Cysterna gminy | Jedyna; potrzebuje sprawnego ciągnika i kierowcy | Przerwany dowóz wody | Beczkowóz operatora, wspólny dla kilku gmin |
+
+### Wnioski
+
+1. **Zasilanie jest wspólną przyczyną.** Awarie pojedynczych ujęć są od siebie niezależne, a brak prądu zatrzymuje je jednocześnie. Dlatego zasilanie rezerwowe musi obejmować wszystkie trzy systemy.
+2. **Dosłońce skupia najwięcej zagrożeń.** To tutaj warto najpierw sprawdzić zasuwy, zapewnić drugi kierunek zasilania, ochronę obiektu i zdalny nadzór.
+3. **Najmniejsze systemy mają najmniej czasu.** W Dziemięrzycach i Górach Miechowskich o skutkach decydują pierwsze godziny.
+4. **Dowóz wody też ma słabe miejsce.** Przy jednej cysternie jej awaria kończy dostawy, więc potrzebny jest drugi sposób, na przykład woda pakowana.
+
+Sprawdzenie zabezpieczeń każdego punktu powinno odbyć się w terenie. Szczegółowe wyniki, takie jak opis zamknięć, dróg dostępu i słabych miejsc, należy ująć w odrębnym dokumencie, który nie jest publikowany.
+
 # 7. Diagnoza potrzeb
 
 Rozdział łączy wyniki trzech poprzednich części: stanu technicznego (rozdz. 3), zagrożeń (rozdz. 5) i ryzyka (rozdz. 6.2). Luka oznacza różnicę między stanem obecnym a stanem, w którym woda dociera do mieszkańców także w kryzysie. Z każdej luki wynika co najmniej jedna potrzeba.
@@ -1592,3 +1637,152 @@ Woda w kryzysie musi trafić do każdego, bez względu na wiek, płeć, sprawno�
 - **Urządzenia techniczne**, takie jak pompy, agregaty i szafy sterownicze, nie są przeznaczone dla mieszkańców. Wymagania dotyczą ich tylko w zakresie bezpieczeństwa otoczenia i ergonomii obsługi.
 
 Skuteczność rozwiązań należy sprawdzać podczas corocznego ćwiczenia z udziałem osób starszych i z niepełnosprawnościami. Ich uwagi powinny trafić do planu zaopatrzenia w wodę (P12).
+
+# 11. Wdrażanie
+
+Rozdział określa kolejność prac, stan przygotowania, zasady ustalenia kosztów oraz odpowiedzialność za utrzymanie efektów.
+
+## 11.1. Harmonogram i stan przygotowania
+
+Gmina nie ma jeszcze dokumentacji technicznej planowanych robót. Od niej zależy tempo pozostałych prac, dlatego powinna powstać w pierwszej kolejności.
+
+**Tabela 11.1. Stan przygotowania działań**
+
+| Działania | Rodzaj | Co jest potrzebne przed rozpoczęciem | Stan |
+|---|---|---|---|
+| D16 – organizacyjne | Uzgodnienia | Wyznaczenie osoby odpowiedzialnej | Można zacząć od razu |
+| D10 – paczkowarka | Zakup | Opis wymagań, miejsce pracy, źródło wody | Brak dokumentacji |
+| D6 – agregaty | Zakup i montaż | Bilans mocy, uzgodnienie przyłączeń, prawo do terenu | Brak dokumentacji |
+| D7, D8 – zdalny nadzór i zabezpieczenia cyfrowe | Zakup i montaż | Wykaz obiektów i pomiarów, wymagania bezpieczeństwa | Brak dokumentacji; D8 do decyzji |
+| D3, D14 – zbiorniki, hydranty i zasuwy | Roboty | Przegląd techniczny, wykaz elementów do wymiany | Brak dokumentacji |
+| D12 – wodociąg 1,6 km | Budowa | Trasa, obliczenia hydrauliczne, prawo do działek, zgodność planistyczna, uzgodnienia środowiskowe i konserwatorskie | Brak dokumentacji |
+| D1, D2, D4, D5, D9, D11, D13, D15 | Zakup lub roboty | Decyzja gminy, potem dokumentacja właściwa dla działania | Do decyzji |
+
+### Droga do gotowości
+
+1. **Program funkcjonalno-użytkowy (PFU).** Opisuje wymagania i zakres robót. Pozwala oszacować koszty i zlecić wykonawcy zaprojektowanie i budowę.
+2. **Prawo do nieruchomości.** Gmina potwierdza prawo do terenu ujęć, hydroforni i zbiorników oraz ustala właścicieli działek na trasie D12.
+3. **Zgodność planistyczna.** W 2020 r. plany miejscowe obejmowały 10% powierzchni gminy. Poza nimi nowy wodociąg może wymagać decyzji o lokalizacji inwestycji celu publicznego.
+4. **Uzgodnienia.** Zakres pozwoleń budowlanych, wodnoprawnych, środowiskowych i konserwatorskich ustala się osobno dla każdego działania.
+
+### Kolejność i czas
+
+Czas liczy się od podjęcia przez gminę decyzji o zakresie. Podane okresy są wstępne i wymagają potwierdzenia przez projektanta.
+
+**Tabela 11.2. Harmonogram ramowy**
+
+| Etap | Okres | Zakres | Warunek przejścia dalej |
+|---|---|---|---|
+| 1. Przygotowanie | Miesiące 0–6 | D16, bilans mocy, odczyty wodomierzy, przeglądy, PFU | Znany zakres, koszty i prawo do terenu |
+| 2. Zasilanie, nadzór i pomiar | Miesiące 4–15 | D6, D7, D8, D9, D13 (etap 1–2) | Udana próba pracy bez sieci i przejścia na sterowanie ręczne |
+| 3. Dystrybucja i jakość | Miesiące 9–18 | D1, D5, D10, D11 | Ćwiczenie z wydaniem 35,42 m³ wody |
+| 4. Sieć i zbiorniki | Miesiące 9–30 | D2, D3, D4, D12, D14, D15, naprawa wycieków | Odbiór robót i pozytywne badania wody |
+| 5. Ocena efektów | Miesiące 30–36 | Wskaźniki z rozdz. 9.2, ponowna ocena ryzyka | Aktualizacja dokumentu |
+
+Podczas robót mieszkańcy muszą mieć wodę. Każde planowane wyłączenie wymaga wcześniejszego powiadomienia, dowozu wody i procedury odpowietrzenia sieci. Zbiorniki i hydrofornie modernizuje się kolejno, a nie jednocześnie.
+
+### Zagrożenia dla realizacji
+
+**Tabela 11.3. Ryzyka wdrażania**
+
+| Ryzyko | Skutek | Jak mu zapobiec |
+|---|---|---|
+| Brak prawa do działek na trasie D12 | Opóźnienie lub zmiana trasy | Rozmowy z właścicielami przed projektowaniem; trasa w pasie dróg |
+| Ograniczenia przyrodnicze lub konserwatorskie | Dodatkowe procedury | Sprawdzenie trasy na mapach i wczesny kontakt z urzędami |
+| Źle dobrana moc agregatów | Pompy nie ruszą | Pomiar prądu rozruchowego przed zakupem, próba przed odbiorem |
+| Ceny wyższe od planowanych | Ograniczenie zakresu | Aktualna wycena, rezerwa, podział na części według priorytetów |
+| Uruchomienie nadzoru bez zabezpieczeń | Wzrost ryzyka cyberataku do 60 | Jedno zamówienie na D7 i D8 oraz test bezpieczeństwa |
+| Brak osób do obsługi | Sprzęt nieużyty w kryzysie | Wyznaczenie i szkolenie zastępców, ćwiczenia |
+
+## 11.2. Koszty i możliwe źródła finansowania
+
+### Koszty
+
+**Tabela 11.4. Zestawienie kosztów**
+
+| Działanie | Koszt obejmuje | Podstawa wyceny | Kwota |
+|---|---|---|---|
+| D3 Zbiorniki | Przegląd, naprawy, armatura, badania wody | Kosztorys po przeglądzie | Do uzupełnienia |
+| D6 Agregaty | 4 urządzenia, SZR, przyłącza, fundamenty, zbiorniki paliwa | Bilans mocy i oferty | Do uzupełnienia |
+| D7 Zdalny nadzór | 3 obiekty, 3 szafy, czujniki, łączność, oprogramowanie | PFU i oferty | Do uzupełnienia |
+| D10 Paczkowarka | Urządzenie, przyłącze, zapas opakowań, szkolenie | Oferty | Do uzupełnienia |
+| D12 Wodociąg | Projekt, około 1,6 km rur, armatura, odtworzenie terenu | PFU i kosztorys | Do uzupełnienia |
+| D14 Hydranty | Przegląd, wymiana, odtworzenie terenu | Liczba sztuk × oferta | Do uzupełnienia |
+| Działania do decyzji | Według kart z rozdziału 8 | Po decyzji gminy | Do uzupełnienia |
+| D16 i dokumentacja | PFU, plan, ćwiczenia, mapa sieci, nadzór | Oferty | Do uzupełnienia |
+
+> **[DO UZUPEŁNIENIA]** Kwoty netto i brutto, rok cen oraz informacja, czy gmina może odzyskać VAT.
+
+Jedynym udokumentowanym punktem odniesienia jest agregat mobilny 50 kW z zestawem przyłączeniowym, kupiony w 2025 r. za 104 550 zł. Nie wystarcza to do wyceny D6, bo agregaty stałe wymagają także układów SZR i robót, a ich moc nie jest jeszcze znana.
+
+Agregat mobilny i cysterna zostały już sfinansowane. Nie wlicza się ich do nowych kosztów, lecz uwzględnia przy ustalaniu, ile sprzętu jeszcze brakuje.
+
+### Jeśli środków nie wystarczy na wszystko
+
+O kolejności decydują priorytety z rozdziału 7.2, a nie cena:
+
+1. zasilanie rezerwowe, zdalny nadzór wraz z zabezpieczeniami i ochrona obiektów (D6–D9),
+2. pomiar strefowy (D13) i zapas w Dziemięrzycach (D4),
+3. dystrybucja poza siecią i punkty poboru (D1, D10, D11),
+4. nowe połączenie, jakość wody, zbiorniki, hydranty i rury ocynkowane (D2, D3, D5, D12, D14, D15).
+
+Podstawowe zamknięcia i kłódki przy obiektach (część D9) warto wykonać od razu, bo nie wymagają robót budowlanych. Działań D7 i D8 nie wolno rozdzielać.
+
+### Możliwe źródła finansowania
+
+**Tabela 11.5. Źródła finansowania**
+
+| Źródło | Na co może być przeznaczone |
+|---|---|
+| Budżet gminy | Dokumentacja, udział własny, działania organizacyjne, utrzymanie sprzętu gminy |
+| Środki operatora i przychody z taryfy | Bieżące utrzymanie, naprawy, badania wody |
+| Program ochrony ludności i obrony cywilnej | Sprzęt kryzysowy, zasilanie rezerwowe |
+| Krajowe programy dotyczące jakości wody i ograniczania strat | Pomiar, naprawa i modernizacja sieci |
+| Fundusze europejskie | Inwestycje zwiększające bezpieczeństwo dostaw i odporność na zmiany klimatu |
+| Fundusze ochrony środowiska i gospodarki wodnej | Dotacje i pożyczki na gospodarkę wodną |
+
+Zasady każdego źródła trzeba sprawdzić przed złożeniem dokumentów. Tego samego wydatku nie wolno sfinansować dwukrotnie, więc każde działanie powinno mieć przypisane źródło i osobną ewidencję kosztów.
+
+## 11.3. Utrzymanie, odpowiedzialność i aktualizacja
+
+### Własność i utrzymanie
+
+Ujęcia i stacje wodociągowe należą do gminy, a obsługuje je operator. Nowe obiekty powinny pozostać własnością gminy. Zasady ich przekazania operatorowi trzeba zapisać w umowie przed odbiorem robót.
+
+**Tabela 11.6. Utrzymanie po realizacji**
+
+| Składnik | Obsługa | Najważniejsze czynności | Źródło kosztów |
+|---|---|---|---|
+| Agregaty stałe i SZR | Operator | Próba pod obciążeniem co miesiąc, przegląd według instrukcji producenta, wymiana starzejącego się paliwa | Do ustalenia w umowie |
+| Zdalny nadzór i zabezpieczenia | Operator | Aktualizacje, kopie zapasowe, wymiana baterii i czujników, opłaty za łączność i licencje | Do ustalenia w umowie |
+| Sieć, zbiorniki, hydranty | Operator | Przeglądy, płukanie, czyszczenie, naprawy | Taryfa |
+| Paczkowarka, cysterna, agregat mobilny | Gmina, OSP | Dezynfekcja przed użyciem, badanie wody, próba, wymiana opakowań | Budżet gminy |
+| Punkty poboru i napełniania | Operator lub gmina | Płukanie, badanie wody, zabezpieczenie na zimę | Do ustalenia w umowie |
+
+Taryfę zatwierdzono w 2026 r. na 3 lata, zanim ustalono zakres nowych działań. Operator powinien sprawdzić, czy obejmuje ona dodatkowe koszty utrzymania. Trzeba je policzyć przed rozpoczęciem inwestycji, aby nowe urządzenia nie zostały po kilku latach bez obsługi.
+
+Część kosztów zrównoważy mniejsze zużycie energii i niższy pobór wody po ograniczeniu strat. Wielkość tej oszczędności można obliczyć po otrzymaniu danych o zużyciu prądu.
+
+### Odpowiedzialność
+
+**Tabela 11.7. Podział zadań**
+
+| Kto | Za co odpowiada |
+|---|---|
+| Wójt | Decyzje o zakresie i kolejności, uruchomienie zaopatrzenia awaryjnego |
+| Rada Gminy | Środki w budżecie, ocena postępów w ramach raportu o stanie gminy |
+| Koordynator wyznaczony w urzędzie | Harmonogram, umowy, wskaźniki, kontakt z operatorem |
+| ZWiK w Miechowie | Dane techniczne, udział w odbiorach, obsługa systemu, oceny ryzyka dostawcy |
+| OSP | Dowóz i wydawanie wody, obsługa sprzętu mobilnego, ćwiczenia |
+| Pomoc społeczna | Lista osób wymagających dowozu wody i pomoc dla nich |
+
+### Aktualizacja dokumentu
+
+Dokument przegląda się co roku i aktualizuje:
+
+- po uzupełnieniu brakujących danych i podjęciu decyzji o zakresie,
+- po poważnej awarii lub ćwiczeniu, które ujawniło słabe punkty,
+- po zakończeniu każdego etapu z tabeli 11.2,
+- co najmniej raz na 6 lat, razem z przeglądem ocen ryzyka dostawcy.
+
+Każda aktualizacja zawiera datę, zakres zmian i ponowne obliczenie wskaźników oraz ryzyka. Ważne ustalenia przenosi się do gminnego planu zarządzania kryzysowego.

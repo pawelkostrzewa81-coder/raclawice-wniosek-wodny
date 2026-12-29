@@ -292,7 +292,6 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 - **RCR041 i PLRO234 nie mają wartości w dokumencie.** RCR041 wymaga liczby odbiorców w systemach. PLRO234 może wymagać mapy GIS lub modelu hydraulicznego (B.5); sam nadzór w tabeli 9.4 go nie zastępuje.
 - **PROG-FEMPR54:** 2 361 osób zakłada zabezpieczenie także osób spoza sieci. Bez D1 opiera się to na dowozie.
 - **Wydajność paczkowarki 500 l/h jest wymaganiem, a nie parametrem oferty.** Sprawdzić przy wycenie; przy mniejszej wydajności przeliczyć tabelę 9.2.
-- **Punkt 6.3 (punkty krytyczne systemu) nie jest napisany.**
 
 **Ustalenia z rozdziału 10**
 
@@ -304,6 +303,18 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 | W | Zasada „nie czyń poważnych szkód” | W formularzu odnieść się do ekspertyzy programu (załącznik nr 2 do uchwały nr 33/26). W dokumencie głównym jej nie przywołano. |
 | W | Emisje: próg 20 tys. ton CO₂ rocznie wykluczono obliczeniem | Zapisać to we wniosku. Po otrzymaniu zużycia energii od ZWiK podać rzeczywistą emisję. |
 | Ś | Strategia zapisuje trzy kody Natura 2000 z literówką „PHL” | W dokumencie poprawiono kod „Wałów” na PLH; sprawdzić w rejestrze GDOŚ. |
+
+**Ustalenia z rozdziału 11 i punktu 6.3**
+
+| Waga | Ustalenie | Co zrobić |
+|---|---|---|
+| K | **Gotowość: dziś 0 punktów.** Najniższy próg (1 pkt) wymaga PFU dla całości oraz prawa do nieruchomości albo zgodności planistycznej. Za komplet tych trzech elementów są 2 pkt, razy waga 3. | Do 29.01.2027 został miesiąc. PFU zlecić natychmiast albo świadomie zrezygnować z tych 6 punktów. |
+| K | Brak kosztów wszystkich działań (tabela 11.4) | **Gmina:** pytanie B1. Bez kwot nie da się złożyć formularza. |
+| K | Limit wsparcia: 75% i 3 mln zł, czyli pełne wykorzystanie przy 4 mln zł kosztów kwalifikowalnych | Po wycenie porównać z zakresem; nadwyżkę pokrywa gmina. |
+| W | Harmonogram (36 miesięcy) jest założeniem redakcji | Porównać z dopuszczalnym okresem realizacji w regulaminie i potwierdzić u projektanta. |
+| W | Podwójne finansowanie: agregat 50 kW i cysterna pochodzą z Programu Ochrony Ludności | Nie wykazywać ich jako kosztów ani jako wskaźników nowego wniosku. |
+| W | Taryfa z 2026 r. może nie obejmować utrzymania nowych urządzeń | **ZWiK:** podać szacunek kosztów rocznych. Potrzebny też do analizy finansowej. |
+| W | Tabela 6.9 i rozdział 3 wymieniają słabe punkty systemu | Przed publikacją dokumentu **gmina i ZWiK** powinny zdecydować, czy część danych ująć tylko w załączniku niepublikowanym. |
 
 ## C.8. Oceny ryzyka: v6 a rozdział 6.2
 
@@ -334,7 +345,7 @@ Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 |---|---|---|
 | 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
 | 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
-| **Gotowe** (wersja robocza) | Rozdziały 1–10 (bez 6.3): `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
+| **Gotowe** (wersja robocza) | Rozdziały 1–11, bez streszczenia: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
 | 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
 | 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
 | 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |
