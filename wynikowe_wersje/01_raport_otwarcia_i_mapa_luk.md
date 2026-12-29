@@ -264,6 +264,14 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 - **Liczba 4 agregatów.** Systemy są trzy, a gmina ma już jeden agregat mobilny. Dokument celowo nie podaje liczby, tylko wymaga bilansu mocy. Czwarty trzeba uzasadnić osobnym obiektem, np. hydrofornią oddaloną od ujęcia.
 - **Rury ocynkowane.** Dokument wspomina je w luce L9, lecz nie przesądza wymiany. Potrzebne są dane ZWiK o awariach.
 
+**Ustalenia z rozdziału 8**
+
+- **Znaczniki statusu.** Przed przyjęciem dokumentu usunąć kolumnę „Status” i oznaczenia „do decyzji”. Działania odrzucone przez gminę wykreślić z tabeli 8.1 i skreślić ich karty; potrzeby w rozdziale 7 mogą zostać.
+- **4 agregaty.** Proponowany przydział: ujęcie Racławice, hydrofornia w Dosłońcu, Dziemięrzyce, Góry Miechowskie; mobilny jako rezerwa. Układ zakłada, że ujęcie Racławice i hydrofornia mają osobne zasilanie. **ZWiK:** potwierdzić (pytanie 9).
+- **Wodociąg 1,6 km.** Ujęcie Góry Miechowskie (6,5 m³/h, do 156 m³ na dobę) wystarcza na poziom niezbędny dla całej gminy. Może to uzasadnić „alternatywne źródło” (D2, wariant c), ale samo spięcie sieci nie jest wymienione w kryterium (B.1). Bezpieczniejsze są punkty poboru (D1).
+- **Modernizacja zbiorników** nie zwiększa pojemności. Składnik „jakość i rezerwy” wymaga D4 albo D5 (B.1).
+- **Koszty** nie są podane w żadnej karcie. Bez nich nie powstanie rozdział 11.2.
+
 ## C.8. Oceny ryzyka: v6 a rozdział 6.2
 
 Rozdział 6.2 jest napisany. Oceny przeliczono według progów z 6.1, dlatego część wyników jest niższa niż w v6, ale każdą da się obronić danymi.
@@ -293,7 +301,7 @@ Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 |---|---|---|
 | 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
 | 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
-| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 3, 4.1, 5, 6.1, 6.2 i 7: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
+| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 3, 4.1, 5, 6.1, 6.2, 7 i 8: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
 | 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
 | 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
 | 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |

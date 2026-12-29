@@ -1,6 +1,6 @@
 ---
 title: "Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice"
-subtitle: "Wersja robocza – rozdziały 1, 2.1, 3, 4.1, 5, 6.1, 6.2 i 7"
+subtitle: "Wersja robocza – rozdziały 1, 2.1, 3, 4.1, 5, 6.1, 6.2, 7 i 8"
 date: "Grudzień 2026 r."
 lang: pl
 ---
@@ -867,3 +867,248 @@ Niższy priorytet nie oznacza późniejszego terminu. Większość tych działa�
 Problemem Gminy Racławice nie jest ilość wody, lecz pewność jej dostaw. Gmina musi mieć gwarancję, że woda dotrze do mieszkańców bez prądu, mimo awarii i w odpowiedniej jakości. Wymaga to jednego, spójnego programu działań. Zakup samych agregatów nie zapobiegnie ucieczce wody z sieci, a sama naprawa sieci nie uruchomi pomp podczas przerwy w dostawie prądu.
 
 Kierunki tych działań opisuje rozdział 8.
+
+# 8. Kierunki działań
+
+Rozdział odpowiada na potrzeby P1–P16 z rozdziału 7. Działania podzielono na siedem kierunków. Pięć pierwszych zapewnia wodę w kryzysie, szósty wzmacnia sieć, a siódmy przygotowuje ludzi i procedury.
+
+**Status działań.** „Planowane” oznacza działanie wskazane przez gminę. „Do decyzji” oznacza działanie, które wynika z diagnozy, lecz gmina nie zdecydowała jeszcze o jego realizacji. „Organizacyjne” nie wymaga robót budowlanych.
+
+**Tabela 8.1. Przegląd działań**
+
+| Nr | Działanie | Potrzeby | Status |
+|---|---|---|---|
+| D1 | Ogólnodostępne punkty poboru wody | P7 | **Do decyzji** |
+| D2 | Źródło awaryjne niezależne od sieci energetycznej | P7 | **Do decyzji** |
+| D3 | Modernizacja trzech zbiorników | P11 | Planowane |
+| D4 | Dodatkowy zapas wody w systemie Dziemięrzyce | P4 | **Do decyzji** |
+| D5 | Druga bariera dezynfekcji i ciągły pomiar jakości | P9 | **Do decyzji** |
+| D6 | Agregaty z przyłączami i samoczynnym przełączaniem | P1 | Planowane |
+| D7 | Zdalny nadzór i wymiana szaf sterowniczych w trzech obiektach | P5 | Planowane |
+| D8 | Zabezpieczenia cyfrowe | P6 | **Do decyzji** |
+| D9 | Ochrona fizyczna obiektów | P6 | **Do decyzji** |
+| D10 | Automatyczna paczkowarka wody | P10 | Planowane |
+| D11 | Punkty szybkiego napełniania cystern | P10 | **Do decyzji** |
+| D12 | Wodociąg Góry Miechowskie – Dosłońce | P4, P8 | Planowane |
+| D13 | Pomiar strefowy i lokalizacja wycieków | P2, P3 | **Do decyzji** |
+| D14 | Wymiana hydrantów i zasuw | P11 | Planowane (hydranty) |
+| D15 | Wymiana 2 km rur ocynkowanych | P3 | **Do decyzji** |
+| D16 | Plan, porozumienie, paliwo, łączność, ochrona ujęć i mapa sieci | P12–P16 | Organizacyjne |
+
+> **[DO UZUPEŁNIENIA]** Koszty działań (rozdz. 11.2), parametry techniczne od operatora oraz decyzje gminy dotyczące działań oznaczonych „do decyzji”.
+
+**Wymagania wspólne dla wszystkich działań:**
+
+- materiały mające kontakt z wodą dopuszczone do wody przeznaczonej do spożycia,
+- obiekty i punkty dla mieszkańców dostępne dla osób o ograniczonej sprawności,
+- energooszczędne pompy i urządzenia,
+- ochrona istniejących drzew podczas robót, w tym korzeni i pni,
+- urządzenia umieszczone poza drogami spływu wody lub zabezpieczone przed zalaniem,
+- praca systemu w trybie ręcznym, gdy zawiedzie automatyka lub łączność.
+
+## 8.1. Alternatywne źródła i punkty poboru wody
+
+Kierunek służy przede wszystkim około 378 osobom spoza sieci oraz wszystkim mieszkańcom, gdy wodociąg nie działa.
+
+**D1. Ogólnodostępne punkty poboru wody**
+
+| Element | Opis |
+|---|---|
+| Zakres | Zewnętrzne punkty z kilkoma kranami przy obiektach z zasilaniem rezerwowym. Punkty mają umożliwiać także szybkie napełnianie cystern (D11). |
+| Lokalizacja | Co najmniej po jednym w każdym z trzech systemów; dodatkowe przy remizach wyznaczonych jako punkty ewakuacji |
+| Parametry | Podjazd bez progów, kran na wysokości dostępnej z wózka, oświetlenie z zasilaniem rezerwowym, ochrona przed mrozem i skażeniem |
+| Efekt | Dostęp do wody dla osób spoza sieci: 0,95 m³ na dobę na poziomie fizjologicznym i 5,67 m³ na poziomie niezbędnym |
+
+**D2. Źródło awaryjne**
+
+| Element | Opis |
+|---|---|
+| Zakres | Studnia lub ujęcie, które działa niezależnie od sieci energetycznej i może zasilić cysterny |
+| Warianty | (a) przystosowanie istniejącej, nieużywanej studni; (b) nowa studnia awaryjna; (c) wykorzystanie ujęcia Góry Miechowskie jako rezerwy dla gminy |
+| Parametry | Wydajność co najmniej 35,42 m³ na dobę; badania jakości przed włączeniem i okresowo później |
+| Efekt | Woda na poziomie niezbędnym także po skażeniu lub awarii głównego ujęcia |
+
+Wariant (c) wymaga najmniej nowych obiektów. Zatwierdzone zasoby ujęcia Góry Miechowskie wynoszą 6,5 m³/h, czyli do 156 m³ na dobę. To ponad czterokrotność potrzeb całej gminy na poziomie niezbędnym. Warunkiem są zasilanie rezerwowe, zgodność z pozwoleniem wodnoprawnym i potwierdzenie wydajności studni.
+
+## 8.2. Jakość wody i rezerwy magazynowe
+
+**D3. Modernizacja trzech zbiorników**
+
+| Element | Opis |
+|---|---|
+| Zakres | Uszczelnienie, naprawa konstrukcji i powłok, wymiana armatury, zabezpieczenie włazów i wentylacji |
+| Warunek | Przegląd techniczny i wskazanie, które trzy z czterech zbiorników wymagają prac |
+| Sposób prowadzenia | Komory wyłączane kolejno, tak aby jedna stale pracowała |
+| Efekt | Utrzymanie 700 m³ zapasu i mniejsze ryzyko wtórnego zanieczyszczenia wody |
+
+Sama modernizacja nie zwiększa zapasu. W Dziemięrzycach potrzebne jest osobne działanie.
+
+**D4. Dodatkowy zapas wody w systemie Dziemięrzyce**
+
+| Element | Opis |
+|---|---|
+| Zakres | Nowy zbiornik lub zastąpienie obecnych (2 × 50 m³) większymi |
+| Parametry | Co najmniej 77 m³ dodatkowej pojemności, aby zapas według bilansu wystarczał na dobę; wielkość do sprawdzenia po ustaleniu rzeczywistego poboru |
+| Ograniczenie | Zbyt duży zbiornik wydłuża przetrzymanie wody i pogarsza jej jakość |
+| Efekt | Zapas dłuższy z około 14 do 24 godzin |
+
+**D5. Druga bariera dezynfekcji i ciągły pomiar jakości**
+
+| Element | Opis |
+|---|---|
+| Zakres | Pomiar chloru wolnego i mętności na wyjściu z każdego systemu; dezynfekcja UV, jeśli potwierdzi jej potrzebę analiza przyczyn |
+| Uzasadnienie | Lampa UV działa bez chemikaliów i nie tworzy chloramin, ale nie chroni wody w dalszej części sieci. Uzupełnia więc chlorowanie, a nie je zastępuje. |
+| Kolejność | Najpierw ustalenie przyczyn nieprawidłowości z lat 2025–2026, potem dobór urządzeń |
+| Efekt | Wykrycie pogorszenia w ciągu minut, a nie dni |
+
+## 8.3. Autonomia energetyczna
+
+**D6. Agregaty z przyłączami i samoczynnym przełączaniem**
+
+| Element | Opis |
+|---|---|
+| Zakres | Zakup 4 agregatów, przyłącza, układy SZR oraz gniazda do podłączenia agregatu mobilnego |
+| Parametry | Praca przez co najmniej 3 doby z uzupełnianiem paliwa; zasilanie pomp, dezynfekcji, sterowania i łączności |
+| Dobór mocy | Według mocy rozruchowej pomp, a nie tylko znamionowej; układy łagodnego rozruchu mogą zmniejszyć potrzebną moc |
+| Paliwo | Zapas zgromadzony wcześniej i umowa na dostawy (D16) |
+| Utrzymanie | Próba pod obciążeniem co najmniej raz w miesiącu, zapisywana w książce obiektu |
+| Efekt | Dostawy wody trwają mimo przerwy w zasilaniu takiej jak w 2025 r. |
+
+**Tabela 8.2. Bilans mocy i przydział agregatów (układ roboczy)**
+
+| Obiekt | Moc znamionowa i rozruchowa | Agregat |
+|---|---|---|
+| Racławice – ujęcie | Do uzupełnienia przez operatora | Stały nr 1 |
+| Racławice – hydrofornia i zbiorniki w Dosłońcu | Do uzupełnienia przez operatora | Stały nr 2 |
+| Dziemięrzyce – ujęcie i hydrofornia | Do uzupełnienia przez operatora | Stały nr 3 |
+| Góry Miechowskie – ujęcie | Do uzupełnienia przez operatora | Stały nr 4 |
+| Rezerwa dla dowolnego obiektu | 50 kW | Posiadany agregat mobilny |
+
+Cztery agregaty są potrzebne, jeśli ujęcie Racławice i hydrofornia w Dosłońcu mają osobne zasilanie. Operator musi to potwierdzić. Agregat mobilny pozostaje wtedy rezerwą na wypadek awarii jednego z urządzeń stałych albo do zasilenia punktu ewakuacji.
+
+Jeśli zakup następuje etapami, pierwsze powinny być Dziemięrzyce i Góry Miechowskie, gdzie zapas wody jest najmniejszy. Do tego czasu agregat mobilny warto przygotować do pracy właśnie tam.
+
+## 8.4. Inteligentne zarządzanie i ochrona systemu
+
+**D7. Zdalny nadzór i wymiana szaf sterowniczych**
+
+| Element | Opis |
+|---|---|
+| Zakres | System nadzoru dla trzech obiektów, wymiana trzech szaf elektrycznych, czujniki i stanowisko dyżurne u operatora z podglądem dla gminy |
+| Mierzone wielkości | Praca i pobór mocy pomp, poziom wody w zbiornikach, przepływ, ciśnienie, chlor i mętność, stan zasilania i agregatu, otwarcie drzwi i włazów |
+| Alarmy | Brak zasilania, niski poziom wody, spadek ciśnienia, nietypowy nocny przepływ, wtargnięcie |
+| Praca awaryjna | Sterowniki lokalne działają bez łączności; każdy obiekt można obsłużyć ręcznie |
+| Łączność | Dwie niezależne drogi transmisji i zasilanie bateryjne czujników |
+| Efekt | Awaria wykrywana od razu, a nie po zgłoszeniu odbiorców |
+
+**D8. Zabezpieczenia cyfrowe**
+
+| Element | Opis |
+|---|---|
+| Zakres | Zabezpieczenie systemu nadzoru od pierwszego dnia pracy |
+| Wymagania techniczne | Brak paneli sterowania dostępnych z internetu; wydzielona sieć; szyfrowany dostęp zdalny z wieloskładnikowym uwierzytelnianiem; konta imienne; aktualizacje; kopie zapasowe odłączone od sieci |
+| Wymagania organizacyjne | Ustalenie statusu gminy i operatora w krajowym systemie cyberbezpieczeństwa, wykaz urządzeń, procedura zgłaszania incydentów, szkolenie obsługi |
+| Sprawdzenie | Test bezpieczeństwa przed odbiorem i ćwiczenie przejścia na sterowanie ręczne |
+| Efekt | Niedopuszczenie do wzrostu ryzyka cyberataku z 20 do 60 (tabela 6.6) |
+
+**D9. Ochrona fizyczna obiektów**
+
+| Element | Opis |
+|---|---|
+| Zakres | Ogrodzenia, zamknięcia studni, włazów i drzwi, oświetlenie, sygnalizacja wtargnięcia, w miarę potrzeby kamery |
+| Warunek | Przegląd zabezpieczeń każdego obiektu; jego wyniki nie są publikowane |
+| Efekt | Szybkie wykrycie wtargnięcia i ograniczenie ryzyka celowego skażenia |
+
+## 8.5. Dystrybucja wody poza siecią
+
+Cel: wydanie co najmniej 35,42 m³ wody na dobę przez 3 doby (P10).
+
+**D10. Automatyczna paczkowarka wody**
+
+| Element | Opis |
+|---|---|
+| Zakres | Zakup urządzenia, zapas opakowań, miejsce pracy z zasilaniem rezerwowym i dostępem do badanej wody |
+| Parametry | Około 500 opakowań litrowych na godzinę, aby w 12 godzin zapewnić wszystkim mieszkańcom poziom fizjologiczny (5,90 m³) |
+| Przeznaczenie | Przede wszystkim osoby starsze i niesamodzielne, szkoły, ośrodek zdrowia i punkty ewakuacji |
+| Efekt | Niezależność od urządzenia operatora, który obsługuje kilka gmin |
+
+**D11. Punkty szybkiego napełniania cystern**
+
+| Element | Opis |
+|---|---|
+| Zakres | Przyłącza o dużym przepływie przy obiektach z zasilaniem rezerwowym, utwardzony podjazd, zabezpieczenie przed cofaniem się wody do sieci |
+| Parametry | Przepływ 30 m³/h napełnia cysternę 5 m³ w 10 minut; przy 10 m³/h trwa to 30 minut |
+| Warunek | Napełnianie nie może obniżać ciśnienia u odbiorców ani przekraczać wydajności ujęcia. W Górach Miechowskich (6,5 m³/h) wymaga zbiornika. |
+| Efekt | Przy 8 kursach na dobę oszczędność około 2 godzin 40 minut w porównaniu z przepływem 10 m³/h |
+
+**Tabela 8.3. Podział zadań przy przerwie w całej gminie**
+
+| Odbiorcy | Sposób dostarczenia wody |
+|---|---|
+| Mieszkańcy mogący dotrzeć do punktu | Punkty poboru (D1) |
+| Osoby starsze i niesamodzielne | Woda pakowana dowożona przez OSP i pomoc społeczną (D10) |
+| Szkoły, ośrodek zdrowia, placówki opiekuńcze, punkty ewakuacji | Cysterna i woda pakowana (D10, D11) |
+| Gospodarstwa ze zwierzętami | Cysterna, według pogłowia i harmonogramu |
+
+## 8.6. Rozwój sieci i ograniczanie strat
+
+**D12. Wodociąg Góry Miechowskie – Dosłońce**
+
+| Element | Opis |
+|---|---|
+| Zakres | Nowy odcinek o długości około 1,6 km łączący systemy Góry Miechowskie i Racławice |
+| Parametry | Średnica i ciśnienie według obliczeń hydraulicznych; armatura umożliwiająca przepływ w obu kierunkach i odcięcie systemu w razie skażenia |
+| Korzyść dla Gór Miechowskich | Dostęp do zbiorników o pojemności 600 m³ i mniejsza zależność od ujęcia poza gminą |
+| Korzyść dla Dosłońca | Dopływ do 6,5 m³/h z drugiego źródła. Wystarczy na potrzeby kryzysowe, ale nie zastąpi ujęcia Racławice w zwykłym poborze. |
+| Do potwierdzenia | Kierunek przepływu, trasa, prawo do gruntu, liczba odbiorców, prędkość wody zapobiegająca jej zastojowi |
+
+**D13. Pomiar strefowy i lokalizacja wycieków**
+
+| Element | Opis |
+|---|---|
+| Etap 1 | Przepływomierze na wyjściu z każdego systemu i miesięczny bilans: woda wtłoczona, sprzedana i zużyta na cele własne |
+| Etap 2 | Podział sieci na strefy i pomiar nocnego przepływu, gdy pobór jest najmniejszy, a wycieki najlepiej widoczne |
+| Etap 3 | Lokalizacja nieszczelności metodami akustycznymi i naprawa od największych |
+| Dodatkowo | Regulacja ciśnienia tam, gdzie jest ono zbyt wysokie |
+| Efekt | Ograniczenie najwyższego rozpoznanego ryzyka (80) i dłuższy zapas wody |
+
+**D14. Wymiana hydrantów i zasuw**
+
+| Element | Opis |
+|---|---|
+| Zakres | Przegląd wszystkich hydrantów i zasuw, wymiana niesprawnych; w pierwszej kolejności rejon Dosłońca |
+| Uzupełnienie | Nowe zasuwy tam, gdzie dziś trzeba odciąć kilka miejscowości naraz |
+| Sposób prowadzenia | Odpowietrzenie sieci po każdej wymianie według pisemnej procedury, aby nie powtórzyć zdarzenia z Kościejowa |
+| Efekt | Krótsze odcinki wyłączeń i sprawna ochrona przeciwpożarowa |
+
+**D15. Wymiana 2 km rur ocynkowanych**
+
+| Element | Opis |
+|---|---|
+| Zakres | Zastąpienie rur stalowych w Górach Miechowskich rurami odpornymi na korozję |
+| Warunek | Potwierdzenie złego stanu danymi o awariach, stratach lub jakości wody |
+| Powiązanie | Warto prowadzić razem z D12, aby nowy odcinek nie zasilał nieszczelnej sieci |
+
+## 8.7. Działania organizacyjne
+
+Działania te można rozpocząć przed inwestycjami.
+
+**Tabela 8.4. Zakres działania D16**
+
+| Potrzeba | Działanie | Odpowiedzialni |
+|---|---|---|
+| P12 | Plan zaopatrzenia w wodę: punkty, trasy, odbiorcy priorytetowi, wzory komunikatów; ćwiczenie co najmniej raz w roku | Gmina, OSP, operator |
+| P13 | Porozumienie z operatorem o użyciu sprzętu i kolejności napraw | Gmina, operator |
+| P14 | Umowa na dostawy paliwa, zapas na 3 doby, łączność radiowa i sposób powiadamiania przez sołtysów i OSP | Gmina, OSP |
+| P15 | Ustalenie stanu stref ochronnych i ocena ryzyka w obszarze zasilania ujęć | Operator, gmina |
+| P16 | Cyfrowa mapa rur, zasuw i hydrantów, uzupełniana przy każdej naprawie | Operator, gmina |
+| Wszystkie | Szkolenie obsługi agregatów, punktów poboru, paczkowarki i zdalnego nadzoru | Operator, OSP, gmina |
+
+### Kolejność wdrażania
+
+1. **Od razu:** działania organizacyjne, odczyty wodomierzy, bilans mocy, przeglądy zbiorników i zabezpieczeń.
+2. **Najpierw zasilanie i pomiar:** agregaty, zdalny nadzór z zabezpieczeniami cyfrowymi, przepływomierze.
+3. **Następnie dystrybucja:** punkty poboru i napełniania, paczkowarka. Punkty powstają przy obiektach, które mają już zasilanie rezerwowe.
+4. **Równolegle roboty sieciowe:** nowy odcinek, zbiorniki, hydranty, naprawa wycieków wskazanych przez pomiar.
+
+Każde działanie wynika z potrzeby opisanej w rozdziale 7. Ich łączny wpływ na zdolność dostaw i poziom ryzyka przedstawi rozdział 9.
