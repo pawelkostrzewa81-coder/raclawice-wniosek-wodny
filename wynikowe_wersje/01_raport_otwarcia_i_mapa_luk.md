@@ -258,7 +258,7 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 | Potrzeba z rozdziału 7 | Czy jest w 5 modułach gminy | Co z tego wynika |
 |---|---|---|
 | P1 agregaty, P5 nadzór, P8 połączenie sieci, P11 hydranty i zbiorniki, P10 (paczkowarka) | Tak | Diagnoza potwierdza zgłoszony zakres |
-| P2 i P3 pomiar i ograniczenie strat, P4 większy zapas, P6 ochrona, P7 punkty poboru, P9 jakość, P10 (napełnianie cystern) | Nie, czekają na decyzje A1–A5 z pisma do gminy | Bez nich największe ryzyko (straty, 80) nie ma odpowiadającego działania, a dwa składniki kompleksowości zostają bez punktów (B.1) |
+| P2 i P3 pomiar i ograniczenie strat, P4 większy zapas, P6 ochrona, P7 punkty poboru, P9 jakość, P10 (napełnianie cystern) | Nie, czekają na decyzje A1–A5 i A7–A9 z pisma do gminy | Bez nich największe ryzyko (straty, 80) nie ma odpowiadającego działania, a dwa składniki kompleksowości zostają bez punktów (B.1) |
 | P12–P16 działania organizacyjne | Nie | Można je wykazać jako działania gminy poza zakresem dofinansowania (B.3) |
 
 - **Liczba 4 agregatów.** Systemy są trzy, a gmina ma już jeden agregat mobilny. Dokument celowo nie podaje liczby, tylko wymaga bilansu mocy. Czwarty trzeba uzasadnić osobnym obiektem, np. hydrofornią oddaloną od ujęcia.
