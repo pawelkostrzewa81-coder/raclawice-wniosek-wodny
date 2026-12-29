@@ -1,6 +1,6 @@
 ---
 title: "Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice"
-subtitle: "Wersja robocza – rozdziały 1, 2.1, 4.1, 5 i 6.1"
+subtitle: "Wersja robocza – rozdziały 1, 2.1, 4.1, 5, 6.1 i 6.2"
 date: "Grudzień 2026 r."
 lang: pl
 ---
@@ -519,3 +519,80 @@ O ocenie decyduje poważniejszy z dwóch skutków. Dla zdarzeń, które powoduj�
 Wynik porządkuje priorytety, ale nie jest pomiarem fizycznym: ryzyko o wartości 80 nie jest dokładnie dwa razy większe niż ryzyko o wartości 40. Metoda służy planowaniu na poziomie gminy i nie zastępuje ocen ryzyka, które ustawa nakłada na dostawcę wody.
 
 Ocenę należy aktualizować po każdej poważnej awarii, po istotnej zmianie w systemie oraz co najmniej raz na 6 lat, razem z przeglądem ocen dostawcy.
+
+## 6.2. Wyniki oceny ryzyka
+
+### Zestawienie ocen
+
+Oceniono 16 zagrożeń z tabeli 5.4. Awarie sieci podzielono na zwykłe i długotrwałe, bo różnią się częstością i skutkami. Powstało 17 pozycji, uszeregowanych według wyniku R.
+
+**Tabela 6.5. Ocena ryzyka w stanie obecnym**
+
+| Zagrożenie | Podstawa oceny | P | C | W | R | Klasa |
+|---|---|---|---|---|---|---|
+| Straty wody | Stan ciągły, 45,63%. Skracają zapas w zbiornikach z 2,8 do 1,5 doby. Usterki są naprawiane, lecz wycieków nie można zlokalizować pomiarem strefowym. | 5 | 4 | 4 | 80 | Krytyczne |
+| Brak zasilania, silny wiatr | Jedno zdarzenie (2025 r.), 2–3 doby. Brak stałych agregatów i SZR. Przydatność mobilnego agregatu do zasilania pomp niepotwierdzona. | 3 | 5 | 5 | 75 | Wysokie |
+| Brak bieżącej informacji o systemie | Stan ciągły. Zatrzymanie pompy lub wyciek mogą pozostać niezauważone do wyczerpania zapasu, a to wydłuża każdą przerwę. Brak telemetrii i cyfrowej mapy sieci. | 5 | 3 | 5 | 75 | Wysokie |
+| Sabotaż, działania hybrydowe, konflikt | Ocena ekspercka, brak zdarzeń lokalnych. Możliwe trwałe unieruchomienie kilku obiektów. Brak informacji o ochronie obiektów. | 2 | 5 | 5 | 50 | Wysokie |
+| Długotrwała awaria sieci | Jedno zdarzenie: Kościejów, 2025 r., 4–5 dni. Zabezpieczeniem są ekipy operatora i cysterna. | 3 | 4 | 4 | 48 | Wysokie |
+| Awaria ujęcia lub rury wznoszącej | Trzy awarie w jednym roku (2022), od tego czasu brak zgłoszonych. Długa naprawa odcina część gminy. Naprawy tylko doraźne. | 3 | 4 | 4 | 48 | Wysokie |
+| Pogorszenie jakości wody | Trzy przypadki w latach 2025–2026, każdy w innym systemie. Działają dezynfekcja i badania okresowe, brak pomiaru ciągłego. | 4 | 4 | 3 | 48 | Wysokie |
+| Skażenie zasobu | Brak zdarzeń, azotany niskie. Skażenie głównego ujęcia byłoby długotrwałe. Brak kanalizacji oraz danych o strefach ochronnych dwóch ujęć. | 2 | 5 | 4 | 40 | Wysokie |
+| Brak paliwa lub łączności | Brak zdarzeń; możliwe przy rozległej awarii energetycznej. Wyłącza agregat i dowóz wody. Brak potwierdzonego zapasu paliwa. | 2 | 4 | 5 | 40 | Wysokie |
+| Opady nawalne i spływ | Rozpoznane w Strategii, brak zdarzeń w wodociągu. Możliwe zanieczyszczenie jednego systemu. Częściową ochroną jest dezynfekcja. | 3 | 4 | 3 | 36 | Średnie |
+| Awarie sieci i armatury (zwykłe) | 14 awarii w latach 2023–2026, czyli 3–4 rocznie. Ogłaszane przerwy trwały od 2 do 5,5 godziny. | 4 | 2 | 4 | 32 | Średnie |
+| Uszkodzenie zbiorników, pożar | Brak zdarzeń. Zbiorniki systemu Racławice to 86% retencji. Ochroną są podwójne komory i OSP. | 2 | 5 | 3 | 30 | Średnie |
+| Susza i upał | Zagrożenie silne (hydrologiczne) i umiarkowane (hydrogeologiczne). Zasoby ujęć są dziś wystarczające; możliwe okresowe niedobory. | 3 | 3 | 3 | 27 | Średnie |
+| Zagrożenia z obszarów sąsiednich | Awaria ujęcia Kalina Lisiniec (2026 r.), naprawa następnego dnia. Operator zapewnił beczkowóz i wodę paczkowaną. | 3 | 3 | 3 | 27 | Średnie |
+| Epidemia, brak pracowników | Ocena ekspercka. Wydłuża naprawy; zastępstw nie potwierdzono. | 2 | 3 | 4 | 24 | Średnie |
+| Cyberatak | Dziś brak zdalnego sterowania, więc skutki są ograniczone. Brak procedur. | 2 | 2 | 5 | 20 | Średnie |
+| Masowa migracja | Ocena ekspercka. Przy sprawnej sieci zasoby pokrywają wzrost potrzeb; ograniczeniem jest dowóz. | 2 | 2 | 4 | 16 | Średnie |
+
+*Źródło: ocena własna według metody z rozdz. 6.1 i danych z rozdz. 5. Tam, gdzie danych brakuje, przyjęto wyższą z możliwych ocen.*
+
+![**Rysunek 6.1.** Zagrożenia według poziomu ryzyka](../raporty_i_wykresy/rys_6_1_ranking_ryzyka.png){width=16cm}
+
+Jedno zagrożenie ma klasę krytyczną, osiem wysoką, a osiem średnią. Żadne nie jest niskie.
+
+### Co wynika z oceny
+
+**Straty wody są najwyższym ryzykiem, bo osłabiają pozostałe zabezpieczenia.** Pełne zbiorniki (700 m³) wystarczyłyby przy samej sprzedaży na 2,8 doby. Straty skracają ten czas do około 1,5 doby. Podczas przerwy w zasilaniu trwającej 2–3 doby decyduje to o tym, czy woda dotrze do odbiorców.
+
+**Brak zasilania ma najcięższe udokumentowane skutki.** Uzyskuje 75 punktów, a z mocy zasady ostrożności (C = 5, W = 5) wymaga działania w pierwszej kolejności.
+
+**Brak informacji pogłębia wszystkie awarie.** Sam nie przerywa dostaw, lecz opóźnia reakcję. Dlatego zdalny nadzór ogranicza kilka ryzyk jednocześnie: skutki awarii sieci, strat i zatrzymania pomp.
+
+**Częste awarie nie są najgroźniejsze.** Zwykłe awarie sieci uzyskały 32 punkty, a rzadsza awaria długotrwała 48. Potwierdza to wniosek z rozdziału 5.2, że o zagrożeniu decydują zasięg i czas przerwy.
+
+### Oceny wrażliwe na brakujące dane
+
+Pięć ocen może się zmienić po uzupełnieniu danych. Tabela 6.6 pokazuje, w jakim zakresie.
+
+**Tabela 6.6. Warianty ocen**
+
+| Zagrożenie | Co trzeba ustalić | Wynik obecny | Wynik po zmianie |
+|---|---|---|---|
+| Brak zasilania | Czy mobilny agregat 50 kW może zasilić pompy (W = 4) | 75 | 60, nadal wysokie |
+| Brak zasilania | Czy przerwy zdarzają się co najmniej raz w roku (P = 4) | 75 | 100, krytyczne; z agregatem 80, krytyczne |
+| Straty wody | Czy straty rzeczywiście zagrażają ciągłości dostaw; przy C = 3 | 80 | 60, wysokie |
+| Długotrwała awaria sieci | Czy przerwa w Kościejowie trwała ponad dobę; jeśli krócej, C = 3 | 48 | 36, średnie |
+| Cyberatak | Stan po uruchomieniu zdalnego sterowania bez zabezpieczeń (P = 3, C = 4) | 20 | 60, wysokie |
+| Sabotaż i konflikt | Stan ogrodzeń, zamknięć i alarmów; przy W = 4 | 50 | 40, nadal wysokie |
+
+Gdyby agregat okazał się przydatny, podatność na brak zasilania spadłaby do 4 i zasada ostrożności przestałaby działać. Potrzeba nie zniknęłaby jednak: jeden agregat nie zasili jednocześnie trzech oddalonych systemów, a ryzyko pozostałoby wysokie.
+
+Wzrost ryzyka cyberataku z 20 do 60 pokazuje, że zdalne sterowanie i jego zabezpieczenia muszą powstać razem.
+
+### Kolejność działań
+
+**Tabela 6.7. Kolejność ograniczania ryzyka**
+
+| Kolejność | Zagrożenia | Kierunek działań |
+|---|---|---|
+| Pierwsza: klasa krytyczna i zasada ostrożności | Straty wody; brak zasilania; sabotaż, działania hybrydowe i konflikt | Pomiar strefowy i wymiana odcinków (8.6), zasilanie rezerwowe (8.3), ochrona obiektów (8.4) |
+| Druga: klasa wysoka | Brak bieżącej informacji; długotrwała awaria sieci; awaria ujęcia; pogorszenie jakości wody; skażenie zasobu; brak paliwa lub łączności | Zdalny nadzór (8.4), połączenia sieci (8.6), alternatywne źródła (8.1), jakość i rezerwy wody (8.2), dystrybucja poza siecią (8.5), zapas paliwa i procedury (8.7) |
+| Trzecia: klasa średnia | Opady nawalne; zwykłe awarie; zbiorniki i pożar; susza i upał; obszary sąsiednie; epidemia; cyberatak; masowa migracja | Przeglądy, utrzymanie i procedury (8.7); zabezpieczenia cyfrowe wraz ze zdalnym nadzorem (8.4) |
+
+Zdalny nadzór warto wdrażać równolegle z działaniami pierwszej kolejności. Bez pomiaru nie da się ani zlokalizować wycieków, ani wykazać poprawy.
+
+Po uzyskaniu brakujących danych oceny należy przeliczyć tą samą metodą. Ryzyko po wykonaniu działań przedstawi rozdział 9.3.

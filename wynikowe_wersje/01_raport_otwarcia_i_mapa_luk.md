@@ -244,14 +244,26 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 | W | Projekcji klimatycznych nie pobrano: portal IOŚ-PIB ma nieprawidłowy certyfikat | Uzupełnić rozdz. 5.1 ręcznie z portalu lub z analizy klimatycznej gminy. |
 | Ś | Dane o ataku (6 godzin, ok. 2,5 tys. osób) pochodzą z omówienia raportu CERT Polska w CyberDefence24 | Przed złożeniem dokumentu sprawdzić w raporcie. |
 
-## C.8. Skutek doprecyzowania metody oceny ryzyka
+## C.8. Oceny ryzyka: v6 a rozdział 6.2
 
-Rozdział 6.1 ma teraz mierzalne progi, których v6 nie miała. Oceny z v6 trzeba w rozdziale 6.2 przeliczyć:
+Rozdział 6.2 jest napisany. Oceny przeliczono według progów z 6.1, dlatego część wyników jest niższa niż w v6, ale każdą da się obronić danymi.
 
-- **Brak zasilania.** v6 przyjęła P = 4. Udokumentowano jedno zdarzenie (2025 r.), co odpowiada P = 3. Wynik spada ze 100 do **75**, z klasy krytycznej do wysokiej.
-- **Wpływ agregatu.** Jeśli mobilny agregat może zasilić ujęcie, podatność spada z W = 5 do W = 4, a wynik do **60**. Przestaje wtedy działać zasada ostrożności. Pierwszeństwo można uzasadnić tym, że jeden agregat nie obsłuży trzech systemów, albo rozszerzyć zasadę na W ≥ 4.
-- **Zasada ostrożności** (C = 5 i W = 5) bez agregatu utrzymuje dla tego zdarzenia pierwszą kolejność działań. Obejmuje też sabotaż i konflikt zbrojny (R = 50).
-- **Rejestr przerw w zasilaniu** z ZWiK lub od operatora energetycznego może uzasadnić P = 4, jeśli takie przerwy zdarzają się co najmniej raz w roku.
+| Zagrożenie | v6 | Teraz | Powód zmiany |
+|---|---|---|---|
+| Brak zasilania | 100 | 75 | Jedno udokumentowane zdarzenie: P = 3, a nie 4 |
+| Straty wody | 100 | 80 | Usterki są naprawiane, więc W = 4, a nie 5 |
+| Awaria sieci (Kościejów) | 64 | 48 | Długotrwała awaria wystąpiła raz: P = 3 |
+| Skażenie, jakość wody | 60 | 48 i 40 | Rozdzielono jakość w sieci i skażenie zasobu |
+| Sabotaż, konflikt | 50 | 50 | Bez zmian |
+| Awaria rur wznoszących | 48 | 48 | Bez zmian |
+| Susza i upał | 36 | 27 | Zasoby 149,5 m³/h są wystarczające, brak odnotowanych niedoborów: C = 3 |
+
+**Co może podważyć oceniający**
+
+- **Straty leżą dokładnie na progu klasy krytycznej (80).** Uzasadnieniem C = 4 jest skrócenie zapasu z 2,8 do 1,5 doby. Obliczenie zależy od wyjaśnienia ilości wody (C.2, nr 1).
+- **Agregat 50 kW.** Dokument przyjmuje W = 5, bo przydatność do pomp jest niepotwierdzona, i jawnie pokazuje wariant 60. Po odpowiedzi na pytanie B6 do gminy wybrać jeden wariant. Jeśli agregat zasili pompy, zasada ostrożności przestaje działać, a tabelę 6.7 trzeba poprawić.
+- **Kościejów, 4–5 dni.** Czas pochodzi z kwestionariusza, a streszczenie komunikatu wojewody sugeruje szybką naprawę. Jeśli przerwa trwała krócej niż dobę, C spada do 3, a wynik do 36.
+- **Rejestr przerw w zasilaniu** może podnieść P do 4. Wynik wzrośnie do 100 lub do 80 z agregatem.
 
 ## C.9. Kolejność prac
 
@@ -261,7 +273,7 @@ Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 |---|---|---|
 | 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
 | 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
-| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 4.1, 5 i 6.1: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
+| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 4.1, 5, 6.1 i 6.2: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
 | 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
 | 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
 | 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |
