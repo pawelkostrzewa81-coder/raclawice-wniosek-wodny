@@ -272,6 +272,18 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 - **Modernizacja zbiorników** nie zwiększa pojemności. Składnik „jakość i rezerwy” wymaga D4 albo D5 (B.1).
 - **Koszty** nie są podane w żadnej karcie. Bez nich nie powstanie rozdział 11.2.
 
+**Ustalenia z rozdziałów 2 i 4**
+
+| Waga | Ustalenie | Skutek lub pytanie |
+|---|---|---|
+| K | „Domy opieki / DPS – 69 osób” to prawdopodobnie ŚDS w Kościejowie z filią w Marchocicach (średnio 56,5 uczestnika w 2025 r., raport o stanie gminy, s. 78). Strategia (s. 32) stwierdza brak całodobowej opieki. | Nie nazywać placówki DPS: kontrola łatwo to podważy. **Gmina:** pytanie C4. |
+| K | v6 podaje 2 placówki oświatowe i 433 osoby. Według raportu (s. 54) jest jedna szkoła, 297 uczniów i dzieci. | 136 osób personelu to mało prawdopodobna liczba. **Gmina:** sprostować. |
+| K | Miejscowość Racławice zasilają prawdopodobnie dwa systemy | **ZWiK (pytanie 5):** skąd wodę mają szkoła, ośrodek zdrowia i remiza? Jeśli z Dziemięrzyc, zapas trwa tylko 5–14 godzin. |
+| W | Klonów: wspólna przerwa z Kaliną Rędziny i Kaliną Lisiniec 14.05.2026, więc nie wiadomo, który system go zasila | Uzupełnia C.2, nr 5. **ZWiK:** potwierdzić. |
+| W | Zapas na 13–17 dób w scenariuszu A wymaga zamknięcia sieci w ciągu 4 godzin i pobrania wody bez prądu | Zastępuje wartości 13,6–81,8 doby z v6, które pomijały te warunki. |
+| W | Czasy obiegu cysterny (1,5–3 godziny) są założeniem | Sprawdzić przejazdem próbnym; łatwy dowód do dokumentu. |
+| Ś | Brak mapy i schematu systemów | Potrzebne do rozdziału 2.3 i załączników. |
+
 ## C.8. Oceny ryzyka: v6 a rozdział 6.2
 
 Rozdział 6.2 jest napisany. Oceny przeliczono według progów z 6.1, dlatego część wyników jest niższa niż w v6, ale każdą da się obronić danymi.
@@ -301,7 +313,7 @@ Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 |---|---|---|
 | 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
 | 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
-| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 3, 4.1, 5, 6.1, 6.2, 7 i 8: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
+| **Gotowe** (wersja robocza) | Rozdziały 1–8: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
 | 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
 | 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
 | 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |

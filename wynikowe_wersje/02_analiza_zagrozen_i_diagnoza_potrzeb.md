@@ -1,6 +1,6 @@
 ---
 title: "Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice"
-subtitle: "Wersja robocza – rozdziały 1, 2.1, 3, 4.1, 5, 6.1, 6.2, 7 i 8"
+subtitle: "Wersja robocza – rozdziały 1–8"
 date: "Grudzień 2026 r."
 lang: pl
 ---
@@ -158,6 +158,90 @@ Pod koniec 2008 r. gmina liczyła 2 541 mieszkańców, na koniec 2021 r. – 2 4
 1. Rozproszona zabudowa i długa sieć zwiększają znaczenie zdalnego nadzoru oraz szybkiego lokalizowania awarii.
 2. Około 378 osób spoza sieci wymaga rozwiązań niezależnych od wodociągu.
 3. Struktura wieku wymaga dostaw wody dostępnych dla osób o ograniczonej sprawności.
+
+## 2.2. Własność i operator
+
+**Tabela 2.3. Podział odpowiedzialności**
+
+| Obszar | Gmina Racławice | ZWiK w Miechowie |
+|---|---|---|
+| Własność ujęć i stacji wodociągowych | Właściciel | Użytkuje je i obsługuje |
+| Codzienna dostawa wody, naprawy, badania jakości | Nadzór nad zadaniem własnym | Wykonawca; prowadzi pogotowie wodociągowe |
+| Taryfa | – | Przygotowuje ją; zatwierdza organ regulacyjny |
+| Woda na cele przeciwpożarowe | Płatnik | Dostawca |
+| Zaopatrzenie w wodę w kryzysie | Odpowiada wójt (tabela 1.1) | Udostępnia sprzęt i ekipy |
+
+*Źródło: załącznik do taryfy z 2026 r., przepisy z tabeli 1.1.*
+
+ZWiK w Miechowie działa na podstawie decyzji Wójta Gminy Racławice z 11 grudnia 2019 r. (znak: BGK 7030.D.1.19). Obowiązująca taryfa została zatwierdzona 1 kwietnia 2026 r. na 3 lata.
+
+Podział ten ma znaczenie w kryzysie. Gmina odpowiada za dostęp do wody, lecz wiedza o sieci i ekipy techniczne są u operatora, który obsługuje także Gminę Miechów. Zasady współpracy w sytuacji, gdy oba obszary potrzebują pomocy jednocześnie, powinno określać osobne porozumienie (P13).
+
+## 2.3. Układ pięciu systemów
+
+Na terenie gminy operator wyróżnia pięć systemów wodociągowych. Trzy mają ujęcia w gminie. Dwa pozostałe noszą nazwy miejscowości spoza gminy, a z komunikatów operatora wynika, że co najmniej jeden z nich zasila jej skrajną część.
+
+**Tabela 2.4. Systemy wodociągowe i zasilane miejscowości**
+
+| System | Zasilane miejscowości | Podstawa ustalenia |
+|---|---|---|
+| Racławice | Dosłońce, Głupczów, Górka Kościejowska, Kościejów, Miroszów; część Klonowa i Racławic | Strategia z 2009 r., komunikaty i badania wody 2025–2026 |
+| Dziemięrzyce | Dziemięrzyce, Janowiczki, Marchocice; pozostała część Klonowa i Racławic | Strategia z 2009 r., badania wody 2026 |
+| Góry Miechowskie | Góry Miechowskie (część) | Kwestionariusz operatora; według Strategii z 2009 r. miejscowość zasilało ujęcie Dziemięrzyce |
+| Kalina Lisiniec (poza gminą) | Góry Miechowskie (część) | Komunikat z 10.08.2026 |
+| Kalina Rędziny (poza gminą) | Możliwe, że część Klonowa | Wspólna przerwa w Kalinie Rędziny, Kalinie Lisiniec i Klonowie 14.05.2026 |
+
+> **[DO POTWIERDZENIA]** Układ odtworzono z publicznych źródeł z różnych lat. Operator powinien potwierdzić granice systemów i liczbę odbiorców w każdym z nich oraz przekazać mapę i schemat sieci.
+
+Z układu wynikają trzy ważne cechy:
+
+1. **Racławice są zasilane prawdopodobnie z dwóch systemów.** Tam mieszczą się urząd, szkoła, ośrodek zdrowia i największy punkt ewakuacji. Trzeba ustalić, z którego systemu korzysta każdy z tych obiektów, bo zapas wody w obu bardzo się różni.
+2. **Systemy nie wspierają się nawzajem.** Nie wskazano czynnych połączeń, przez które jeden system mógłby zasilić drugi.
+3. **Część Gór Miechowskich zależy od ujęcia poza gminą.** Jej bezpieczeństwo wymaga uzgodnień z operatorem i Gminą Miechów.
+
+## 2.4. Ujęcia, uzdatnianie i zbiorniki
+
+**Tabela 2.5. Ujęcia wody w gminie**
+
+| Ujęcie | Zasoby | Średni pobór | Maksymalny pobór | Pozwolenie do | Strefa ochronna |
+|---|---|---|---|---|---|
+| Racławice | 81 m³/h | 774 m³/d | 995 m³/d | 3.04.2039 | Brak informacji |
+| Dziemięrzyce | 62 m³/h | 503 m³/d | 632 m³/d | 14.01.2032 | Brak informacji |
+| Góry Miechowskie | 6,5 m³/h | 10 m³/d* | Do wyjaśnienia | 2052 r. | Ustanowiona bezterminowo |
+| **Razem** | **149,5 m³/h** | **1 287 m³/d** | – | – | – |
+
+*Źródło: kwestionariusz ZWiK w Miechowie. Gwiazdka: operator podał 10 m³/h, czyli więcej niż zasoby ujęcia; przyjęto jednostkę m³/d do czasu sprostowania. Pobory z ujęć nie zgadzają się z bilansem wody (rozdz. 3.1).*
+
+Wszystkie ujęcia korzystają z wód podziemnych. Przy pracy ciągłej mogłyby dostarczyć do 3 588 m³ na dobę, a woda wtłaczana do sieci według bilansu to około 459 m³, czyli 13% tej ilości. Rezerwa zasobów jest duża, o ile pozwalają na nią pozwolenia i wydajność studni. Pozwolenie dla ujęcia Dziemięrzyce wygasa najwcześniej, dlatego jego odnowienie warto przygotować z wyprzedzeniem.
+
+Woda nie wymaga uzdatniania poza dezynfekcją podchlorynem sodu (rozdz. 3.3).
+
+**Tabela 2.6. Zbiorniki wody czystej**
+
+| Miejsce | Zbiorniki | Pojemność | Udział w zapasie gminy |
+|---|---|---|---|
+| System Racławice (Dosłońce) | 2 żelbetowe po 300 m³ | 600 m³ | 86% |
+| System Dziemięrzyce | 2 stalowe po 50 m³ | 100 m³ | 14% |
+| System Góry Miechowskie | Nie wykazano | – | – |
+
+## 2.5. Sieć wodociągowa
+
+**Tabela 2.7. Sieć według systemów**
+
+| System | Długość | Materiał |
+|---|---|---|
+| Dziemięrzyce | ok. 45 km | PE i PVC, 90–160 mm |
+| Racławice | ok. 38 km | PE i PVC, 90–160 mm |
+| Góry Miechowskie | 2,0 km | Stal ocynkowana |
+| **Razem** | **85,2 km** | 98% tworzywa sztuczne |
+
+*Źródło: ZWiK w Miechowie (długość łączna i materiał), Strategia Gminy na lata 2009–2015 (podział między Racławice i Dziemięrzyce).*
+
+Sieć powstała głównie w latach 90. XX w. W 2009 r. miała 83 km i 755 przyłączy, dziś ma 85,2 km i 911 odbiorców. Przybywa więc przede wszystkim odbiorców, a nie nowych rur. Rok budowy i średnice poszczególnych odcinków musi uzupełnić operator, podobnie jak liczbę i stan hydrantów.
+
+Dziemięrzyce są systemem o najdłuższej sieci i jednocześnie o sześciokrotnie mniejszych zbiornikach niż Racławice. To najsłabiej zabezpieczony z dwóch głównych systemów.
+
+Część sieci przebiega w rejonie pola bitwy racławickiej, uznanego za Pomnik Historii. Roboty ziemne na tym obszarze trzeba wcześniej uzgodnić z konserwatorem zabytków.
 
 # 3. Stan techniczny i zdolność operacyjna
 
@@ -377,6 +461,93 @@ Celem gminy powinna być zdolność dostarczenia wody na **poziomie niezbędnym:
 
 Poziom minimalny obejmuje także potrzeby zwierząt gospodarskich, lecz wskaźnik 7,5 dm³ odnosi się do liczby ludności. W gminie rolniczej rzeczywiste potrzeby hodowli mogą być większe i wymagają osobnego ustalenia na podstawie pogłowia.
 
+## 4.2. Obiekty priorytetowe i punkty ewakuacji
+
+Obiekty te wymagają wody w pierwszej kolejności albo w kryzysie staną się miejscem pobytu wielu osób.
+
+**Tabela 4.4. Obiekty priorytetowe i ich potrzeby na dobę**
+
+| Obiekt | Liczba osób | Poziom fizjologiczny | Poziom niezbędny |
+|---|---|---|---|
+| Ośrodek zdrowia w Racławicach | 12 | 0,03 m³ | 0,18 m³ |
+| Placówka opiekuńcza wykazana jako „domy opieki / DPS” | 69 | 0,17 m³ | 1,04 m³ |
+| Szkoła Podstawowa w Racławicach z oddziałami przedszkolnymi | 433 | 1,08 m³ | 6,50 m³ |
+| Punkt ewakuacji: remiza OSP Racławice | 200 | 0,50 m³ | 3,00 m³ |
+| Punkt ewakuacji: remiza OSP Miroszów | 100 | 0,25 m³ | 1,50 m³ |
+| Punkt ewakuacji: remiza OSP Dziemięrzyce | 250 | 0,63 m³ | 3,75 m³ |
+
+*Źródło: liczba osób według gminy; obliczenie jak w tabeli 4.2. Osób z gminy nie należy dodawać do potrzeb ludności, bo są już w nich ujęte. Tabela służy do planowania rozdziału wody.*
+
+> **[DO POTWIERDZENIA]** Raport o stanie gminy podaje w roku szkolnym 2025/2026 297 uczniów i dzieci w oddziałach przedszkolnych; wykazane 433 osoby obejmują także personel, lecz różnica 136 osób wymaga wyjaśnienia. W gminie nie ma całodobowej placówki opieki. Pozycja „domy opieki / DPS” to prawdopodobnie Środowiskowy Dom Samopomocy w Kościejowie z filią w Marchocicach.
+
+### Kolejność zaopatrzenia
+
+1. **Ośrodek zdrowia i osoby niesamodzielne w domach** – brak wody bezpośrednio zagraża ich zdrowiu.
+2. **Czynne punkty ewakuacji** – wielu ludzi w jednym miejscu, bez własnych zapasów.
+3. **Placówka opiekuńcza** – w godzinach pracy; potem jej uczestnicy wracają do domów i należą do pierwszej grupy.
+4. **Szkoła** – przy dłuższej przerwie zajęcia można zawiesić, a budynek wykorzystać jako punkt wydawania wody.
+5. **Gospodarstwa ze zwierzętami** – według pogłowia, wodą niekoniecznie pakowaną.
+
+Gmina ma także Klub Senior+ w Miroszowie (15 miejsc) i placówkę wsparcia dziennego dla dzieci w Klonowie. Mogą one pomóc w dotarciu do osób potrzebujących wsparcia.
+
+Kościejów, gdzie działa środowiskowy dom samopomocy, był w 2025 r. bez wody przez 4–5 dni **[czas do potwierdzenia]**. Dla żadnego z obiektów nie potwierdzono własnego źródła wody ani zasilania rezerwowego.
+
+## 4.3. Scenariusze kryzysowe
+
+Sprawdzono trzy zdarzenia, które wystąpiły w gminie lub wynikają z jej słabych punktów. Każde porównano z potrzebami z rozdziału 4.1 i obecnymi możliwościami.
+
+### Scenariusz A. Brak zasilania w całej gminie przez 3 doby
+
+Przebieg odpowiada zdarzeniu z 2025 r., kiedy prądu nie było przez 2–3 dni. Przy zwykłym poborze woda skończy się w Dziemięrzycach po około 5–14 godzinach, a w systemie Racławice po około 19–53 godzinach (tabela 3.5).
+
+O wyniku decydują **pierwsze godziny**. Jeśli sieć pozostanie otwarta, zapas odpłynie, w dużej części przez nieszczelności. Jeśli operator zamknie odpływ ze zbiorników, woda zostanie do wydawania z cystern i punktów.
+
+**Tabela 4.5. Zapas wody w zależności od decyzji**
+
+| Decyzja | Woda pozostała w zbiornikach | Na ile dób wystarczy na poziomie niezbędnym |
+|---|---|---|
+| Brak reakcji | 0 m³ po 1–2 dobach | 0 |
+| Zamknięcie odpływu po 4 godzinach, pobór według bilansu | ok. 625 m³ | ok. 17 |
+| Zamknięcie odpływu po 4 godzinach, pobór podany przez operatora | ok. 487 m³ | ok. 13 |
+
+*Obliczenie własne dla pełnych zbiorników i potrzeb 35,42 m³ na dobę.*
+
+Zamknięcie sieci jest rozwiązaniem ostatecznym. Pozbawia mieszkańców wody w kranach i osłabia ochronę przeciwpożarową, a otwarcie sieci wymaga później płukania i badań. Wymaga też możliwości pobrania wody ze zbiorników bez prądu, której dziś nie potwierdzono. **Zasilanie rezerwowe pozwala uniknąć tego wyboru.**
+
+### Scenariusz B. Skażenie głównego systemu
+
+Woda płynie, lecz nie nadaje się do picia do czasu płukania i badań. Zapas 600 m³ w systemie Racławice jest niedostępny. Wodę trzeba dowieźć ze sprawnego systemu. Dla bezpieczeństwa założono potrzeby całej gminy, bo liczby odbiorców w poszczególnych systemach nie potwierdzono.
+
+**Tabela 4.6. Ile wody dowiezie jedna cysterna w 12 godzin**
+
+| Czas jednego obiegu | Liczba kursów | Ilość wody | Osiągnięty poziom |
+|---|---|---|---|
+| 1,5 godziny | 8 | 40 m³ | Niezbędny (35,42 m³) |
+| 2 godziny | 6 | 30 m³ | Minimalny (17,71 m³) |
+| 3 godziny | 4 | 20 m³ | Minimalny (17,71 m³) |
+
+*Obieg obejmuje napełnienie, dojazd, rozdział i powrót. Czasy są założeniem do sprawdzenia podczas ćwiczeń.*
+
+Poziom niezbędny jest osiągalny tylko wtedy, gdy obieg trwa nie dłużej niż półtorej godziny, a cysterna, ciągnik i kierowca pracują bez przerwy. Szybkie napełnianie i rozdział wody w opakowaniach skracają obieg. Awaria jedynej cysterny przerywa dostawy.
+
+### Scenariusz C. Awaria sieci w rejonie Dosłońca
+
+Założono, że bez wody jest około 700 osób **[do potwierdzenia]**, jak według doniesień w kwietniu 2025 r. Ich potrzeby wynoszą 1,75 m³ na dobę na poziomie fizjologicznym i 10,50 m³ na poziomie niezbędnym.
+
+Wystarczą 3 kursy cysterny na dobę. **Z awarią lokalną gmina powinna sobie poradzić**, jeśli ma skąd napełnić cysternę. Połączenia zapasowe skróciłyby jednak przerwę lub całkowicie jej zapobiegły.
+
+### Porównanie scenariuszy
+
+**Tabela 4.7. Zdolność dostaw w stanie obecnym**
+
+| Scenariusz | Potrzeba na dobę | Ocena obecnej zdolności | Czego brakuje |
+|---|---|---|---|
+| A. Brak zasilania, 3 doby | 35,42 m³ | **Niewystarczająca** | Stałych agregatów, zapasu w Dziemięrzycach, sposobu pobrania wody bez prądu |
+| B. Skażenie głównego systemu | 35,42 m³ | **Niepewna**, zależna od jednej cysterny | Szybkiego napełniania, wody pakowanej, alternatywnego źródła |
+| C. Awaria w rejonie Dosłońca | 10,50 m³ | Wystarczająca przy sprawnej cysternie | Połączeń zapasowych |
+
+Najtrudniejsze byłoby połączenie scenariuszy A i B, czyli skażenie sieci po długim braku ciśnienia. Zapas w zbiornikach byłby wtedy niepewny, a cysterny nie byłoby czym napełnić bez źródła niezależnego od prądu. Uzasadnia to działania D2, D6 i D11 z rozdziału 8.
+
 # 5. Identyfikacja zagrożeń
 
 Rozdział odpowiada na trzy pytania: co może przerwać lub pogorszyć dostawy wody, jakie są na to dowody i jak gmina jest dziś zabezpieczona. Ocena punktowa ryzyka znajduje się w rozdziale 6.2.
@@ -550,7 +721,7 @@ Dezinformacja nie wymaga dostępu do obiektów. Fałszywa wiadomość o skażeni
 
 Bezpieczeństwo dostaw zależy też od obiektów poza granicami gminy:
 
-- **Ujęcie Kalina Lisiniec.** Zasila część Gór Miechowskich. Jego awaria w sierpniu 2026 r. pozbawiła tych mieszkańców wody, choć ujęcia na terenie gminy działały.
+- **Ujęcie Kalina Lisiniec.** Zasila część Gór Miechowskich. Jego awaria w sierpniu 2026 r. pozbawiła tych mieszkańców wody, choć ujęcia na terenie gminy działały. Możliwe, że z ujęć poza gminą korzysta też część Klonowa (rozdz. 2.3).
 - **Wspólny operator.** ZWiK w Miechowie obsługuje także inne gminy. Przy rozległym zdarzeniu jego ekipy, beczkowóz i paczkowarka będą potrzebne w wielu miejscach naraz.
 - **Sieć energetyczna.** Awaria poza gminą może odciąć prąd na jej terenie.
 - **Zasób wód podziemnych.** Zanieczyszczenie lub nadmierny pobór w gminach sąsiednich może wpłynąć na wspólny zbiornik wód.
