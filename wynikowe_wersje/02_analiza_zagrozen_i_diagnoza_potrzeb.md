@@ -1,6 +1,6 @@
 ---
 title: "Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice"
-subtitle: "Wersja robocza – rozdziały 1–9 (bez 6.3)"
+subtitle: "Wersja robocza – rozdziały 1–10 (bez 6.3)"
 date: "Grudzień 2026 r."
 lang: pl
 ---
@@ -1462,3 +1462,133 @@ Ryzyko obliczono metodą z rozdziału 6.1. Działania zmniejszają głównie pod
 ### Warunki utrzymania efektu
 
 Prognoza zakłada, że agregaty są co miesiąc sprawdzane, paliwo jest dostępne, alarmy ktoś odbiera przez całą dobę, a obsługa potrafi przejść na sterowanie ręczne. Jeśli któryś z tych warunków nie jest spełniony, podatność trzeba ocenić wyżej. Zasady utrzymania opisuje rozdział 11.3.
+
+# 10. Klimat, środowisko i dostępność
+
+Rozdział sprawdza trzy rzeczy: czy działania z rozdziału 8 będą skuteczne w zmieniającym się klimacie, czy nie zaszkodzą środowisku i czy skorzysta z nich każdy mieszkaniec. Wynikające stąd wymagania obowiązują przy projektowaniu, budowie i użytkowaniu.
+
+## 10.1. Odporność na zmiany klimatu
+
+Ocenę przeprowadzono według podejścia z wytycznych Komisji Europejskiej (2021/C 373/01). Najpierw ustalono, jak bardzo wodociąg jest wrażliwy na dane zjawisko i czy zjawisko to występuje w gminie. Z obu ocen wynika podatność.
+
+**Tabela 10.1. Podatność systemu na zjawiska klimatyczne**
+
+| Zjawisko | Wrażliwość | Występowanie w gminie | Podatność | Podstawa |
+|---|---|---|---|---|
+| Silny wiatr, burze | Wysoka: brak prądu zatrzymuje pompy | Wysokie | **Wysoka** | Zdarzenie z 2025 r., 2–3 doby |
+| Susza | Średnia: ujęcia podziemne, duża rezerwa zasobów | Wysokie | **Wysoka** | Strategia, s. 68: silne zagrożenie suszą hydrologiczną |
+| Upał | Średnia: większy pobór, gorsza jakość wody | Średnie | Średnia | Ocena ekspercka, brak danych lokalnych |
+| Opady nawalne, spływ, erozja | Wysoka: możliwe skażenie i odsłonięcie rur | Średnie | **Wysoka** | Strome stoki lessowe, brak zdarzeń w wodociągu |
+| Mróz | Średnia: hydranty, przyłącza, punkty poboru | Średnie | Średnia | Strategia, s. 12 |
+| Powódź rzeczna | Wysoka: możliwe zalanie ujęcia | Niskie | Średnia | Strategia, s. 64: brak zagrożenia powodziowego od rzek |
+
+*Zasada oceny: wysoka podatność oznacza co najmniej jedną ocenę wysoką i jedną średnią. Ocena wysoka połączona z niską daje podatność średnią.*
+
+Rury i zbiorniki będą służyć przez kilkadziesiąt lat, dlatego trzeba je projektować na przyszłe warunki, a nie tylko na dzisiejsze. Do czasu uzupełnienia projekcji (rozdz. 5.1) przyjęto ostrożnie, że susze, upały i gwałtowne opady nie będą słabnąć.
+
+**Tabela 10.2. Rozwiązania zwiększające odporność**
+
+| Zjawisko | Rozwiązanie | Wymaganie techniczne | Działania | Ryzyko: dziś → po wszystkich działaniach |
+|---|---|---|---|---|
+| Silny wiatr, burze | Zasilanie niezależne od linii napowietrznych | Praca przez 3 doby; urządzenia na zewnątrz odporne na wiatr i upadek gałęzi | D6, D16 | 75 → 30 |
+| Susza i upał | Mniejsze straty, większy zapas, połączenie systemów, źródło awaryjne | Pomiar poziomu wody w studniach; urządzenia pracujące w wysokiej temperaturze | D2, D4, D12, D13 | 27 → 18 |
+| Opady nawalne | Uszczelnienie studni i zbiorników, pomiar mętności | Elektryka i paliwo powyżej poziomu podtopień; rury zabezpieczone przed rozmyciem na stokach | D3, D5, D7, D12 | 36 → 24 |
+| Mróz | Ułożenie rur poniżej strefy przemarzania | Armatura i punkty poboru odporne na mróz lub z możliwością opróżnienia | D1, D11, D12, D14 | Ujęte w awariach sieci: 32 → 16 |
+
+*Wartości ryzyka pochodzą z tabeli 9.8.*
+
+Skuteczność sprawdza się na bieżąco: przez poziom wody w studniach, mętność i liczbę przerw w zasilaniu. Trwały spadek poziomu wody powinien uruchomić ograniczenie poboru i przegląd zasobów, zanim zabraknie wody.
+
+> **[DO UZUPEŁNIENIA]** Poziomy wody w studniach z ostatnich lat (operator) oraz położenie każdego obiektu względem dróg spływu wody (wizja w terenie).
+
+### Emisje i efektywność energetyczna
+
+Wytyczne wymagają szczegółowej analizy emisji, gdy przekraczają one 20 000 ton CO₂ rocznie. Ten poziom jest nieosiągalny dla wodociągu Racławice. Przy przyjętym ostrożnie wskaźniku 0,7 kg CO₂ na kWh odpowiadałby zużyciu około 170 kWh na każdy m³ wtłoczonej wody. Podniesienie 1 m³ wody o 100 m wymaga teoretycznie tylko około 0,3 kWh. **Szczegółowa analiza emisji nie jest więc potrzebna.**
+
+Zasada „efektywność energetyczna przede wszystkim” oznacza tu przede wszystkim **niepompowanie wody, która wycieka**. Ograniczenie strat do 35% zmniejszyłoby ilość tłoczonej wody o 27 400 m³ rocznie, czyli o około 16%. O podobną część powinno spaść zużycie energii na jej tłoczenie. Pozostałe środki to:
+
+- sprawne pompy dobrane do rzeczywistego poboru, z regulacją obrotów,
+- obniżenie ciśnienia tam, gdzie jest ono zbyt wysokie,
+- praca agregatów tylko podczas przerw w zasilaniu i prób.
+
+## 10.2. Zasada „nie czyń poważnych szkód”
+
+Działania sprawdzono pod kątem sześciu celów środowiskowych z rozporządzenia (UE) 2020/852.
+
+**Tabela 10.3. Wpływ na cele środowiskowe**
+
+| Cel środowiskowy | Możliwy wpływ | Wymagania | Ocena |
+|---|---|---|---|
+| Łagodzenie zmian klimatu | Emisje agregatów i robót; oszczędność energii dzięki mniejszym stratom | Agregaty spełniające normy emisji, praca tylko rezerwowa, sprawne pompy | Brak poważnej szkody; korzyść po ograniczeniu strat |
+| Adaptacja do zmian klimatu | Większa odporność na wiatr, suszę i opady | Rozwiązania z tabeli 10.2 | Wpływ pozytywny |
+| Ochrona zasobów wodnych | Mniejszy pobór dzięki ograniczeniu strat; ryzyko przy źródle awaryjnym i płukaniu sieci | Pobór w granicach pozwoleń; woda z chlorem nie trafia do cieków i źródeł bez odchlorowania | Brak poważnej szkody |
+| Gospodarka o obiegu zamkniętym | Odpady budowlane, stare rury i hydranty, opakowania po wodzie | Segregacja, przekazanie metali do odzysku, zbiórka opakowań w punktach wydawania | Brak poważnej szkody |
+| Zapobieganie zanieczyszczeniom | Paliwo, spaliny, hałas, pył i środki do dezynfekcji | Zbiorniki paliwa dwuścienne lub z wanną wychwytową, obudowy wyciszające, zasady przechowywania podchlorynu, sorbenty | Brak poważnej szkody po spełnieniu wymagań |
+| Ochrona przyrody | Prace w pobliżu siedlisk i drzew | Sprawdzenie trasy i terminów robót, zasady z rozdziału 10.3 | Do potwierdzenia po ustaleniu trasy D12 |
+
+Obie jednolite części wód podziemnych w granicach gminy (PLGW2000114 i PLGW2000132) są w stanie dobrym (Strategia, s. 66). Działania nie mogą go pogorszyć. Dlatego paliwa i środków chemicznych nie wolno składować bez zabezpieczenia w pobliżu studni, a planowane źródło awaryjne (D2) wymaga sprawdzenia wpływu na sąsiednie ujęcia.
+
+Przy pełnym użyciu paczkowarki na poziomie fizjologicznym powstaje około 5 900 pustych opakowań na dobę. Ich zbiórkę trzeba zaplanować razem z rozdziałem wody.
+
+## 10.3. Ochrona przyrody, drzew i krajobrazu
+
+### Obszary chronione
+
+Cała gmina leży w Obszarze Chronionego Krajobrazu Wyżyny Miechowskiej. Na jej terenie Strategia wymienia cztery rezerwaty, pięć obszarów Natura 2000 i sześć pomników przyrody, w tym cztery drzewa i dwa źródła (s. 14–16).
+
+**Tabela 10.4. Obszary cenne w pobliżu planowanych działań**
+
+| Obszar | Położenie | Przedmiot ochrony | Znaczenie dla działań |
+|---|---|---|---|
+| Rezerwat „Wały”, Natura 2000 PLH120017 | W pobliżu Dosłońca | Murawy i ciepłolubne zarośla, dziewięćsił popłocholistny | Możliwa bliskość trasy D12, zbiorników i hydroforni |
+| Natura 2000 Kalina-Lisiniec PLH120007 | Zbocze w rejonie Kaliny Lisiniec | Murawy, obuwik pospolity | Sprawdzić odległość od trasy D12 |
+| Rezerwaty „Sterczów-Ścianka”, „Dąbie” i „Opalonki” | Klonów | Murawy, zarośla, storczyki | Prace przy sieci i hydrantach w Klonowie |
+| Pomnik Historii – teren bitwy racławickiej | Racławice, Dziemięrzyce, Janowiczki | Krajobraz i zabytki | Uzgodnienie robót ziemnych i nowych obiektów z konserwatorem |
+
+Murawy na stromych, suchych zboczach są wrażliwe na rozkopanie. Szkody trudno odwrócić, bo rośliny te potrzebują ubogiej, nienaruszonej gleby. **Trasa wodociągu D12 powinna więc omijać rezerwaty i obszary Natura 2000**, a rury najlepiej prowadzić w pasie istniejących dróg.
+
+> **[DO UZUPEŁNIENIA]** Trasa wodociągu D12 naniesiona na mapę obszarów chronionych oraz ustalenie, czy potrzebna jest decyzja o środowiskowych uwarunkowaniach lub ocena wpływu na obszary Natura 2000.
+
+### Drzewa i zieleń
+
+Gmina nie przewiduje wycinki drzew ani krzewów. Przy wszystkich działaniach stosuje się „Standard ochrony drzew i innych form zieleni” zalecany przez Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej **[do potwierdzenia przez gminę]**.
+
+**Tabela 10.5. Ochrona drzew na kolejnych etapach**
+
+| Etap | Wymagania |
+|---|---|
+| Projektowanie | Spis drzew i krzewów w pasie robót, wyznaczenie stref ochrony korzeni, trasa omijająca drzewa |
+| Budowa | Ogrodzenie stref ochrony; zakaz składowania materiałów i ruchu ciężkiego sprzętu pod koronami; przy korzeniach przewiert lub wykop ręczny; nadzór osoby znającej się na drzewach |
+| Użytkowanie | Kontrola stanu drzew przez co najmniej 3 lata, podlewanie i zabiegi naprawcze, odtworzenie zieleni po robotach |
+
+Gdyby wycinka okazała się nieunikniona, na przykład ze względów bezpieczeństwa, gmina posadzi w zamian rodzime gatunki drzew lub krzewów dostosowane do siedliska. Nie należy ich sadzić bezpośrednio nad rurami ani na murawach.
+
+Drzewa przy liniach energetycznych i obiektach wodociągowych wymagają regularnych przeglądów. Ogranicza to skutki wichur bez zbędnej wycinki.
+
+## 10.4. Dostępność i równe traktowanie
+
+Woda w kryzysie musi trafić do każdego, bez względu na wiek, płeć, sprawność, pochodzenie, wyznanie, poglądy czy orientację. Wymaga to dostosowania sposobu jej wydawania, bo jednakowe zasady dla wszystkich wykluczyłyby część mieszkańców.
+
+**Ciężar wody jest realną barierą.** Na poziomie niezbędnym jedna osoba potrzebuje 15 litrów na dobę, czyli 15 kg. Dwuosobowe gospodarstwo musi przynieść 30 kg dziennie. Około 530 mieszkańców jest w wieku poprodukcyjnym i część z nich nie zrobi tego bez pomocy.
+
+**Tabela 10.6. Potrzeby mieszkańców i rozwiązania**
+
+| Grupa mieszkańców | Bariera | Rozwiązanie |
+|---|---|---|
+| Osoby starsze i z ograniczoną sprawnością ruchową | Odległość, ciężar, kolejki | Dowóz do domu, punkty bez progów, krany dostępne z wózka, miejsca do siedzenia, opakowania najwyżej 1-litrowe |
+| Osoby niewidome i słabowidzące | Nieczytelne oznaczenia | Kontrastowe, duże napisy, komunikaty głosowe, pomoc na miejscu |
+| Osoby głuche i słabosłyszące | Komunikaty przez syreny i megafony | SMS, informacja pisemna i obrazkowa |
+| Osoby z niepełnosprawnością intelektualną i zaburzeniami psychicznymi | Złożone komunikaty, stres | Prosty język, piktogramy, współpraca ze Środowiskowym Domem Samopomocy |
+| Rodziny z małymi dziećmi, kobiety w ciąży | Większe potrzeby, trudność w staniu w kolejce | Pierwszeństwo, woda o potwierdzonej jakości do przygotowania posiłków dla niemowląt |
+| Osoby spoza sieci, bez samochodu lub telefonu | Brak dostępu i informacji | Punkty poboru lub dowóz, powiadamianie przez sołtysów i OSP |
+| Osoby nieznające języka polskiego | Niezrozumiałe informacje | Piktogramy i krótkie komunikaty w innych językach |
+
+### Wymagania dla obiektów i usług
+
+- **Punkty poboru i wydawania wody** spełniają zasady dostępności architektonicznej: utwardzone dojście, miejsce na manewr wózkiem, oświetlenie i czytelne oznaczenie.
+- **Informacja** jest nadawana co najmniej dwoma sposobami jednocześnie. Strona internetowa spełnia wymagania dostępności cyfrowej.
+- **Lista osób wymagających dowozu** powstaje przed kryzysem we współpracy z pomocą społeczną. Zgłoszenie jest dobrowolne, a dane są chronione.
+- **Osoby wydające wodę** są przeszkolone w pomocy osobom ze szczególnymi potrzebami. Osoba z psem asystującym ma zapewniony wstęp.
+- **Urządzenia techniczne**, takie jak pompy, agregaty i szafy sterownicze, nie są przeznaczone dla mieszkańców. Wymagania dotyczą ich tylko w zakresie bezpieczeństwa otoczenia i ergonomii obsługi.
+
+Skuteczność rozwiązań należy sprawdzać podczas corocznego ćwiczenia z udziałem osób starszych i z niepełnosprawnościami. Ich uwagi powinny trafić do planu zaopatrzenia w wodę (P12).

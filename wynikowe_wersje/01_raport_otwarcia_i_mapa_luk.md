@@ -294,6 +294,17 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 - **Wydajność paczkowarki 500 l/h jest wymaganiem, a nie parametrem oferty.** Sprawdzić przy wycenie; przy mniejszej wydajności przeliczyć tabelę 9.2.
 - **Punkt 6.3 (punkty krytyczne systemu) nie jest napisany.**
 
+**Ustalenia z rozdziału 10**
+
+| Waga | Ustalenie | Co zrobić |
+|---|---|---|
+| K | Trasa D12 może przebiegać blisko rezerwatu „Wały” (PLH120017) i obszaru Kalina-Lisiniec (PLH120007) | Nanieść trasę na mapę obszarów chronionych. Ustalić, czy potrzebna jest decyzja środowiskowa: może wydłużyć przygotowanie i obniżyć punkty za gotowość. |
+| K | Stosowanie „Standardu ochrony drzew” jest w dokumencie zapisane, ale oznaczone do potwierdzenia | **Gmina:** potwierdzić (C.3, nr 10). Daje 1 pkt; drugi za brak wycinki. |
+| W | Wartości klimatycznych z v6 (upały +160%, opady +150–200%) nie użyto, bo brak źródłowej analizy | Dostarczyć analizę z portalu Klimada 2.0. Bez niej ocena przyszłego klimatu opiera się na założeniu. |
+| W | Zasada „nie czyń poważnych szkód” | W formularzu odnieść się do ekspertyzy programu (załącznik nr 2 do uchwały nr 33/26). W dokumencie głównym jej nie przywołano. |
+| W | Emisje: próg 20 tys. ton CO₂ rocznie wykluczono obliczeniem | Zapisać to we wniosku. Po otrzymaniu zużycia energii od ZWiK podać rzeczywistą emisję. |
+| Ś | Strategia zapisuje trzy kody Natura 2000 z literówką „PHL” | W dokumencie poprawiono kod „Wałów” na PLH; sprawdzić w rejestrze GDOŚ. |
+
 ## C.8. Oceny ryzyka: v6 a rozdział 6.2
 
 Rozdział 6.2 jest napisany. Oceny przeliczono według progów z 6.1, dlatego część wyników jest niższa niż w v6, ale każdą da się obronić danymi.
@@ -323,7 +334,7 @@ Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 |---|---|---|
 | 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
 | 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
-| **Gotowe** (wersja robocza) | Rozdziały 1–9 (bez 6.3): `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
+| **Gotowe** (wersja robocza) | Rozdziały 1–10 (bez 6.3): `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
 | 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
 | 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
 | 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |
