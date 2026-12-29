@@ -8,6 +8,9 @@ Weryfikacja, rozbudowa, uaktualnienie i profesjonalne przeredagowanie dokumentu 
 - **Maksymalizacja punktacji (ukryte dopasowanie)**: Mimo uniwersalnej formy treść, argumentacja, struktura oraz wskaźniki MUSZĄ w 100% odpowiadać kryteriom punktowym naboru FEMP 13.1 „Wzmacnianie bezpieczeństwa wodnego” (typ A). Wszystkie wymagane w konkursie elementy (odporność na zmiany klimatu, straty wody, monitoring, cyberbezpieczeństwo, ciągłość dostaw) muszą wynikać bezpośrednio z treści dokumentu.
 - **Rozdzielenie dokumentów**: Dokument główny powstaje w `wynikowe_wersje/`, natomiast wszelkie odniesienia do konkursu, listy luk i kryteriów punktowych trafiają wyłącznie do raportów wewnętrznych (np. `01_raport_otwarcia_i_mapa_luk.md`).
 
+## Terminy Naboru (informacja wewnętrzna – nie umieszczać w dokumencie głównym)
+- **Termin składania wniosków: 29 stycznia 2027 r.** Wydłużony z 17 grudnia 2026 r. Uchwałą Nr 2656/26 Zarządu Województwa Małopolskiego z dnia 1 grudnia 2026 r. Data 17.12.2026 w regulaminie z `dane_zrodlowe/` jest nieaktualna.
+
 ## Standardy i Styl Dokumentu
 - **Język**: Profesjonalny język techniczno-urzędowy i inżynierii środowiska.
 - **Ton**: Argumentatywny, przekonujący komisję oceniającą wniosek, oparty na faktach, twardych danych i wskaźnikach.

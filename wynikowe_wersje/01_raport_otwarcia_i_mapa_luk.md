@@ -136,7 +136,7 @@ Na te braki nie odpowie sam tekst. Potrzebna jest zmiana lub doprecyzowanie zakr
 | Zabezpieczenia fizyczne i cyfrowe obiektów | 8.4 | Odpowiada na sabotaż i ryzyka związane ze SCADA |
 | Zlecenie PFU | 11.1 | Do 6 pkt łącznie z prawem do nieruchomości i zgodnością planistyczną |
 
-Dofinansowanie UE wynosi najwyżej 75% kosztów i 3 mln zł. Jeśli wniosek już złożono, zmiany nie mogą istotnie zmieniać projektu (§ 22 ust. 7 regulaminu).
+Dofinansowanie UE wynosi najwyżej 75% kosztów i 3 mln zł. Nabór trwa do 29 stycznia 2027 r., więc przed złożeniem wniosku zakres można jeszcze swobodnie zmienić. Po złożeniu poprawki nie mogą istotnie zmieniać projektu (§ 22 ust. 7 regulaminu).
 
 # Sekcja C. Wykaz Luk, Rozbieżności i Pytań do Gminy
 
@@ -146,8 +146,8 @@ Sieć w Racławicach obsługuje **ZWiK w Miechowie Sp. z o.o.**, dlatego pytania
 
 | Termin | Sprawa | Pytanie |
 |---|---|---|
-| 17.12.2026 (minął) | Koniec naboru według § 5 regulaminu | **Gmina:** czy wniosek złożono? Czy nabór przedłużono? |
 | **31.12.2026** | Pierwsza ocena ryzyka obszaru zasilania ujęć (Dz.U. 2026 poz. 605). Termin podano za opracowaniami z `dane_zrodlowe/`, do potwierdzenia w ustawie. | **ZWiK:** czy ocena powstała i czy ją przekazano? Prosimy o kopię. |
+| **29.01.2027** | Koniec naboru, wydłużony z 17.12.2026 uchwałą ZWM nr 2656/26 z 1.12.2026. Regulamin w `dane_zrodlowe/` podaje jeszcze starą datę. | **Gmina:** kiedy zapadną decyzje o zakresie (B.6) i czy PFU może powstać przed tym terminem? |
 
 ## C.2. Rozbieżności do wyjaśnienia
 
@@ -218,9 +218,14 @@ Sieć w Racławicach obsługuje **ZWiK w Miechowie Sp. z o.o.**, dlatego pytania
 
 ## C.6. Kolejność prac
 
-1. Wyjaśnić sprawy pilne (C.1).
-2. Wysłać pytania do ZWiK i gminy, zaczynając od wagi K.
-3. Podjąć decyzje o zakresie (B.6).
-4. Napisać rozdziały, do których dane już są: 1, 2.1, 4.1 i 6.1.
-5. Uzupełnić pozostałe rozdziały po otrzymaniu odpowiedzi.
-6. Sprawdzić gotowy dokument: brak słów z tabeli A.2, zgodność z Sekcją B, ponowny audyt.
+Daty pośrednie to propozycja, liczona wstecz od końca naboru.
+
+| Do kiedy | Zadanie | Kto |
+|---|---|---|
+| 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
+| 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
+| 8.01.2027 | Rozdziały, do których dane już są: 1, 2.1, 4.1 i 6.1 | Redakcja |
+| 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
+| 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
+| 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |
+| **29.01.2027** | **Koniec naboru**; wniosek najlepiej złożyć kilka dni wcześniej | Gmina |
