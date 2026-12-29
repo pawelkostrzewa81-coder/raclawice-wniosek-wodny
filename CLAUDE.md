@@ -3,6 +3,11 @@
 ## Cel Projektu
 Weryfikacja, rozbudowa, uaktualnienie i profesjonalne przeredagowanie dokumentu analizy zagrożeń oraz diagnozy potrzeb dla sieci wodnej Gminy Racławice na potrzeby wniosku o dofinansowanie (NFOŚiGW / Fundusze Europejskie / Programy Rządowe).
 
+## Zasady Fundamentalne
+- **Uniwersalny charakter dokumentu**: Główny dokument ma stanowić uniwersalną, oficjalną strategię/analizę gminy („Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice”). NIE MOŻE zawierać bezpośrednich odwołań do nazwy konkursu, numeru naboru (FEMP.13.01-IZ.00-120/26) ani fraz sugerujących, że powstał wyłącznie pod dany wniosek.
+- **Maksymalizacja punktacji (ukryte dopasowanie)**: Mimo uniwersalnej formy treść, argumentacja, struktura oraz wskaźniki MUSZĄ w 100% odpowiadać kryteriom punktowym naboru FEMP 13.1 „Wzmacnianie bezpieczeństwa wodnego” (typ A). Wszystkie wymagane w konkursie elementy (odporność na zmiany klimatu, straty wody, monitoring, cyberbezpieczeństwo, ciągłość dostaw) muszą wynikać bezpośrednio z treści dokumentu.
+- **Rozdzielenie dokumentów**: Dokument główny powstaje w `wynikowe_wersje/`, natomiast wszelkie odniesienia do konkursu, listy luk i kryteriów punktowych trafiają wyłącznie do raportów wewnętrznych (np. `01_raport_otwarcia_i_mapa_luk.md`).
+
 ## Standardy i Styl Dokumentu
 - **Język**: Profesjonalny język techniczno-urzędowy i inżynierii środowiska.
 - **Ton**: Argumentatywny, przekonujący komisję oceniającą wniosek, oparty na faktach, twardych danych i wskaźnikach.

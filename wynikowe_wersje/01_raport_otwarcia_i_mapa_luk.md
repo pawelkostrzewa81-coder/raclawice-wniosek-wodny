@@ -1,313 +1,226 @@
 ---
 title: "Raport Otwarcia i Mapa Luk"
-subtitle: "Analiza zagrożeń i diagnoza potrzeb systemów wodnych – Gmina Racławice (wersja v6)"
+subtitle: "RAPORT WEWNĘTRZNY – nie dołączać do dokumentu głównego ani do wniosku"
 date: "29 grudnia 2026 r."
 lang: pl
 ---
 
-# 1. Wnioski najważniejsze
+Raport przygotowuje przebudowę wersji v6 na uniwersalny dokument gminy: „Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice”.
 
-Dokument v6 ma dobry szkielet: obejmuje prawie wszystkie elementy wymagane w naborze i opiera się na rzeczywistych danych z gminy. **W obecnym kształcie nie powinien jednak trafić do oceny**, ponieważ zawiera sprzeczności liczbowe, które podważają jego główną tezę, a część zadań nie wynika z opisanych zagrożeń.
+- **Sekcja A** – spis treści dokumentu głównego, bez odwołań do konkursu.
+- **Sekcja B** – gdzie w tym spisie treści znajdują się odpowiedzi na kryteria naboru FEMP 13.1 (typ A).
+- **Sekcja C** – czego brakuje i o co zapytać gminę oraz ZWiK w Miechowie.
 
-Pięć spraw do rozstrzygnięcia w pierwszej kolejności:
+**Wniosek główny:** struktura może objąć wszystkie kryteria dotyczące systemów wodnych. O punktach zdecydują jednak dane z Sekcji C i decyzje o zakresie inwestycji. Kryterium uznajemy za spełnione dopiero wtedy, gdy stoi za nim potwierdzona liczba lub dokument.
 
-1. **Status naboru.** Według § 5 regulaminu nabór trwał do 17 grudnia 2026 r., godz. 15:00. W plikach nie ma informacji o przedłużeniu ani o złożeniu wniosku.
-2. **Bilans wody się nie zgadza.** Produkcja wyliczona ze strat (ok. 459 m³/d) jest 2,8 razy mniejsza od podanego poboru z ujęć (ok. 1 287 m³/d).
-3. **Dwie informacje przypisano operatorowi bez pokrycia w źródłach:** populację 2 500 osób oraz korektę poboru w Górach Miechowskich.
-4. **Zakres inwestycji nie odpowiada diagnozie:** pomija 2 km rur ocynkowanych i przyczyny skażeń, a straty wody ogranicza tylko pośrednio.
-5. **Punktacja jest niższa, niż zakładała wersja z listopada:** ostrożnie 21–24 pkt na 46, a nie 34 (rozdział 6).
+Wagi: **K** – krytyczna, **W** – wysoka, **Ś** – średnia.
 
-## Terminy
+# Sekcja A. Propozycja Uniwersalnego Spisu Treści
 
-| Termin | Czego dotyczy | Co zrobić |
+## A.1. Struktura dokumentu
+
+| Rozdział | Podrozdziały | Najważniejsze tabele i wykresy | Co zachować z v6 |
+|---|---|---|---|
+| **Streszczenie** | Problem, dowody, kierunki działań, efekty w liczbach (1 strona) | Karta kluczowych liczb | – |
+| **1. Wprowadzenie** | 1.1. Cel i zakres terytorialny; 1.2. Podstawy prawne; 1.3. Metoda i źródła danych; 1.4. Powiązanie z dokumentami strategicznymi | Tabela zgodności z § 5 rozporządzenia MSWiA (Dz.U. 2025 poz. 1201) | Wykaz przepisów (rozdz. 1.1) |
+| **2. Gmina i jej system zaopatrzenia w wodę** | 2.1. Ludność, gęstość zaludnienia, zwodociągowanie; 2.2. Własność i operator; 2.3. Układ pięciu systemów; 2.4. Ujęcia, uzdatnianie i zbiorniki; 2.5. Sieć wodociągowa | Mapa i schemat systemów; paszport każdego systemu; struktura sieci według materiału i wieku | Dane o ujęciach, zbiornikach i sieci (rozdz. 2.1–2.3) |
+| **3. Stan techniczny i zdolność operacyjna** | 3.1. Bilans wody i straty; 3.2. Awarie i przerwy w dostawach; 3.3. Jakość wody; 3.4. Zasilanie w energię; 3.5. Monitoring, sterowanie i łączność; 3.6. Środki dystrybucji awaryjnej | Bilans: produkcja – sprzedaż – straty; oś czasu zdarzeń 2022–2026; rejestr zdarzeń | Rzeczywiste zdarzenia (rozdz. 3.2), najmocniejszy argument v6 |
+| **4. Zapotrzebowanie i zdolność dostaw w kryzysie** | 4.1. Trzy poziomy zapotrzebowania; 4.2. Obiekty priorytetowe i punkty ewakuacji; 4.3. Scenariusze: brak zasilania, skażenie, awaria sieci | Zapas 700 m³ w dobach dla każdego scenariusza; zapotrzebowanie a możliwości cysterny; obiekty według liczby osób | Obliczenia progów 2,5 / 7,5 / 15 dm³ i wykaz obiektów (rozdz. 2.5 i 5.2) |
+| **5. Identyfikacja zagrożeń** | 5.1. Naturalne i klimatyczne; 5.2. Techniczne i jakościowe; 5.3. Energetyczne; 5.4. Cyfrowe; 5.5. Konflikt zbrojny, sabotaż i działania hybrydowe; 5.6. Pozostałe | Prognozy klimatyczne; mapa zagrożenia powodziowego | Pełne spektrum zagrożeń (rozdz. 3) |
+| **6. Ocena ryzyka** | 6.1. Metoda; 6.2. Macierz ryzyka; 6.3. Punkty krytyczne systemu | Mapa ciepła ryzyka; uzasadnienie ocen P, C i W | Macierz P × C × W (rozdz. 4) |
+| **7. Diagnoza potrzeb** | 7.1. Luki i ich skutki; 7.2. Potrzeby gminy według priorytetów | Tabela: zagrożenie – luka – potrzeba | Pięć luk (rozdz. 6) |
+| **8. Kierunki działań** | 8.1. Alternatywne źródła i punkty poboru wody; 8.2. Jakość wody i rezerwy magazynowe; 8.3. Autonomia energetyczna; 8.4. Inteligentne zarządzanie i ochrona systemu; 8.5. Dystrybucja wody poza siecią; 8.6. Rozwój sieci i ograniczanie strat; 8.7. Działania organizacyjne | Karta każdego działania: zakres, parametry, koszt, efekt; bilans mocy agregatów | Pięć modułów (rozdz. 7), w nowym podziale |
+| **9. Efekty i monitorowanie** | 9.1. Zdolność dostaw po realizacji; 9.2. Wskaźniki; 9.3. Ryzyko po realizacji | Wskaźniki bazowe i docelowe; ryzyko przed i po | – |
+| **10. Klimat, środowisko i dostępność** | 10.1. Odporność na zmiany klimatu; 10.2. Zasada „nie czyń poważnych szkód”; 10.3. Ochrona drzew i zieleni; 10.4. Dostępność i równość | Tabela: zagrożenie klimatyczne – rozwiązanie | Rozdz. 8, po uzupełnieniu dowodów |
+| **11. Wdrażanie** | 11.1. Harmonogram i stan przygotowania; 11.2. Koszty i możliwe źródła finansowania; 11.3. Utrzymanie, odpowiedzialność i aktualizacja | Harmonogram; tabela gotowości działań | Uwaga o braku dokumentacji (rozdz. 7) |
+| **Załączniki** | Mapa, schemat, rejestr zdarzeń, obliczenia, wykaz źródeł | – | – |
+
+**Podział rozdziału 8** jest celowy: punkty 8.1–8.5 odpowiadają pięciu składnikom kryterium kompleksowości, a zarazem tworzą naturalny układ dla każdej gminnej strategii wodnej.
+
+Aby dokument miał rangę oficjalną, warto przyjąć go zarządzeniem wójta lub uchwałą rady, z rzeczywistą datą przyjęcia.
+
+## A.2. Zasady języka uniwersalnego
+
+| Nie używać w dokumencie głównym | Używać |
+|---|---|
+| „Wnioskodawca”, „Beneficjent” (pierwsze występuje w v6 na stronie tytułowej) | „Gmina Racławice” |
+| „projekt”, „nabór”, „wniosek”, „kryterium”, „punkty” | „program działań”, „działanie”, „potrzeba”, „priorytet” |
+| „aplikowanie o środki zewnętrzne”, „przygotowanie wniosków o wsparcie finansowe” (tak v6 na stronie tytułowej i w rozdz. 1.1) | „planowanie rozwoju i ochrona ludności” |
+| Kody wskaźników (PLRO, RCR, PROG-FEMP) | Pełne nazwy, np. „ludność zabezpieczona dostawami wody w sytuacji kryzysowej” |
+| Progi dostaw „wymagane w regulaminie” | Progi za informacją NIK nr 91/2023 |
+| Ekspertyza DNSH dla programu regionalnego | Opis wpływu na sześć celów środowiskowych; odwołanie do ekspertyzy tylko w formularzu wniosku |
+
+W rozdziale 11.2 możliwe źródła finansowania należy wymienić ogólnie: budżet gminy, środki operatora, środki krajowe i unijne.
+
+# Sekcja B. Macierz Mapowania Kryteriów
+
+## B.1. Kryteria punktowe
+
+Punkty podano po uwzględnieniu wagi. „Dziś” oznacza ostrożną ocenę v6, „cel” – wynik możliwy po uzupełnieniu danych i zakresu.
+
+| Kryterium FEMP 13.1 | Maks. | Dziś | Cel | Rozdziały | Co musi się tam znaleźć |
+|---|---|---|---|---|---|
+| Poziom zabezpieczenia dostaw wody | 4 | 2 | 4 | 4.1, 4.3, 9.1 | Obliczenie, że działania umożliwiają dostawę 15 dm³/os./d (35,42 m³/d dla 2 361 osób) |
+| Kompleksowość: alternatywne źródła wody | 2 | 0 | 2 | 8.1 | Studnia, ujęcie awaryjne lub punkty poboru. Samo spięcie sieci nie jest wymienione w kryterium. |
+| Kompleksowość: jakość i rezerwy | 2 | 0 | 2 | 3.3, 8.2 | Uzdatnianie (np. dezynfekcja UV) lub **zwiększenie** pojemności zbiorników |
+| Kompleksowość: autonomia energetyczna | 2 | 2 | 2 | 3.4, 5.3, 8.3 | 4 agregaty z przyłączami; moc, przydział do obiektów, zapas paliwa |
+| Kompleksowość: inteligentne zarządzanie i ochrona | 2 | 2 | 2 | 3.5, 5.4, 8.4 | SCADA, praca offline, zabezpieczenia cyfrowe i fizyczne |
+| Kompleksowość: dystrybucja poza siecią | 2 | 2 | 2 | 3.6, 8.5 | Paczkowarka i punkty szybkiego napełniania cystern |
+| Dostępność sieci (zwodociągowanie 84%) | 9 | 3 | 3 | 2.1 | Wskaźnik GUS za 2025 r.; wynik stały |
+| Obszar (poniżej 10 tys. mieszkańców) | 9 | 9 | 9 | 2.1 | 2 361 osób według GUS; wynik stały, o ile zakres nie obejmie kanalizacji |
+| Ochrona roślin | 2 | 1 | 2 | 10.3 | Brak wycinki oraz stosowanie „Standardu ochrony drzew i innych form zieleni” |
+| Stan przygotowania | 12 | 0–3 | 6 | 11.1 | PFU, prawo do nieruchomości i zgodność planistyczna. Decyduje dokumentacja, a nie opis. |
+| **Razem** | **46** | **21–24** | **34** | | Próg oceny pozytywnej: 18,4 pkt |
+
+**Realny pułap przy obecnych uwarunkowaniach to 34 punkty (74%).** Komplet 46 nie jest osiągalny: 6 punktów odpada przez zwodociągowanie na poziomie 84%. Kolejne 6 wymagałoby wszystkich ostatecznych decyzji i pozwoleń. Sam tekst dokumentu tych punktów nie da.
+
+## B.2. Kryteria oceniane „tak/nie”
+
+| Kryterium | Rozdziały | Warunek spełnienia | Stan w v6 |
+|---|---|---|---|
+| Diagnoza potrzeb i kryzysowe dostawy wody | 4, 6, 7, 8, 9.1 | Każde działanie wynika z zagrożenia i przyczynia się do dostaw co najmniej 2,5 dm³/os./d | częściowo |
+| Odporność na zmiany klimatu | 5.1, 10.1 | Wnioski z analizy klimatycznej i konkretne rozwiązania | częściowo |
+| Zasada „nie czyń poważnych szkód” | 10.2 | Uzasadnienie dla każdego celu; odniesienie do ekspertyzy programu – w formularzu wniosku | częściowo |
+| Równość i dostępność | 4.2, 10.4 | Rozwiązania dla osób starszych i z niepełnosprawnościami | częściowo |
+| Poprawność wskaźników | 9.2 | Wartości bazowe i docelowe z metodą pomiaru | brak |
+| Kwalifikowalność projektu | 1.4, 3.1, 8 | Działania z obszaru bezpieczeństwa oraz zgodność z rządowym „Programem inwestycyjnym w zakresie poprawy jakości i ograniczenia strat wody” | częściowo |
+| Trwałość i koncepcja realizacji | 2.2, 11 | Własność, operator, koszty utrzymania, harmonogram | brak |
+
+Budżet, pomoc publiczną, analizę finansową i oświadczenia rozstrzyga formularz wniosku. Kryteria ściekowe nie dotyczą obecnego zakresu.
+
+## B.3. Wymagana zawartość diagnozy
+
+| Element wymagany w Załączniku 2 | Rozdziały | Stan w v6 |
 |---|---|---|
-| 17.12.2026 | Koniec naboru 13.1 typ A | Ustalić, czy wniosek złożono. Jeśli tak, dokument można poprawiać na wezwanie, jednokrotnie na każdym etapie oceny (§ 22 regulaminu). Jeśli nie, przygotować go pod kolejny nabór. |
-| **31.12.2026** | Pierwsza ocena ryzyka obszaru zasilania ujęć, obowiązek dostawcy wody (nowelizacja z 13.03.2026, Dz.U. 2026 poz. 605) | **Pilnie zapytać ZWiK w Miechowie**, czy ocena powstała. v6 o tym obowiązku nie wspomina. |
-| 30.06.2028 | Ocena ryzyka systemu zaopatrzenia w wodę | Uwzględnić w planie działań gminy. |
+| Opis systemu w skali całej gminy | 2 | częściowo |
+| Stan techniczny, wady, wiek, awaryjność | 3.1–3.5 | częściowo |
+| Ludność i zapotrzebowanie fizjologiczne | 2.1, 4.1 | spełniony |
+| Obiekty priorytetowe | 4.2 | częściowo |
+| Przerwy w dostawie energii | 3.4, 5.3 | spełniony |
+| Susza i spadek wydajności ujęć | 5.1 | częściowo |
+| Skażenie ujęć i awarie technologiczne | 3.3, 5.2 | częściowo |
+| Konflikt zbrojny | 5.5 | spełniony |
+| Działania gminy, także poza zakresem dofinansowania | 7.2, 8 | częściowo |
 
-Terminy z ustawy podano za opracowaniami z `dane_zrodlowe/`. Samego tekstu nowelizacji w repozytorium nie ma, więc wymagają potwierdzenia.
+## B.4. Tematy kluczowe
 
-## Podstawa raportu
+| Temat | Diagnoza | Działanie | Efekt |
+|---|---|---|---|
+| Odporność na zmiany klimatu | 5.1 | 8.1, 8.3 | 10.1 |
+| Straty wody | 3.1 | 8.6 | 9.2 |
+| Monitoring | 3.5 | 8.4 | 9.2 |
+| Cyberbezpieczeństwo | 5.4 | 8.4, 8.7 | 9.3 |
+| Ciągłość dostaw | 3.2, 4.3 | 8.1–8.5 | 9.1 |
 
-Raport łączy ocenę własną i niezależny audyt subagenta `audytor-grantu`. Podstawą są: analiza v6, kwestionariusz gminy i ZWiK, decyzja taryfowa oraz regulamin z załącznikami 1, 2 i 6. Literaturę techniczną wykorzystano wybiórczo.
+## B.5. Wskaźniki: nazwa w dokumencie i kod w konkursie
 
-Wagi luk: **K** – krytyczna (grozi negatywną oceną lub utratą wiarygodności), **W** – wysoka (utrata punktów lub wezwanie do wyjaśnień), **Ś** – średnia (jakość dokumentu).
+| Nazwa w rozdziale 9.2 | Kod | Wartość | Uwagi |
+|---|---|---|---|
+| Długość wybudowanej sieci wodociągowej | PLRO045 | ok. 1,6 km | Trasa do potwierdzenia |
+| Liczba wspartych systemów zasilania awaryjnego | PROG-FEMPP53 | 4 szt. | Zgodnie z deklaracją gminy |
+| Ludność zabezpieczona dostawami wody w sytuacji kryzysowej | PROG-FEMPR54 | do ustalenia | Najwyżej 2 361 osób |
+| Ludność przyłączona do udoskonalonych systemów | RCR041 | do ustalenia | Tylko przyłączeni; w całej gminie ok. 1 983 osoby |
+| Roczne straty wody | RCR043 | do ustalenia | m³/rok, tylko dla sieci objętej działaniami |
+| Liczba inteligentnych systemów zarządzania siecią | PLRO234 | do ustalenia | Obejmuje GIS lub model hydrauliczny z monitoringiem; sama SCADA może nie wystarczyć |
 
-# 2. Mocne strony v6
+## B.6. Zakres do decyzji gminy
 
-| Element | Rozdział v6 | Dlaczego warto zachować |
+Na te braki nie odpowie sam tekst. Potrzebna jest zmiana lub doprecyzowanie zakresu:
+
+| Decyzja | Rozdział | Skutek |
 |---|---|---|
-| Konkretne dane o systemie | 2.2–2.3 | 3 ujęcia, daty pozwoleń, 700 m³ zbiorników, 85,2 km sieci, sprzedaż 91 146 m³/rok. Zgodne z kwestionariuszem, z wyjątkiem Gór Miechowskich. |
-| Rzeczywiste zdarzenia | 3.2 | Przerwa w zasilaniu 2–3 dni (2025), 4–5 dni bez wody w Kościejowie, trzy decyzje sanepidu. To najsilniejszy argument całego dokumentu. |
-| Obiekty priorytetowe z liczbą osób | 2.5 | Element wymagany wprost; suma 1 064 osób jest poprawna. |
-| Pełne spektrum zagrożeń | 3.1–3.4 | Obejmuje także konflikt zbrojny, wskazany w Załączniku 2. |
-| Jawna macierz ryzyka P × C × W | 4 | Wszystkie iloczyny i klasy ryzyka policzono poprawnie. |
-| Zapotrzebowanie kryzysowe | 5.2 | Trzy progi (2,5 / 7,5 / 15 dm³) zgodne z regulaminem. Dla 2 361 osób: 5,90 / 17,71 / 35,42 m³/d. |
-| Układ luka – moduł – funkcja | 6–7 | Pięć modułów zgodnych z deklaracją gminy. |
-| Uczciwość co do dokumentacji | 7 | Wprost podano brak PFU, projektów i pozwoleń. |
+| Punkty poboru wody z szybkim napełnianiem cystern | 8.1, 8.5 | Szansa na 2 pkt; zamyka lukę nazwaną już w v6 |
+| Dezynfekcja UV, monitoring jakości lub dodatkowa pojemność | 8.2 | Szansa na 2 pkt; odpowiada na decyzje sanepidu. Punkty dają uzdatnianie lub pojemność; sam monitoring jakości może nie wystarczyć. |
+| Przepływomierze strefowe | 8.6 | Bez nich nie da się wykazać spadku strat |
+| Wymiana 2 km rur ocynkowanych | 8.6 | Usuwa główną niespójność diagnozy i zakresu |
+| Zabezpieczenia fizyczne i cyfrowe obiektów | 8.4 | Odpowiada na sabotaż i ryzyka związane ze SCADA |
+| Zlecenie PFU | 11.1 | Do 6 pkt łącznie z prawem do nieruchomości i zgodnością planistyczną |
 
-Dwa atuty są w v6 niewykorzystane. Gmina poniżej 10 tys. mieszkańców otrzymuje 3 pkt z wagą 3, a brak wycinki drzew daje kolejny punkt.
+Dofinansowanie UE wynosi najwyżej 75% kosztów i 3 mln zł. Jeśli wniosek już złożono, zmiany nie mogą istotnie zmieniać projektu (§ 22 ust. 7 regulaminu).
 
-# 3. Mapa Luk
+# Sekcja C. Wykaz Luk, Rozbieżności i Pytań do Gminy
 
-## 3.1. Sprzeczności i błędy w liczbach
+Sieć w Racławicach obsługuje **ZWiK w Miechowie Sp. z o.o.**, dlatego pytania techniczne należy kierować do tej spółki.
 
-### Bilans wody (K)
+## C.1. Sprawy pilne
 
-| Wielkość | Obliczenie | Wynik |
+| Termin | Sprawa | Pytanie |
 |---|---|---|
-| Sprzedaż | 91 146 ÷ 365 | 249,7 m³/d |
-| Produkcja wynikająca ze strat 45,63% | 91 146 ÷ (1 − 0,4563) = 167 640 m³/rok | 459,3 m³/d |
-| Straty | 167 640 − 91 146 = 76 494 m³/rok | 209,6 m³/d |
-| Średni pobór z ujęć podany w v6 | 774 + 502,98 + 10 | **1 286,98 m³/d** |
-| Straty wynikające z poboru | (1 286,98 − 249,7) ÷ 1 286,98 | **80,6%** |
+| 17.12.2026 (minął) | Koniec naboru według § 5 regulaminu | **Gmina:** czy wniosek złożono? Czy nabór przedłużono? |
+| **31.12.2026** | Pierwsza ocena ryzyka obszaru zasilania ujęć (Dz.U. 2026 poz. 605). Termin podano za opracowaniami z `dane_zrodlowe/`, do potwierdzenia w ustawie. | **ZWiK:** czy ocena powstała i czy ją przekazano? Prosimy o kopię. |
 
-Rozdział 5.1 podaje obie wielkości w jednym zdaniu, bez wyjaśnienia. Możliwe, że pobory to wartości z pozwoleń wodnoprawnych, a nie pomiary, albo że część wody trafia poza gminę. To hipotezy, które musi rozstrzygnąć ZWiK. Do tego czasu nie należy opierać argumentacji na wskaźniku 45,63%.
+## C.2. Rozbieżności do wyjaśnienia
 
-### Pozostałe liczby
-
-| Waga | Miejsce w v6 | Problem | Zalecenie |
-|---|---|---|---|
-| K | 2.2, ramka o korekcie | Kwestionariusz podaje dla Gór Miechowskich pobór średni 10 m³/**h**, maksymalny 3,3 m³/h i zasoby 6,5 m³/h. Dane są błędne, ale zmiana na 10 m³/**d** jest domysłem autora podanym jako fakt. | Uzyskać pisemne sprostowanie ZWiK; ramkę usunąć. |
-| K | 2.3 i 5.1 | „Populacja ok. 2 500 osób przyjęta przez ZWiK”. Tej liczby nie ma w kwestionariuszu; ZWiK podał 2 364 mieszkańców. Wartość 2 500 wynika z odwrócenia wskaźnika 99,89 l. | Usunąć. Zapytać ZWiK o sposób obliczenia 99,89 l. |
-| K | 5.3 | Zapas 700 m³ „na 13,6 / 27,2 / 81,8 doby” zakłada natychmiastowe racjonowanie i szczelną sieć. Przy zwykłym poborze ze stratami (459 m³/d) wystarcza na **ok. 1,5 doby**, czyli krócej, niż trwała przerwa z 2025 r. | Pokazać oba warianty. Wariant 1,5 doby uzasadnia agregaty, a 81,8 doby je podważa. |
-| K | 3.2 | 14 awarii w latach 2023–2026 na 85,2 km daje 0,04 uszk./km/rok. Według klasyfikacji Kwietniewskiego do 0,1 to **niska** awaryjność. | Nie argumentować ogólną awaryjnością. Oprzeć się na skutkach i czasie przerw oraz na stanie rur ocynkowanych. |
-| W | 5.2 | Wariant 3 425 osób dolicza uczniów, DPS i ewakuowanych, którzy w dużej części są mieszkańcami. Przypis opisuje ich jako „napływowych”. | Zastąpić uzasadnioną liczbą osób spoza gminy. |
-| W | 2.3 | 105,8 l/os./d liczone na wszystkich mieszkańców. Dla przyłączonych (84%, ok. 1 983 osoby) wychodzi 125,9 l. | Podać obie wartości z opisem, że sprzedaż obejmuje też odbiorców innych niż gospodarstwa. |
-| Ś | 2.3 | Straty 76 430 m³/rok zamiast 76 494. | Poprawić po uzyskaniu danych pomiarowych. |
-
-## 3.2. Zagrożenia bez odpowiedzi w zakresie inwestycji
-
-| Waga | Zagrożenie w diagnozie | Co jest w planie | Czego brakuje |
-|---|---|---|---|
-| K | 2 km „wyeksploatowanych” rur ocynkowanych w Górach Miechowskich | Nowy odcinek 1,6 km do Dosłońca | Wymiany tych rur, w projekcie albo w planie gminy poza projektem |
-| K | Skażenia mikrobiologiczne (2025, 2026) i chloraminy (2026) | Paczkowarka, która łagodzi skutek, a nie przyczynę | Dezynfekcji (np. UV), monitoringu jakości, analizy przyczyn |
-| K | Straty wody 45,63% | SCADA, czujniki ciśnienia, szafy | Przepływomierzy strefowych, stref DMA, wykrywania wycieków, wartości docelowej |
-| W | Rury wznoszące w studniach (R = 48) | Przekazane do bieżącej eksploatacji | Wymiany lub uzasadnienia jej pominięcia |
-| W | Sabotaż i skażenie celowe | Tabela 4.2 obiecuje „ochronę obiektów” | Ogrodzeń, włazów, alarmów, monitoringu wizyjnego |
-| W | Cyberzagrożenia po wdrożeniu SCADA | Praca offline | Zabezpieczeń teleinformatycznych i pozycji w macierzy ryzyka |
-| W | Susza | Ograniczenie strat, spięcie sieci | Danych o zwierciadle wody i rezerwowego źródła |
-| W | Brak punktów szybkiego napełniania cystern (rozdz. 6) | Nic | **Zadania, choć luka jest nazwana, a wydatek kwalifikowalny** |
-
-## 3.3. Zadania ze słabym uzasadnieniem
-
-| Waga | Zadanie | Zarzut | Co uzupełnić |
-|---|---|---|---|
-| K | Spięcie 1,6 km | Gmina podała „budowę wodociągu Góry Miechowskie – Dosłońce”. „Spięcie pierścieniowe” to interpretacja: jedno połączenie dwóch układów daje drugostronne zasilanie, ale nie musi tworzyć pierścienia. Ujęcie Góry (6,5 m³/h) nie zastąpi Racławic (81 m³/h). | Obliczenia hydrauliczne, kierunek zasilania, liczba odbiorców, trasa, skutki mieszania wód |
-| K | Spięcie jako odpowiedź na Kościejów | Przyczyną było zapowietrzenie sieci przy montażu zasuwy w Dosłońcu, a nie brak połączenia. | Usunąć ten argument albo dowieść związku |
-| K | Modernizacja 3 zbiorników | W inwentaryzacji są **4** (2 × 300 i 2 × 50 m³). Nie podano ich stanu ani zakresu prac. | Które zbiorniki, stan techniczny, zakres |
-| W | 4 agregaty | Brak mocy, przypisania i zapasu paliwa. SZR „przy 3 obiektach” nie wynika z kwestionariusza. | Bilans mocy, autonomia w godzinach, m³/d przy zasilaniu awaryjnym |
-| W | SCADA w 3 obiektach | Nie wiadomo, w których; systemów jest 5. | Lista obiektów i mierzonych parametrów |
-| W | Paczkowarka | ZWiK ma już taką. Jej niedostępność w kryzysie to założenie autora. | Wydajność, źródło czystej wody, obsługa, stanowisko ZWiK |
-| Ś | Hydranty i zasuwy | Brak liczby i lokalizacji. | Zestawienie |
-
-## 3.4. Zgodność z wymaganiami Załącznika 2
-
-| Wymagany element | Stan | Waga | Co dopisać |
-|---|---|---|---|
-| Opis systemu całej gminy | częściowo | W | Schemat 5 systemów. Nie wiadomo, skąd wodę mają Kalina Lisiniec i Kalina Rędziny (ujęć jest 3). |
-| Stan techniczny, wiek, awaryjność | częściowo | **K** | Wiek sieci, stan ujęć, pomp i zbiorników, awarie z lokalizacją |
-| Ludność i zapotrzebowanie | spełniony | – | – |
-| Obiekty priorytetowe | częściowo | W | Nazwy, adresy, system zasilający |
-| Przerwy w zasilaniu | spełniony | – | Zasięg i data zdarzenia z 2025 r. |
-| Susza i spadek wydajności ujęć | częściowo | W | Dane hydrogeologiczne |
-| Skażenie i awarie technologiczne | częściowo | W | Analiza trzech decyzji sanepidu |
-| Konflikt zbrojny | spełniony | – | Skrócić, usunąć ogólniki |
-| Działania gminy, także poza projektem | częściowo | W | Lista z terminami i źródłami finansowania |
-| Wykazanie wkładu w 2,5 dm³/os./d | częściowo | **K** | Wyliczenie dla każdego zadania: ile osób, ile m³/d |
-
-Ponadto:
-
-- **(K)** Brak kosztów zadań i mierzalnych wskaźników z wartością bazową i docelową.
-- **(W)** Dokument nazywa się „uniwersalnym” i ani razu nie wymienia programu FEM ani Działania 13.1.
-- **(W)** Zakres analizy z § 5 rozporządzenia MSWiA (Dz.U. 2025 poz. 1201) jest niepełny: brak m.in. gęstości zaludnienia, map powodziowych, planów zarządzania kryzysowego, epidemii i pożarów.
-- **(W)** Zgodność z DNSH i odporność klimatyczna są tylko deklarowane. Brak odniesienia do ekspertyzy DNSH dla FEM (uchwała ZWM nr 33/26).
-- **(Ś)** Brak odniesienia do „Programu inwestycyjnego w zakresie poprawy jakości i ograniczenia strat wody”, wymaganego dla projektu.
-- **(Ś)** Brak ryzyka po inwestycji, czyli efektu projektu w macierzy.
-
-## 3.5. Twierdzenia wymagające dowodu
-
-| Waga | Twierdzenie w v6 | Stan źródeł |
-|---|---|---|
-| W | W 2025 r. „cała gmina została pozbawiona wody” | Kwestionariusz potwierdza przerwę 2–3 dni i brak agregatów, nie zasięg braku wody. |
-| W | Rury ocynkowane mają „podwyższoną awaryjność” | Kwestionariusz podaje tylko materiał i długość. |
-| W | Obiekty w strefie wody stuletniej | Brak map w plikach; v6 pisze też o braku dużych rzek i zadań w PZRP. |
-| W | Prognozy klimatyczne RCP 8.5 (+160%, +3,5°C) | Źródłowej analizy klimatycznej nie ma w repozytorium ani w bibliografii v6. |
-| W | Dane ze Strategii Rozwoju 2022–2030 | Dokumentu nie ma w repozytorium. |
-| W | Wiatr 12–14 m/s jako przyczyna wielodobowych przerw | To silny, ale nie niszczący wiatr. Lepiej oprzeć się na zdarzeniu z 2025 r. |
-| Ś | Awaryjny dowóz wody do Kościejowa | Podaje to tylko listopadowa wersja analizy. |
-
-## 3.6. Redakcja
-
-- Tytuły rozdziałów nie mają stylów nagłówków, a dokument nie ma spisu treści, numeracji tabel, wykresów ani map.
-- Te same fakty (45,63%, brak SZR, 2 361 osób) powtarzają się w kilku rozdziałach. Wystarczy podać je raz i odsyłać do tabel.
-- Szczegóły taryfy i uwaga o omyłce w znaku decyzji są w diagnozie zbędne.
-- Zwroty „realnie wzmacnia”, „przybliża system”, „usprawnia” trzeba zastąpić liczbami.
-- Publikator ustawy o zbiorowym zaopatrzeniu w wodę: v6 podaje Dz.U. 2024 poz. 757 (jak regulamin), a materiały źródłowe Dz.U. 2026 poz. 126. Należy sprawdzić aktualny tekst jednolity.
-
-# 4. Dane do pozyskania
-
-| Nr | Waga | Dane | Od kogo |
-|---|---|---|---|
-| 1 | K | Zmierzona produkcja z każdego ujęcia (2023–2026), straty w m³, ewentualna sprzedaż poza gminę | ZWiK |
-| 2 | K | Pisemne sprostowanie poboru dla Gór Miechowskich i sposobu obliczenia 99,89 l/os./d | ZWiK |
-| 3 | K | Schemat 5 systemów, źródło wody dla obu Kalin, liczba mieszkańców w każdym systemie | ZWiK |
-| 4 | K | Trasa i obliczenia hydrauliczne odcinka 1,6 km | ZWiK / projektant |
-| 5 | K | Które 3 zbiorniki, ich stan i zakres prac; czy woda z nich spływa grawitacyjnie | ZWiK |
-| 6 | K | Moc pomp, dobór i lokalizacja agregatów, zapas paliwa | ZWiK / projektant |
-| 7 | K | Szacunkowy koszt każdego zadania | Gmina |
-| 8 | W | Wiek sieci, rejestr awarii z lokalizacją, osobno dla rur ocynkowanych | ZWiK |
-| 9 | W | Decyzje sanepidu: parametry, daty, czas trwania, działania naprawcze | ZWiK / PPIS |
-| 10 | W | Przerwa z 2025 r. i Kościejów: daty, zasięg, liczba osób, dowóz wody | Gmina / ZWiK |
-| 11 | W | Strefy ochronne ujęć i ocena ryzyka obszaru zasilania | ZWiK / Wody Polskie |
-| 12 | W | Obiekty SCADA, liczba hydrantów i zasuw, wydajność paczkowarki | Gmina / ZWiK |
-| 13 | W | Nazwy i adresy obiektów priorytetowych | Gmina |
-| 14 | W | Strategia Rozwoju, plan zarządzania kryzysowego, analiza klimatyczna, mapy powodziowe | Gmina |
-| 15 | W | PFU, prawo do nieruchomości, zgodność z planem miejscowym | Gmina |
-| 16 | Ś | Pogłowie zwierząt (próg 7,5 dm³ obejmuje ich potrzeby) i głębokość zwierciadła wody | Gmina / ZWiK |
-
-# 5. Proponowany spis treści
-
-Układ odpowiada kolejności wymagań Załącznika 2, dzięki czemu oceniający szybko odnajdzie każdy element. Tytuł powinien wskazywać program i Działanie 13.1.
-
-**Streszczenie** (1 strona: problem, dowody, zakres, efekty w liczbach)
-
-**1. Podstawa i zakres opracowania**
-
-- 1.1. Cel, program i Działanie 13.1
-- 1.2. Podstawy prawne
-- 1.3. Źródła danych i ich ograniczenia
-- 1.4. Tabela zgodności z wymaganiami naboru
-
-**2. System zaopatrzenia w wodę Gminy Racławice**
-
-- 2.1. Ludność, zabudowa, własność i operator
-- 2.2. Układ pięciu systemów wodociągowych (schemat i mapa)
-- 2.3. Ujęcia, uzdatnianie i zbiorniki
-- 2.4. Sieć: długość, materiał, wiek
-
-**3. Stan techniczny i zdolność operacyjna**
-
-- 3.1. Bilans wody i straty
-- 3.2. Awarie i przerwy w dostawach 2022–2026
-- 3.3. Jakość wody i decyzje sanepidu
-- 3.4. Zasilanie, sterowanie i łączność
-- 3.5. Środki dystrybucji awaryjnej
-
-**4. Zapotrzebowanie na wodę w sytuacji kryzysowej**
-
-- 4.1. Ludność i trzy progi dostaw
-- 4.2. Obiekty priorytetowe i punkty ewakuacji
-- 4.3. Zdolność dostaw dziś: scenariusze przerwy w zasilaniu, skażenia i awarii sieci
-
-**5. Analiza zagrożeń**
-
-- 5.1. Naturalne i klimatyczne
-- 5.2. Techniczne i jakościowe
-- 5.3. Energetyczne
-- 5.4. Celowe działania człowieka: konflikt zbrojny, sabotaż, cyberataki
-- 5.5. Pozostałe zagrożenia z § 5 rozporządzenia MSWiA
-
-**6. Ocena ryzyka**
-
-- 6.1. Metoda i uzasadnienie ocen
-- 6.2. Macierz ryzyka przed inwestycją
-- 6.3. Punkty krytyczne systemu
-
-**7. Diagnoza potrzeb**
-
-- 7.1. Luki i ich skutki
-- 7.2. Potrzeby całej gminy i ich priorytety
-
-**8. Program działań**
-
-- 8.1. Zadania w projekcie: zakres, parametry, koszt
-- 8.2. Działania poza projektem
-- 8.3. Powiązanie: zagrożenie – luka – zadanie – wskaźnik
-
-**9. Efekty**
-
-- 9.1. Zdolność dostaw po inwestycji (2,5 / 7,5 / 15 dm³/os./d)
-- 9.2. Wskaźniki: wartości bazowe i docelowe
-- 9.3. Ryzyko po inwestycji
-
-**10. Zgodność z zasadami i dokumentami**
-
-- 10.1. Odporność na zmiany klimatu i DNSH
-- 10.2. Ochrona drzew i dostępność
-- 10.3. Dokumenty strategiczne i Program inwestycyjny
-
-**11. Gotowość do realizacji i harmonogram**
-
-**Załączniki:** mapa i schemat systemu, rejestr awarii, obliczenia, dokumenty źródłowe
-
-# 6. Szacunkowa punktacja
-
-Szacunek roboczy na podstawie Załącznika 1, liczony jako punkty × waga. Nie zastępuje oceny komisji.
-
-| Kryterium | Maks. | Ostrożnie | Optymistycznie | Od czego zależy |
+| Nr | Waga | Rozbieżność | Pytanie | Do kogo |
 |---|---|---|---|---|
-| Poziom dostaw kryzysowych | 4 | 2 | 4 | Wykazanie 15 dm³ obliczeniami, a nie deklaracją |
-| Kompleksowość | 10 | 6 | 10 | Patrz niżej |
-| Zwodociągowanie (84%) | 9 | 3 | 3 | Stałe |
-| Obszar (poniżej 10 tys. mieszkańców) | 9 | 9 | 9 | Stałe |
-| Ochrona roślin | 2 | 1 | 2 | Drugi punkt za zastosowanie „Standardu ochrony drzew”, którego v6 nie wymienia |
-| Stan przygotowania | 12 | 0–3 | 3 | Bez PFU i dokumentacji warunki nawet na 1 pkt nie są spełnione |
-| **Razem** | **46** | **21–24 (46–52%)** | **31 (67%)** | Próg pozytywnej oceny: 40%, czyli 18,4 pkt |
+| 1 | K | Ze sprzedaży (91 146 m³/rok) i strat 45,63% wynika produkcja 459 m³/d. Średni pobór z ujęć podano jako 1 287 m³/d, co oznaczałoby straty ok. 81%. | Czy pobory to pomiary, czy wartości z pozwoleń? Czy woda trafia poza gminę? | ZWiK |
+| 2 | K | Góry Miechowskie: pobór średni 10 m³/h, maksymalny 3,3 m³/h. v6 zmienia średni na 10 m³/d bez potwierdzenia. | Jakie są prawidłowe wartości? Prosimy o pisemne sprostowanie. | ZWiK |
+| 3 | K | Zużycie 99,89 l/os./d odpowiada 2 500 osobom, a ZWiK podał 2 364 mieszkańców. | Dla jakiej liczby osób je policzono? | ZWiK |
+| 4 | K | Do modernizacji zgłoszono 3 zbiorniki, a w wykazie są 4 (2 × 300 i 2 × 50 m³). | Które zbiorniki i jaki zakres prac? | Gmina, ZWiK |
+| 5 | K | Systemów jest 5, a ujęć 3. | Skąd zasilane są Kalina Lisiniec i Kalina Rędziny? | ZWiK |
+| 6 | K | v6 pisze o „spięciu pierścieniowym”, gmina zgłosiła „budowę wodociągu” Góry Miechowskie – Dosłońce. | Czy odcinek połączy dwa systemy? W którym kierunku popłynie woda? | Gmina, ZWiK |
+| 7 | W | v6 łączy przerwę w Kościejowie z brakiem spięcia. Według kwestionariusza przyczyną było zapowietrzenie przy montażu zasuwy w Dosłońcu. | Jaki był przebieg zdarzenia? Czy nowe połączenie by mu zapobiegło? | ZWiK |
+| 8 | W | Załącznik do taryfy podaje, że woda nie wymaga uzdatniania. Sanepid wydał decyzje w 2025 i 2026 r. | Jaka była przyczyna przekroczeń i jakie działania podjęto? | ZWiK |
 
-**Kompleksowość – 4 z 10 punktów są niepewne:**
+**Do poprawy bez udziału gminy:**
 
-- *Dywersyfikacja źródeł (2 pkt).* Kryterium wymienia studnie, ujęcia awaryjne i punkty poboru wody. Spięcia sieci nie wymienia.
-- *Jakość i rezerwy (2 pkt).* Kryterium wymaga systemów uzdatniania lub **zwiększenia** pojemności. Sama modernizacja zbiorników może nie wystarczyć.
+- **Zapas 700 m³.** Wartości 13,6–81,8 doby zakładają racjonowanie od pierwszej godziny. Przy zwykłym poborze ze stratami (459 m³/d) zapas wystarcza na ok. 1,5 doby. Pokazać oba warianty.
+- **Awaryjność.** 14 awarii na 85,2 km w latach 2023–2026 to ok. 0,04 uszkodzenia/km/rok, czyli według Kwietniewskiego awaryjność niska. Argumentować skutkami i czasem przerw, a nie liczbą awarii.
+- **Wariant 3 425 osób** liczy część mieszkańców podwójnie. Zastąpić uzasadnioną liczbą osób spoza gminy.
+- **Straty** w m³: 76 494, a nie 76 430 (przy wskaźniku 45,63%).
 
-**Zmiany zakresu, które najbardziej poprawiają wynik i spójność:**
+## C.3. Pytania do ZWiK w Miechowie
 
-1. Punkty poboru wody z szybkim napełnianiem cystern. Zamykają nazwaną lukę i mogą wesprzeć punkty za dywersyfikację.
-2. Dezynfekcja UV lub stały pomiar jakości wody. Odpowiada na trzy decyzje sanepidu i kryterium jakości.
-3. PFU z prawem do nieruchomości i zgodnością planistyczną: 2 pkt × 3 = 6, wynik optymistyczny rośnie do 34.
-4. Przepływomierze strefowe. Bez nich nie da się wykazać spadku strat.
-
-Punkty 1, 2 i 4 to propozycje do decyzji gminy i ZWiK. Dofinansowanie UE wynosi najwyżej 75% i 3 mln zł, więc zakres trzeba zestawić z kosztami. Jeśli wniosek już złożono, zmiany nie mogą istotnie zmieniać projektu (§ 22 ust. 7).
-
-# 7. Proponowane wykresy i tabele
-
-## Wykresy, schematy i mapy
-
-| Nr | Grafika | Co ma udowodnić | Rozdział | Dane |
+| Nr | Waga | Brakujące dane | Co już mamy | Rozdział |
 |---|---|---|---|---|
-| R1 | Zapas 700 m³ w dobach: zwykły pobór ze stratami, sama sprzedaż, progi 15 / 7,5 / 2,5 dm³, z linią przerwy 2–3 dni z 2025 r. | Bez zasilania rezerwowego zapas kończy się przed końcem przerwy | 4.3 | częściowo: produkcja 459 m³/d do potwierdzenia |
-| R2 | Oś czasu zdarzeń 2022–2026 | Zagrożenia już się zdarzyły | 3.2 | **są** (daty roczne) |
-| R3 | Awarie w latach 2022–2026, z podziałem na sieć i rury wznoszące | Rzeczywista skala i rodzaj awarii | 3.2 | **są** |
-| R4 | Mapa ciepła ryzyka przed inwestycją i po niej | Efekt projektu | 6.2, 9.3 | przed: **są**; po: do oceny |
-| R5 | Zapotrzebowanie kryzysowe a możliwości cysterny (5 m³ na kurs) | Skala luki w dystrybucji | 4.3 | **są** |
-| R6 | Obiekty priorytetowe według liczby osób | Kogo trzeba chronić w pierwszej kolejności | 4.2 | **są** |
-| R7 | Bilans wody: produkcja, sprzedaż, straty | Skala strat | 3.1 | **brak**: czeka na dane ZWiK |
-| R8 | Pobór a zasoby każdego ujęcia | Rezerwa wydajności | 2.3 | **brak**: pobory do wyjaśnienia |
-| R9 | Struktura sieci według materiału i wieku | Gdzie są najsłabsze odcinki | 2.4 | materiał: są; wiek: brak |
-| R10 | Schemat 5 systemów ze stanem przed inwestycją i po niej | Sens spięcia sieci | 2.2, 8.1 | **brak** |
-| R11 | Mapa gminy: ujęcia, zbiorniki, obiekty priorytetowe, zadania | Zasięg całej gminy | 2.2 | **brak** |
-| R12 | Zmiany klimatu: dni upalne i opady ekstremalne | Uzasadnienie adaptacji | 5.1 | są w v6, brak źródła |
+| 1 | K | Zmierzona produkcja z każdego ujęcia w m³, rok po roku 2023–2026 | Średni i maksymalny pobór dobowy, niepewne | 3.1 |
+| 2 | K | Straty w **% i m³/rok** osobno dla każdego systemu; sposób obliczenia; woda na cele własne i ppoż. | 45,63% dla całości, bez metody i roku | 3.1, 9.2 |
+| 3 | K | **Długość, średnica, materiał i rok budowy** każdego odcinka sieci | 83,2 km PE/PVC i 2,0 km ocynku; **brak wieku** | 2.5 |
+| 4 | K | **Rejestr awarii 2022–2026**: data, odcinek, przyczyna, czas usunięcia, liczba osób bez wody | Liczby roczne: 3, 6, 2, 3 (2023–2026); 3 rury wznoszące w 2022 r. | 3.2 |
+| 5 | K | Moc i liczba pomp w każdym obiekcie; dobór 4 agregatów; godziny pracy na zapasie paliwa | Brak agregatów i SZR | 3.4, 8.3 |
+| 6 | K | Obliczenia hydrauliczne odcinka 1,6 km: trasa, średnica, liczba odbiorców | Długość ok. 1,6 km | 8.6 |
+| 7 | K | Stan zbiorników i możliwość grawitacyjnego poboru wody bez prądu | Pojemność i materiał | 2.4, 4.3 |
+| 8 | W | **Parametry jakości**: wyniki badań 2023–2026, decyzje sanepidu z wartościami, czasem trwania i liczbą odbiorców | Rok, miejscowość i rodzaj przekroczenia | 3.3 |
+| 9 | W | Sposób dezynfekcji i dawki na każdym ujęciu | Podchloryn sodu | 2.4, 3.3 |
+| 10 | W | Strefy ochronne ujęć Racławice i Dziemięrzyce | „Brak informacji” | 2.4 |
+| 11 | W | Poziom zwierciadła i wydajność studni w ostatnich latach | Zasoby zatwierdzone | 5.1 |
+| 12 | W | Ciśnienia w sieci i miejsca zwężeń | Ogólna wzmianka o zwężeniach | 3.2 |
+| 13 | W | Które 3 obiekty obejmie SCADA; jakie parametry; zabezpieczenia cyfrowe | Liczba obiektów | 8.4 |
+| 14 | W | Wydajność i dostępność paczkowarki ZWiK oraz zamówionego zbiornika mobilnego | Informacja o posiadaniu | 3.6, 8.5 |
+| 15 | Ś | Liczba i lokalizacja hydrantów i zasuw do wymiany | – | 8.6 |
 
-## Tabele
+## C.4. Pytania do Urzędu Gminy
 
-| Nr | Tabela | Rozdział | Uwagi |
-|---|---|---|---|
-| T1 | Zgodność z wymaganiami Załącznika 2 (element, rozdział, strona) | 1.4 | Ułatwia pracę komisji |
-| T2 | Paszport systemów: źródło, ludność, zbiorniki, zasilanie, sterowanie | 2.2 | Zastąpi opisy rozproszone po v6 |
-| T3 | Rejestr zdarzeń: data, miejsce, przyczyna, czas, liczba osób | 3.2 | Najważniejszy dowód |
-| T4 | Bilans mocy: obiekt, pompy, agregat, godziny pracy, m³/d | 8.1 | Dowód dla progu 15 dm³ |
-| T5 | Uzasadnienie ocen P, C i W dla każdego zagrożenia | 6.1 | Dziś oceny nie mają uzasadnienia |
-| T6 | Zagrożenie – luka – zadanie – koszt – wskaźnik | 8.3 | Serce dokumentu |
-| T7 | Wskaźniki z wartością bazową i docelową | 9.2 | Patrz niżej |
-| T8 | Działania poza projektem: termin, koszt, źródło | 8.2 | Wymóg pełnego obrazu potrzeb gminy |
+| Nr | Waga | Brakujące dane | Co już mamy | Rozdział |
+|---|---|---|---|---|
+| 1 | K | Koszt każdego działania i wkład własny gminy | – | 11.2 |
+| 2 | K | Stan dokumentacji: PFU, prawo do nieruchomości, plan miejscowy lub decyzja lokalizacyjna | „Brak dokumentacji” | 11.1 |
+| 3 | K | Decyzje o zakresie z tabeli B.6 | Pięć modułów | 8 |
+| 4 | W | Przerwa w zasilaniu z 2025 r.: data, zasięg, liczba osób bez wody, podjęte działania | 2–3 dni; zasięg „cała gmina” niepotwierdzony | 3.2, 5.3 |
+| 5 | W | Zdarzenie w Kościejowie: data, liczba osób, sposób dowozu wody | 4–5 dni | 3.2 |
+| 6 | W | Liczba mieszkańców i osób przyłączonych w każdej miejscowości | 2 361 (GUS), 2 391 (ewidencja), 84% | 2.1, 2.3 |
+| 7 | W | Nazwy i adresy obiektów priorytetowych, własne źródła wody i zasilania | Kategorie i liczby osób | 4.2 |
+| 8 | W | Strategia Rozwoju 2022–2030, gminny plan zarządzania kryzysowego, analiza klimatyczna | v6 je cytuje lub wykorzystuje, ale plików brak w repozytorium | 1.4, 5 |
+| 9 | W | Mapy zagrożenia powodziowego dla obiektów wodociągowych | Twierdzenie v6 bez mapy | 5.1 |
+| 10 | W | Potwierdzenie stosowania „Standardu ochrony drzew” | Deklaracja braku wycinki | 10.3 |
+| 11 | Ś | Pogłowie zwierząt gospodarskich (poziom 7,5 dm³ obejmuje ich potrzeby) | – | 4.1 |
+| 12 | Ś | Liczba osób spoza gminy, które mogą trafić do punktów ewakuacji | Pojemność trzech remiz: 550 osób | 4.1, 4.2 |
 
-**Wskaźniki z Załącznika 6 do rozważenia w T7:** długość wybudowanej sieci (1,6 km), liczba wspartych systemów zasilania awaryjnego (PROG-FEMPP53), ludność zabezpieczona dostawami wody w kryzysie (PROG-FEMPR54), ludność przyłączona do udoskonalonych systemów (RCR041) i straty wody (RCR043, tylko dla sieci objętej projektem). Wskaźnik inteligentnych systemów zarządzania (PLRO234) obejmuje GIS lub model hydrauliczny z monitoringiem, więc sama SCADA może nie wystarczyć.
+## C.5. Twierdzenia v6 do usunięcia lub udowodnienia
 
-# 8. Kolejność dalszych prac
+| Twierdzenie | Czego brakuje |
+|---|---|
+| Rury ocynkowane mają „podwyższoną awaryjność” | Danych o awariach tego odcinka |
+| Obiekty leżą w strefie wody stuletniej | Mapy; v6 pisze też o braku dużych rzek |
+| Dni upalnych przybędzie o 160%, opadów ekstremalnych o 150–200% | Źródłowej analizy klimatycznej |
+| Wiatr 12–14 m/s powoduje wielodobowe przerwy | To silny, ale nie niszczący wiatr; oprzeć się na zdarzeniu z 2025 r. |
+| Paczkowarka ZWiK może być niedostępna w kryzysie | Stanowiska ZWiK |
 
-1. Ustalić status wniosku i oceny ryzyka obszaru zasilania ujęć.
-2. Wysłać do ZWiK i gminy pytania z rozdziału 4, zaczynając od pozycji 1–7.
-3. Usunąć z v6 twierdzenia bez pokrycia (rozdziały 3.1 i 3.5).
-4. Uzgodnić zakres inwestycji (rozdziały 3.2, 3.3 i 6).
-5. Przygotować grafiki R2, R3, R5 i R6, do których dane już są.
-6. Przeredagować dokument według nowego spisu treści, a na końcu powtórzyć audyt.
+## C.6. Kolejność prac
+
+1. Wyjaśnić sprawy pilne (C.1).
+2. Wysłać pytania do ZWiK i gminy, zaczynając od wagi K.
+3. Podjąć decyzje o zakresie (B.6).
+4. Napisać rozdziały, do których dane już są: 1, 2.1, 4.1 i 6.1.
+5. Uzupełnić pozostałe rozdziały po otrzymaniu odpowiedzi.
+6. Sprawdzić gotowy dokument: brak słów z tabeli A.2, zgodność z Sekcją B, ponowny audyt.
