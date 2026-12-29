@@ -244,6 +244,15 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 | W | Projekcji klimatycznych nie pobrano: portal IOŚ-PIB ma nieprawidłowy certyfikat | Uzupełnić rozdz. 5.1 ręcznie z portalu lub z analizy klimatycznej gminy. |
 | Ś | Dane o ataku (6 godzin, ok. 2,5 tys. osób) pochodzą z omówienia raportu CERT Polska w CyberDefence24 | Przed złożeniem dokumentu sprawdzić w raporcie. |
 
+**Ustalenia z rozdziału 3**
+
+| Waga | Ustalenie | Skutek lub pytanie |
+|---|---|---|
+| K | Dziemięrzyce mają tylko 100 m³ zapasu: ok. 14 godzin według bilansu, ok. 5 godzin według poborów z kwestionariusza. Góry Miechowskie: nie wykazano retencji. | Uzasadnia agregaty w mniejszych systemach i **zwiększenie** pojemności w Dziemięrzycach (decyzja A2 w piśmie do gminy, składnik „jakość i rezerwy”). |
+| W | Wskaźnik procentowy zawyża obraz strat przy długiej sieci i małej sprzedaży. Na kilometr to ok. 900 m³ rocznie (2,5 m³ na dobę), czyli niewiele jak na 45,63%. | Oceniający może to podnieść. Obok procentów podawać m³ i oprzeć argument na skróceniu zapasu. |
+| W | Mała liczba awarii i duże straty wskazują na ukryte wycieki | Uzasadnia przepływomierze strefowe, a nie samą wymianę rur. |
+| W | Przyczyn nieprawidłowości jakości wody nie znamy; tabela 3.4 zawiera hipotezy | **ZWiK:** pytanie 12. Bez odpowiedzi trudno uzasadnić UV. |
+
 ## C.8. Oceny ryzyka: v6 a rozdział 6.2
 
 Rozdział 6.2 jest napisany. Oceny przeliczono według progów z 6.1, dlatego część wyników jest niższa niż w v6, ale każdą da się obronić danymi.
@@ -273,7 +282,7 @@ Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 |---|---|---|
 | 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
 | 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
-| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 4.1, 5, 6.1 i 6.2: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
+| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 3, 4.1, 5, 6.1 i 6.2: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
 | 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
 | 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
 | 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |

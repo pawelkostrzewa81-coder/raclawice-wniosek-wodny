@@ -1,6 +1,6 @@
 ---
 title: "Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice"
-subtitle: "Wersja robocza – rozdziały 1, 2.1, 4.1, 5, 6.1 i 6.2"
+subtitle: "Wersja robocza – rozdziały 1, 2.1, 3, 4.1, 5, 6.1 i 6.2"
 date: "Grudzień 2026 r."
 lang: pl
 ---
@@ -158,6 +158,168 @@ Pod koniec 2008 r. gmina liczyła 2 541 mieszkańców, na koniec 2021 r. – 2 4
 1. Rozproszona zabudowa i długa sieć zwiększają znaczenie zdalnego nadzoru oraz szybkiego lokalizowania awarii.
 2. Około 378 osób spoza sieci wymaga rozwiązań niezależnych od wodociągu.
 3. Struktura wieku wymaga dostaw wody dostępnych dla osób o ograniczonej sprawności.
+
+# 3. Stan techniczny i zdolność operacyjna
+
+Rozdział pokazuje, w jakim stanie jest dziś system i co gmina wraz z operatorem potrafią zrobić, gdy wystąpi awaria. Opiera się na danych ZWiK w Miechowie, komunikatach spółki, wynikach badań wody i raporcie o stanie gminy.
+
+## 3.1. Bilans wody i straty
+
+**Tabela 3.1. Bilans wody w 2025 r.**
+
+| Pozycja | Rocznie | Na dobę | Źródło |
+|---|---|---|---|
+| Woda wtłoczona do sieci | ok. 167 640 m³ | ok. 459 m³ | Obliczenie |
+| Sprzedaż | 91 146 m³ | 249,7 m³ | ZWiK w Miechowie |
+| **Straty (45,63%)** | **ok. 76 494 m³** | **ok. 210 m³** | Obliczenie |
+
+*Obliczenie: sprzedaż ÷ (1 – 0,4563). Wskaźnik strat podał operator bez wskazania roku i metody; przyjęto, że dotyczy 2025 r.*
+
+Aby dostarczyć odbiorcom 1 m³ wody, trzeba wtłoczyć do sieci 1,84 m³. Na kilometr sieci przypada rocznie około 900 m³ utraconej wody.
+
+**Każdej doby ubywa prawie sześć razy więcej wody, niż wszyscy mieszkańcy potrzebują w kryzysie na poziomie niezbędnym** (210 m³ wobec 35,42 m³). Woda ta jest wydobywana i pompowana, a więc zużywa także energię i zasób.
+
+![**Rysunek 3.1.** Dobowy bilans wody na tle potrzeb kryzysowych](../raporty_i_wykresy/rys_3_1_bilans_wody.png){width=16cm}
+
+### Czego nie wiadomo
+
+- **Gdzie woda ucieka.** Sieci nie podzielono na strefy pomiarowe, więc strat nie można przypisać do systemu ani odcinka.
+- **Ile dokładnie się jej pobiera.** Suma średnich poborów z ujęć podana przez operatora to około 1 287 m³ na dobę, czyli prawie trzykrotnie więcej, niż wynika z bilansu. Jeśli to wartości zmierzone, straty są znacznie wyższe niż 45,63%. Jeśli pochodzą z pozwoleń, bilans jest poprawny.
+- **Jaka część strat to wycieki.** Straty obejmują też wodę do płukania sieci i gaszenia pożarów oraz niedokładność wodomierzy.
+
+Rozstrzygnięcie wymaga odczytów z wodomierzy na ujęciach za lata 2023–2026.
+
+## 3.2. Awarie i przerwy w dostawach
+
+### Wiek i materiał sieci
+
+Wodociągi w gminie budowano w latach 90. XX w., więc najstarsze odcinki mają ponad 30 lat. Niemal cała sieć (83,2 km) jest wykonana z PE i PVC, materiałów odpornych na korozję. Wyjątkiem są 2 km rur stalowych ocynkowanych w Górach Miechowskich. Strategia Rozwoju Gminy ocenia sieć jako będącą „w różnym stanie technicznym” (s. 9). Operator wskazuje też zwężenia i zużyte rurociągi rozdzielcze, bez podania lokalizacji.
+
+### Liczba awarii
+
+**Tabela 3.2. Awarie zgłoszone przez operatora**
+
+| Rok | Awarie sieci | Awarie na 1 km sieci |
+|---|---|---|
+| 2023 | 3 | 0,04 |
+| 2024 | 6 | 0,07 |
+| 2025 | 2 | 0,02 |
+| 2026 | 3 | 0,04 |
+| **Razem** | **14** | **średnio 0,04 rocznie** |
+
+*W 2022 r. operator odnotował ponadto awarie trzech rur wznoszących w studniach. Dane za 2026 r. mogą nie obejmować całego roku.*
+
+Awaryjność jest niska. Nie wyjaśnia ona tak dużych strat, co wskazuje, że woda ucieka głównie **niezauważonymi nieszczelnościami**, a nie podczas zgłaszanych awarii.
+
+### Przebieg i skutki
+
+Zdarzenia z lat 2025–2026 zestawiono w tabeli 5.1. Dla oceny zdolności operacyjnej ważne są cztery ustalenia:
+
+1. **Najdłuższe przerwy trwały kilka dni.** Były to awaria w Kościejowie (według kwestionariusza 4–5 dni) i przerwa w zasilaniu po wichurze (2–3 dni).
+2. **Zwykłe naprawy są sprawne.** Ogłaszane przerwy awaryjne z podanymi godzinami trwały od 2 do 5,5 godziny.
+3. **Także prace planowe wymagają odcięcia odbiorców.** Od kwietnia 2025 r. do września 2026 r. operator ogłosił na terenie gminy co najmniej pięć takich przerw. Najdłuższa, z 14 kwietnia 2025 r., miała trwać 7,5 godziny.
+4. **Skutki sięgają poza miejsce prac.** Przy pracach i awariach w rejonie Dosłońca operator ostrzegał przed spadkami ciśnienia w Miroszowie, Kościejowie i Górce Kościejowskiej.
+
+Dwa ostatnie ustalenia wskazują na brak drugostronnego zasilania: na czas naprawy nie można skierować wody inną drogą.
+
+## 3.3. Jakość wody
+
+Woda pochodzi z ujęć podziemnych i nie wymaga stałego uzdatniania poza dezynfekcją podchlorynem sodu. Badania z początku 2026 r. potwierdzają dobrą jakość zasobu.
+
+**Tabela 3.3. Wybrane wyniki badań wody z 2026 r.**
+
+| Parametr | Racławice, sieć (luty) | Racławice, hydrofornia w Dosłońcu (marzec) | Dziemięrzyce, sieć (luty) | Wartość dopuszczalna |
+|---|---|---|---|---|
+| *Escherichia coli* (jtk/100 ml) | 0 | 0 | 0 | 0 |
+| Bakterie grupy coli (jtk/100 ml) | 0 | 0 | 0 | 0 |
+| Mętność (NTU) | 0,74 | 0,63 | 0,36 | zalecana do 1,0 |
+| Odczyn pH | 7,1 | 7,2 | 7,0 | 6,5–9,5 |
+| Azotany (mg/l) | – | 14,4 | – | 50 |
+| Żelazo (µg/l) | – | 66 | – | 200 |
+| Mangan (µg/l) | – | poniżej 10 | – | 50 |
+| Chlor wolny (mg/l) | – | 0,16 | – | 0,3 |
+
+*Źródło: sprawozdania z badań publikowane przez ZWiK w Miechowie; wartości dopuszczalne według tych sprawozdań. Kreska oznacza, że parametru nie wykazano w zakresie badania podstawowego.*
+
+Mimo to w latach 2025–2026 trzykrotnie stwierdzono nieprawidłowości, każdą w innym systemie.
+
+**Tabela 3.4. Stwierdzone nieprawidłowości**
+
+| System | Rok | Rodzaj | Na co wskazuje |
+|---|---|---|---|
+| Racławice | 2025 | Mikrobiologiczna | Możliwe wtórne zanieczyszczenie w sieci lub zbiorniku albo niewystarczająca dezynfekcja |
+| Dziemięrzyce | 2026 | Mikrobiologiczna | Jak wyżej |
+| Góry Miechowskie | 2026 | Chloraminy | Możliwe przedawkowanie środka lub reakcja chloru ze związkami azotu |
+
+*Źródło: kwestionariusz ZWiK w Miechowie. Przyczyny są hipotezami do potwierdzenia w dokumentacji operatora i sanepidu.*
+
+Zestawienie dobrej jakości zasobu z okresowymi nieprawidłowościami przenosi uwagę z ujęć na **dezynfekcję, zbiorniki i sieć**. Dezynfekcja opiera się na jednej metodzie, a ciągłego pomiaru chloru i mętności nie ma. Wynik badania podstawowego był gotowy po 3 dniach od pobrania próbki. Przez ten czas ewentualne pogorszenie jakości pozostaje niewykryte.
+
+## 3.4. Zasilanie w energię
+
+**Tabela 3.5. Zabezpieczenie energetyczne i zapas wody w systemach**
+
+| System | Stały agregat | SZR i gniazdo | Zbiorniki | Zapas według bilansu | Zapas według poboru z ujęć |
+|---|---|---|---|---|---|
+| Racławice | Brak | Brak | 600 m³ | ok. 53 godziny | ok. 19 godzin |
+| Dziemięrzyce | Brak | Brak | 100 m³ | **ok. 14 godzin** | **ok. 5 godzin** |
+| Góry Miechowskie | Brak | Brak | Nie wykazano | Brak | Brak |
+
+*Obliczenie własne dla pełnych zbiorników. Pobór według bilansu (459 m³ na dobę) rozdzielono między Racławice i Dziemięrzyce proporcjonalnie do średnich poborów podanych przez operatora, po odjęciu 10 m³ na dobę dla Gór Miechowskich. Tę ostatnią wartość musi potwierdzić operator.*
+
+Zapas 700 m³ nie jest wspólny dla całej gminy. **System Dziemięrzyce ma tylko 100 m³, które według obliczeń wyczerpią się najpóźniej po kilkunastu godzinach.** W Górach Miechowskich woda może przestać płynąć zaraz po zaniku napięcia. Zasilanie rezerwowe jest więc najpilniejsze tam, gdzie zapas jest najmniejszy, a nie tylko w największym systemie.
+
+Czas ten może być jeszcze krótszy, jeśli do odbiorców nie da się doprowadzić wody ze zbiorników bez pracy pomp. Możliwość zasilania grawitacyjnego trzeba sprawdzić w każdym obiekcie.
+
+W 2025 r. gmina kupiła mobilny agregat 50 kW z zestawem przyłączeniowym. Obecnie zabezpiecza on co najwyżej jeden obiekt naraz. Przed uznaniem go za rezerwę dla wodociągu trzeba potwierdzić jego przeznaczenie, moc potrzebną do rozruchu pomp i sposób podłączenia.
+
+## 3.5. Monitoring, sterowanie i łączność
+
+**Tabela 3.6. Stan narzędzi nadzoru**
+
+| Narzędzie | Stan | Skutek |
+|---|---|---|
+| System nadzoru (SCADA) i telemetria | Brak | O zatrzymaniu pompy operator może dowiedzieć się od odbiorców |
+| Zdalne sterowanie | Brak, obsługa ręczna | Każda zmiana wymaga dojazdu |
+| Pomiar strefowy | Brak | Nie można wskazać miejsca wycieku |
+| Cyfrowa mapa sieci (GIS) | Brak | Lokalizacja zasuw zależy od dokumentacji papierowej i wiedzy pracowników |
+| Ciągły pomiar jakości wody | Brak | Pogorszenie wykrywa dopiero badanie okresowe |
+| Procedury cyberbezpieczeństwa (NIS2) | Niewdrożone | Trzeba je przygotować przed uruchomieniem zdalnego sterowania |
+| Łączność zapasowa | Brak danych | Do ustalenia |
+
+System działa bez bieżącej informacji. W zwykłym dniu oznacza to niewykryte straty, a w kryzysie brak podstaw do decyzji: ile wody zostało, który obiekt nie pracuje i gdzie skierować agregat lub cysternę.
+
+## 3.6. Środki dystrybucji awaryjnej
+
+**Tabela 3.7. Sprzęt do dostarczania wody poza siecią**
+
+| Sprzęt | Właściciel | Ocena |
+|---|---|---|
+| Przyczepa-cysterna 5 m³ z atestem | Gmina, zakup w 2025 r. | Jedyna w gminie; jeden kurs nie pokrywa dobowych potrzeb fizjologicznych (5,90 m³) |
+| Ciągnik rolniczy 180 KM | Gmina, zakup w 2025 r. | Może ciągnąć cysternę; w kryzysie potrzebny też do innych zadań |
+| Paczkowarka do wody i beczkowóz | ZWiK w Miechowie | Obsługują cały obszar działania spółki |
+| Zbiornik mobilny | ZWiK w Miechowie, w trakcie pozyskiwania | Pojemność i termin nieznane |
+| Punkty szybkiego napełniania cystern | – | Brak przy ujęciach |
+
+Gmina zrobiła w 2025 r. ważny krok, kupując cysternę, ciągnik i agregat. Potrafi dzięki temu zareagować na awarię lokalną. Operator dowiózł też wodę podczas awarii ujęcia Kalina Lisiniec w sierpniu 2026 r.
+
+Możliwości te nie wystarczą przy zdarzeniu obejmującym całą gminę. Poziom niezbędny wymaga 35,42 m³ na dobę, czyli **8 kursów jedynej cysterny**. Bez punktów szybkiego napełniania każdy kurs trwa dłużej, a bez zasilania ujęcia nie ma czym jej napełnić. Gmina nie ma własnego sprzętu do pakowania wody, więc wodę dla osób niesamodzielnych trzeba przelewać do pojemników lub liczyć na operatora.
+
+## 3.7. Ocena stanu systemu
+
+**Tabela 3.8. Podsumowanie**
+
+| Obszar | Ocena | Mocna strona | Główny brak |
+|---|---|---|---|
+| Zasoby wody | Dobry | 149,5 m³/h, dobra jakość zasobu | Brak danych o strefach ochronnych dwóch ujęć |
+| Sieć | Zróżnicowany | Mała liczba awarii, przewaga PE i PVC | Straty 45,63%, brak połączeń zapasowych |
+| Jakość wody | Dobry, niestabilny | Prawidłowe wyniki z początku 2026 r. | Jedna metoda dezynfekcji, brak pomiaru ciągłego |
+| Zbiorniki | Do potwierdzenia | 600 m³ w systemie Racławice | 100 m³ w Dziemięrzycach, brak retencji w Górach Miechowskich |
+| Zasilanie | Niewystarczający | Mobilny agregat 50 kW | Brak stałych agregatów i SZR |
+| Nadzór | Niewystarczający | – | Brak telemetrii, pomiaru strefowego i mapy cyfrowej |
+| Dystrybucja poza siecią | Częściowy | Własna cysterna i ciągnik | Jedna cysterna, brak punktów napełniania |
+
+Gmina ma dostatek dobrej wody. Słabością systemu nie jest zasób, lecz droga od studni do odbiorcy: **zasilanie, szczelność, nadzór i brak rozwiązań zapasowych**.
 
 # 4. Zapotrzebowanie i zdolność dostaw w kryzysie
 
@@ -322,7 +484,7 @@ Wodę podają elektryczne pompy głębinowe i zestawy hydroforowe. Bez prądu us
 
 *Obliczenie własne. Rozbieżność między dwiema wartościami poboru wymaga wyjaśnienia przez operatora.*
 
-**W obu wariantach zapas nie wystarcza na przerwę taką jak w 2025 r.** Założono przy tym pełne zbiorniki i możliwość rozprowadzenia całej wody, więc wynik jest optymistyczny. System Góry Miechowskie nie ma wykazanej retencji i może stracić wodę od razu.
+**W obu wariantach zapas nie wystarcza na przerwę taką jak w 2025 r.** Założono przy tym pełne zbiorniki i możliwość rozprowadzenia całej wody, więc wynik jest optymistyczny. Zapas jest też nierówno rozłożony: w systemie Dziemięrzyce wystarczy na około 5–14 godzin, a w Górach Miechowskich nie wykazano go wcale (tabela 3.5).
 
 ### Obecne zabezpieczenie
 
