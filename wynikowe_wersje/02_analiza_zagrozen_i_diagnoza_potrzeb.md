@@ -1,6 +1,6 @@
 ---
 title: "Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice"
-subtitle: "Wersja robocza – rozdziały 1, 2.1, 3, 4.1, 5, 6.1 i 6.2"
+subtitle: "Wersja robocza – rozdziały 1, 2.1, 3, 4.1, 5, 6.1, 6.2 i 7"
 date: "Grudzień 2026 r."
 lang: pl
 ---
@@ -758,3 +758,112 @@ Wzrost ryzyka cyberataku z 20 do 60 pokazuje, że zdalne sterowanie i jego zabez
 Zdalny nadzór warto wdrażać równolegle z działaniami pierwszej kolejności. Bez pomiaru nie da się ani zlokalizować wycieków, ani wykazać poprawy.
 
 Po uzyskaniu brakujących danych oceny należy przeliczyć tą samą metodą. Ryzyko po wykonaniu działań przedstawi rozdział 9.3.
+
+# 7. Diagnoza potrzeb
+
+Rozdział łączy wyniki trzech poprzednich części: stanu technicznego (rozdz. 3), zagrożeń (rozdz. 5) i ryzyka (rozdz. 6.2). Luka oznacza różnicę między stanem obecnym a stanem, w którym woda dociera do mieszkańców także w kryzysie. Z każdej luki wynika co najmniej jedna potrzeba.
+
+## 7.1. Luki i ich skutki
+
+Rozpoznano dziesięć luk. Nie wynikają one z braku wody, lecz z braku zabezpieczeń na drodze od studni do odbiorcy.
+
+**Tabela 7.1. Luki w systemie zaopatrzenia w wodę**
+
+| Nr | Luka | Dowód | Skutek dla mieszkańców | Powiązane ryzyko (R) |
+|---|---|---|---|---|
+| L1 | Zasilanie rezerwowe | Brak stałych agregatów i SZR w trzech systemach. Jeden mobilny agregat 50 kW o niepotwierdzonej przydatności do pomp | Przerwa w dostawie prądu staje się przerwą w dostawie wody | Brak zasilania (75), brak paliwa (40) |
+| L2 | Szczelność sieci i pomiar strat | Straty 45,63%, brak stref pomiarowych | Zapas skrócony z 2,8 do 1,5 doby | Straty wody (80) |
+| L3 | Zapas wody w mniejszych systemach | Dziemięrzyce: 100 m³. Góry Miechowskie: retencji nie wykazano | Woda kończy się po ok. 5–14 godzinach albo od razu | Brak zasilania (75), awaria ujęcia (48) |
+| L4 | Bieżąca informacja o systemie | Brak telemetrii, zdalnego nadzoru i cyfrowej mapy sieci | Późne wykrycie awarii, dłuższe przerwy | Brak informacji (75) |
+| L5 | Zasilanie z drugiej strony | Awarie w rejonie Dosłońca dotykają kilku miejscowości; Kościejów 4–5 dni bez wody **[czas do potwierdzenia]** | Naprawa odcina całe miejscowości | Długotrwała awaria sieci (48), obszary sąsiednie (27) |
+| L6 | Stabilność jakości wody | Nieprawidłowości w trzech systemach w ciągu dwóch lat, jedna metoda dezynfekcji, brak pomiaru ciągłego | Woda czasowo niezdatna do picia, wykryta po fakcie | Jakość wody (48), opady nawalne (36), skażenie zasobu (40) |
+| L7 | Dostarczanie wody poza siecią | Jedna cysterna 5 m³, brak punktów szybkiego napełniania i własnego sprzętu do pakowania wody | Potrzeba 8 kursów na dobę; ok. 378 osób spoza sieci bez pewnego źródła | Wszystkie ryzyka o skutkach powyżej 24 godzin |
+| L8 | Ochrona obiektów i systemów | Obiekty bez stałej obsługi, brak danych o zabezpieczeniach, niewdrożone procedury NIS2 | Wtargnięcie lub atak mogą pozostać niezauważone | Sabotaż i konflikt (50), cyberatak (20, bez zabezpieczeń w przyszłości 60) |
+| L9 | Stan armatury, hydrantów i zbiorników | Trzy z sześciu zakłóceń w latach 2025–2026 związane z zasuwami; zgłoszona wymiana hydrantów i modernizacja zbiorników; 2 km rur ocynkowanych | Większy obszar wyłączeń, słabsza ochrona przeciwpożarowa | Zwykłe awarie (32), zbiorniki i pożar (30) |
+| L10 | Przygotowanie organizacyjne | Brak danych o zapasie paliwa, łączności zapasowej, zastępstwach, strefach ochronnych i zasadach współpracy w kryzysie | Sprzęt jest, lecz może nie zostać użyty na czas | Brak paliwa lub łączności (40), epidemia (24), migracja (16) |
+
+### Luki, które wzajemnie się pogłębiają
+
+Trzy zależności decydują o tym, że luk nie można usuwać w oderwaniu od siebie:
+
+- **Prąd, zapas i straty (L1, L2, L3).** O tym, jak długo mieszkańcy mają wodę po zaniku napięcia, decydują trzy czynniki: czas uruchomienia zasilania rezerwowego, pojemność zbiorników i tempo, w jakim woda ucieka z sieci.
+- **Pomiar i wycieki (L2, L4).** Bez pomiaru nie wiadomo, które odcinki naprawić. Wymiana rur na podstawie samego wieku lub materiału może nie obniżyć strat.
+- **Nadzór i cyberbezpieczeństwo (L4, L8).** Zdalne sterowanie bez zabezpieczeń zamienia jedno zagrożenie na inne.
+
+### Kogo luki dotykają najbardziej
+
+- **Mieszkańców systemów Dziemięrzyce i Góry Miechowskie** – mają najmniejszy zapas wody.
+- **Mieszkańców miejscowości zasilanych przez Dosłońce** – jedna awaria odcina kilka z nich.
+- **Około 378 osób spoza sieci** – nie skorzystają z poprawy niezawodności wodociągu.
+- **Osób starszych i niesamodzielnych** – mogą nie dotrzeć do punktu wydawania wody. W wieku poprodukcyjnym jest około 530 mieszkańców.
+
+## 7.2. Potrzeby gminy według priorytetów
+
+Kolejność wynika z tabeli 6.7. Priorytet I obejmuje zagrożenia krytyczne i objęte zasadą ostrożności oraz działania, bez których nie da się ich ograniczyć. Dlatego zaliczono do niego także zapas wody w małych systemach i zdalny nadzór.
+
+### Priorytet I. Utrzymanie dostaw przy braku prądu i ograniczenie strat
+
+**Tabela 7.2. Potrzeby o priorytecie I**
+
+| Nr | Potrzeba | Wymagany stan | Luka | Kierunek |
+|---|---|---|---|---|
+| P1 | Zasilanie rezerwowe ujęć i hydroforni | Jednoczesna praca trzech systemów przez co najmniej 3 doby bez zasilania z sieci; samoczynne przełączanie; gniazda do podłączenia agregatu mobilnego | L1 | 8.3 |
+| P2 | Pomiar strefowy i lokalizacja wycieków | Straty znane osobno dla każdego systemu, bilans co najmniej raz w miesiącu | L2 | 8.6 |
+| P3 | Ograniczenie strat | Trwały spadek strat potwierdzony pomiarem; wartość docelową określi rozdział 9.2 | L2 | 8.6 |
+| P4 | Większy zapas wody w małych systemach | Zapas na co najmniej dobę zwykłego poboru; w Dziemięrzycach ok. 177 m³ według bilansu, czyli o ok. 77 m³ więcej niż dziś | L3 | 8.2, 8.6 |
+| P5 | Zdalny nadzór nad obiektami | Bieżące dane o pracy pomp, poziomie wody, przepływie, ciśnieniu i zasilaniu, z alarmem dla dyżurnego; możliwość pracy ręcznej | L4 | 8.4 |
+| P6 | Ochrona obiektów i systemów cyfrowych | Zamknięte i kontrolowane obiekty z sygnalizacją wtargnięcia; zabezpieczenia cyfrowe działające od pierwszego dnia zdalnego nadzoru | L8 | 8.4 |
+
+Liczbę i moc agregatów trzeba ustalić na podstawie bilansu mocy każdego obiektu. Posiadany agregat mobilny może pełnić funkcję rezerwy, jeśli potwierdzi się jego przydatność. Praca przez 3 doby przy pełnym obciążeniu oznacza sześć zbiorników paliwa na agregat o takich parametrach.
+
+Ograniczenie strat działa jak dodatkowy zbiornik. Przykładowo spadek strat z 45,63% do 30% wydłużyłby zapas dla całej gminy z około 1,5 do 2,0 doby i ograniczył roczne straty o około 37 400 m³. To ilustracja zależności, a nie przyjęty cel.
+
+### Priorytet II. Rozwiązania zapasowe i jakość wody
+
+**Tabela 7.3. Potrzeby o priorytecie II**
+
+| Nr | Potrzeba | Wymagany stan | Luka | Kierunek |
+|---|---|---|---|---|
+| P7 | Alternatywne źródła i ogólnodostępne punkty poboru wody | Woda dostępna także dla osób spoza sieci, przy braku prądu i podczas awarii; punkty dostępne dla osób o ograniczonej sprawności | L7 | 8.1 |
+| P8 | Połączenia zapasowe sieci | Możliwość zasilania z drugiego kierunku w rejonie Dosłońca i w Górach Miechowskich, potwierdzona obliczeniami hydraulicznymi | L5 | 8.6 |
+| P9 | Stabilna jakość wody | Usunięte przyczyny nieprawidłowości, ciągły pomiar chloru i mętności, druga bariera dezynfekcji, jeśli wykaże to analiza przyczyn | L6 | 8.2 |
+| P10 | Dystrybucja wody poza siecią | Zdolność wydania co najmniej 35,42 m³ na dobę przez 3 doby: szybkie napełnianie cystern, woda pakowana, dowóz do osób niesamodzielnych | L7 | 8.5 |
+| P11 | Odtworzenie armatury, hydrantów i zbiorników | Sprawne zasuwy pozwalające odciąć krótki odcinek, sprawne hydranty, zbiorniki o potwierdzonym stanie | L9 | 8.2, 8.6 |
+
+Nowy odcinek sieci Góry Miechowskie – Dosłońce o długości około 1,6 km może zaspokoić dwie potrzeby jednocześnie: P4 i P8. Warunkiem jest, aby rzeczywiście połączyła oba systemy i pozwalała podać wodę w potrzebnym kierunku.
+
+### Priorytet III. Gotowość organizacyjna
+
+**Tabela 7.4. Potrzeby o priorytecie III**
+
+| Nr | Potrzeba | Wymagany stan | Luka | Kierunek |
+|---|---|---|---|---|
+| P12 | Plan zaopatrzenia w wodę na czas kryzysu | Lista punktów, tras, odbiorców priorytetowych i osób odpowiedzialnych; ćwiczenia co najmniej raz w roku | L10 | 8.7 |
+| P13 | Porozumienie z operatorem | Zasady użycia agregatu, beczkowozu, paczkowarki i ekip przy zdarzeniu w kilku gminach naraz | L10 | 8.7 |
+| P14 | Paliwo i łączność zapasowa | Paliwo na 3 doby pracy agregatów i transportu; powiadamianie działające bez telefonii komórkowej | L1, L10 | 8.7 |
+| P15 | Ochrona zasobu wody | Ustalony stan stref ochronnych ujęć Racławice i Dziemięrzyce, ocena ryzyka w obszarze zasilania ujęć | L6, L10 | 8.7 |
+| P16 | Cyfrowa mapa i dokumentacja sieci | Położenie rur, zasuw i hydrantów dostępne dla dyżurnego i służb | L4, L10 | 8.4, 8.7 |
+
+Niższy priorytet nie oznacza późniejszego terminu. Większość tych działań kosztuje niewiele i nie wymaga robót budowlanych, dlatego można je zacząć od razu.
+
+### Co można zrobić bez inwestycji
+
+1. Sprawdzić, które pompy może uruchomić posiadany agregat, i przećwiczyć jego podłączenie.
+2. Uzgodnić z operatorem zasady działania w kryzysie.
+3. Zapewnić pierwszeństwo w dostawach paliwa.
+4. Spisać osoby niesamodzielne, które wymagają dowozu wody.
+5. Sprawdzić działanie zasuw w rejonie Dosłońca.
+6. Zebrać odczyty z wodomierzy na ujęciach i obliczyć straty dla każdego systemu.
+
+### Kolejność, której nie należy odwracać
+
+- **Najpierw pomiar, potem wymiana rur.** Wyjątkiem są odcinki, których zły stan jest już potwierdzony.
+- **Zabezpieczenia cyfrowe razem ze zdalnym nadzorem,** nigdy po nim.
+- **Najpierw przyczyna nieprawidłowości jakości wody, potem wybór technologii.**
+- **Najpierw bilans mocy, potem zakup agregatów.**
+
+## 7.3. Podsumowanie diagnozy
+
+Problemem Gminy Racławice nie jest ilość wody, lecz pewność jej dostaw. Gmina musi mieć gwarancję, że woda dotrze do mieszkańców bez prądu, mimo awarii i w odpowiedniej jakości. Wymaga to jednego, spójnego programu działań. Zakup samych agregatów nie zapobiegnie ucieczce wody z sieci, a sama naprawa sieci nie uruchomi pomp podczas przerwy w dostawie prądu.
+
+Kierunki tych działań opisuje rozdział 8.

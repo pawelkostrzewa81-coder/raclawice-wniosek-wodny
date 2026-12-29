@@ -253,6 +253,17 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 | W | Mała liczba awarii i duże straty wskazują na ukryte wycieki | Uzasadnia przepływomierze strefowe, a nie samą wymianę rur. |
 | W | Przyczyn nieprawidłowości jakości wody nie znamy; tabela 3.4 zawiera hipotezy | **ZWiK:** pytanie 12. Bez odpowiedzi trudno uzasadnić UV. |
 
+**Ustalenia z rozdziału 7**
+
+| Potrzeba z rozdziału 7 | Czy jest w 5 modułach gminy | Co z tego wynika |
+|---|---|---|
+| P1 agregaty, P5 nadzór, P8 połączenie sieci, P11 hydranty i zbiorniki, P10 (paczkowarka) | Tak | Diagnoza potwierdza zgłoszony zakres |
+| P2 i P3 pomiar i ograniczenie strat, P4 większy zapas, P6 ochrona, P7 punkty poboru, P9 jakość, P10 (napełnianie cystern) | Nie, czekają na decyzje A1–A5 z pisma do gminy | Bez nich największe ryzyko (straty, 80) nie ma odpowiadającego działania, a dwa składniki kompleksowości zostają bez punktów (B.1) |
+| P12–P16 działania organizacyjne | Nie | Można je wykazać jako działania gminy poza zakresem dofinansowania (B.3) |
+
+- **Liczba 4 agregatów.** Systemy są trzy, a gmina ma już jeden agregat mobilny. Dokument celowo nie podaje liczby, tylko wymaga bilansu mocy. Czwarty trzeba uzasadnić osobnym obiektem, np. hydrofornią oddaloną od ujęcia.
+- **Rury ocynkowane.** Dokument wspomina je w luce L9, lecz nie przesądza wymiany. Potrzebne są dane ZWiK o awariach.
+
 ## C.8. Oceny ryzyka: v6 a rozdział 6.2
 
 Rozdział 6.2 jest napisany. Oceny przeliczono według progów z 6.1, dlatego część wyników jest niższa niż w v6, ale każdą da się obronić danymi.
@@ -282,7 +293,7 @@ Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 |---|---|---|
 | 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
 | 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
-| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 3, 4.1, 5, 6.1 i 6.2: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
+| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 3, 4.1, 5, 6.1, 6.2 i 7: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
 | 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
 | 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
 | 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |
