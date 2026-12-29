@@ -200,7 +200,7 @@ Sieć w Racławicach obsługuje **ZWiK w Miechowie Sp. z o.o.**, dlatego pytania
 | 5 | W | Zdarzenie w Kościejowie: data, liczba osób, sposób dowozu wody | 4–5 dni | 3.2 |
 | 6 | W | Liczba mieszkańców i osób przyłączonych w każdej miejscowości | 2 361 (GUS), 2 391 (ewidencja), 84% | 2.1, 2.3 |
 | 7 | W | Nazwy i adresy obiektów priorytetowych, własne źródła wody i zasilania | Kategorie i liczby osób | 4.2 |
-| 8 | W | Strategia Rozwoju 2022–2030, gminny plan zarządzania kryzysowego, analiza klimatyczna | v6 je cytuje lub wykorzystuje, ale plików brak w repozytorium | 1.4, 5 |
+| 8 | W | Gminny plan zarządzania kryzysowego, analiza klimatyczna | Strategia 2022–2030 już pobrana z BIP; pozostałych plików brak | 5 |
 | 9 | W | Mapy zagrożenia powodziowego dla obiektów wodociągowych | Twierdzenie v6 bez mapy | 5.1 |
 | 10 | W | Potwierdzenie stosowania „Standardu ochrony drzew” | Deklaracja braku wycinki | 10.3 |
 | 11 | Ś | Pogłowie zwierząt gospodarskich (poziom 7,5 dm³ obejmuje ich potrzeby) | – | 4.1 |
@@ -211,12 +211,35 @@ Sieć w Racławicach obsługuje **ZWiK w Miechowie Sp. z o.o.**, dlatego pytania
 | Twierdzenie | Czego brakuje |
 |---|---|
 | Rury ocynkowane mają „podwyższoną awaryjność” | Danych o awariach tego odcinka |
-| Obiekty leżą w strefie wody stuletniej | Mapy; v6 pisze też o braku dużych rzek |
+| Obiekty leżą w strefie wody stuletniej | **Sprzeczne ze Strategią** (s. 64): dla rzek w gminie nie występuje zagrożenie powodziowe. Usunąć, chyba że wykażą to mapy. |
 | Dni upalnych przybędzie o 160%, opadów ekstremalnych o 150–200% | Źródłowej analizy klimatycznej |
 | Wiatr 12–14 m/s powoduje wielodobowe przerwy | To silny, ale nie niszczący wiatr; oprzeć się na zdarzeniu z 2025 r. |
 | Paczkowarka ZWiK może być niedostępna w kryzysie | Stanowiska ZWiK |
 
-## C.6. Kolejność prac
+## C.6. Ustalenia ze strategii gminy (29.12.2026)
+
+Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z gminy/`.
+
+| Waga | Ustalenie | Skutek lub pytanie |
+|---|---|---|
+| K | Plany miejscowe obejmują 10% powierzchni gminy (Strategia 2022–2030, s. 81, stan na 2020 r.) | Zgodność planistyczna odcinka 1,6 km może wymagać decyzji lokalizacyjnej. Zagraża to celowi 6 pkt za przygotowanie. **Gmina:** czy trasa leży w obszarze planu? |
+| K | Kalina Lisiniec i Kalina Rędziny nie należą do 11 miejscowości gminy | **ZWiK:** czy to systemy z terenu gminy Miechów, które zasilają część Racławic? To może wyjaśnić 5 systemów przy 3 ujęciach. |
+| K | Wodociągi powstały w latach 90. XX w. (Strategia 2009–2015, rozdz. 2.6) | Sieć ma ok. 27–36 lat. Częściowo zamyka pytanie o wiek; nadal potrzebne lata budowy odcinków. |
+| W | Ujęcie Dziemięrzyce zasilało 6 wsi, w tym Racławice i Góry Miechowskie (45,1 km), a ujęcie Racławice 5 wsi (37,9 km). Stan z 2009 r. | Gotowy szkic rozdz. 2.3. **ZWiK:** czy układ jest aktualny? Czy Góry Miechowskie mają dziś tylko własną studnię? |
+| W | Strategia: gmina „w pełni zwodociągowana” (s. 9); GUS: 84% | Przyjęto 84%. Sieć jest we wszystkich miejscowościach, ale nie wszyscy z niej korzystają. |
+| W | Tabela głównych inwestycji do 2030 r. (s. 87) nie zawiera wodociągów | Zgodność wykazujemy przez działania ze s. 42–44. Warto rozważyć aktualizację strategii. |
+| W | Strategia wymienia ŚDS w Kościejowie, ale żadnego domu pomocy społecznej | **Gmina:** jaka placówka kryje się pod „Domy opieki / DPS – 69 osób”? |
+| Ś | Długość sieci: 85,0 km (s. 9) i 83,27 km (s. 81); ZWiK: 85,2 km | Przyjęto 85,2 km. |
+
+## C.7. Skutek doprecyzowania metody oceny ryzyka
+
+Rozdział 6.1 ma teraz mierzalne progi, których v6 nie miała. Oceny z v6 trzeba w rozdziale 6.2 przeliczyć:
+
+- **Brak zasilania.** v6 przyjęła P = 4. Udokumentowano jedno zdarzenie (2025 r.), co odpowiada P = 3. Wynik spada ze 100 do **75**, z klasy krytycznej do wysokiej.
+- **Zasada ostrożności** (C = 5 i W = 5) utrzymuje dla tego zdarzenia pierwszą kolejność działań. Obejmuje też sabotaż i konflikt zbrojny (R = 50).
+- **Rejestr przerw w zasilaniu** z ZWiK lub od operatora energetycznego może uzasadnić P = 4, jeśli takie przerwy zdarzają się co najmniej raz w roku.
+
+## C.8. Kolejność prac
 
 Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 
@@ -224,7 +247,7 @@ Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 |---|---|---|
 | 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
 | 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
-| 8.01.2027 | Rozdziały, do których dane już są: 1, 2.1, 4.1 i 6.1 | Redakcja |
+| **Gotowe** (wersja robocza) | Rozdziały 1, 2.1, 4.1 i 6.1: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
 | 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
 | 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
 | 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |
