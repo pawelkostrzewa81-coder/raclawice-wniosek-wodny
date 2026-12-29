@@ -284,6 +284,16 @@ Obie strategie pobrano ze stron publicznych i zapisano w `dane_zrodlowe/dane z g
 | W | Czasy obiegu cysterny (1,5–3 godziny) są założeniem | Sprawdzić przejazdem próbnym; łatwy dowód do dokumentu. |
 | Ś | Brak mapy i schematu systemów | Potrzebne do rozdziału 2.3 i załączników. |
 
+**Ustalenia z rozdziału 9**
+
+- **Dwa warianty są tymczasowe.** Po decyzjach gminy zostawić jeden, zgodny z ostatecznym zakresem, i usunąć gwiazdki z tabel 9.4 i 9.5.
+- **Zakres zgłoszony przez gminę nie wystarcza.** Zostawia cztery wysokie ryzyka, a cyberatak rośnie z 20 do 60. Najpilniejsza jest decyzja o D8 (zabezpieczenia cyfrowe), bo bez niej dokument sam wykazuje wadę zakresu.
+- **Straty 35% to propozycja redakcji,** nie dane ZWiK. Wartość wpisana do formularza jako RCR043 staje się zobowiązaniem. Nie wpisywać jej bez D13 w zakresie i zgody operatora. RCR043 dotyczy tylko sieci objętej działaniami, a tabela 9.6 całej gminy.
+- **RCR041 i PLRO234 nie mają wartości w dokumencie.** RCR041 wymaga liczby odbiorców w systemach. PLRO234 może wymagać mapy GIS lub modelu hydraulicznego (B.5); sam nadzór w tabeli 9.4 go nie zastępuje.
+- **PROG-FEMPR54:** 2 361 osób zakłada zabezpieczenie także osób spoza sieci. Bez D1 opiera się to na dowozie.
+- **Wydajność paczkowarki 500 l/h jest wymaganiem, a nie parametrem oferty.** Sprawdzić przy wycenie; przy mniejszej wydajności przeliczyć tabelę 9.2.
+- **Punkt 6.3 (punkty krytyczne systemu) nie jest napisany.**
+
 ## C.8. Oceny ryzyka: v6 a rozdział 6.2
 
 Rozdział 6.2 jest napisany. Oceny przeliczono według progów z 6.1, dlatego część wyników jest niższa niż w v6, ale każdą da się obronić danymi.
@@ -313,7 +323,7 @@ Daty pośrednie to propozycja, liczona wstecz od końca naboru.
 |---|---|---|
 | 31.12.2026 | Wyjaśnić ocenę ryzyka ujęć (C.1); wysłać pytania z C.2–C.4 | Gmina, ZWiK |
 | 8.01.2027 | Odpowiedzi o wadze K; decyzje o zakresie (B.6) i zleceniu PFU | Gmina, ZWiK |
-| **Gotowe** (wersja robocza) | Rozdziały 1–8: `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
+| **Gotowe** (wersja robocza) | Rozdziały 1–9 (bez 6.3): `02_analiza_zagrozen_i_diagnoza_potrzeb` | Redakcja |
 | 15.01.2027 | Pozostałe odpowiedzi; pełna wersja robocza dokumentu | Gmina, ZWiK, redakcja |
 | 20.01.2027 | Ponowny audyt: brak słów z tabeli A.2, zgodność z Sekcją B, poprawki | Redakcja |
 | 25.01.2027 | Przyjęcie dokumentu przez gminę, komplet załączników | Gmina |

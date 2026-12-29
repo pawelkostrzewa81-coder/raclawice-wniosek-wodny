@@ -1,6 +1,6 @@
 ---
 title: "Analiza zagrożeń i diagnoza potrzeb w zakresie zapewnienia bezpieczeństwa działania systemów wodnych dla Gminy Racławice"
-subtitle: "Wersja robocza – rozdziały 1–8"
+subtitle: "Wersja robocza – rozdziały 1–9 (bez 6.3)"
 date: "Grudzień 2026 r."
 lang: pl
 ---
@@ -1283,3 +1283,182 @@ Działania te można rozpocząć przed inwestycjami.
 4. **Równolegle roboty sieciowe:** nowy odcinek, zbiorniki, hydranty, naprawa wycieków wskazanych przez pomiar.
 
 Każde działanie wynika z potrzeby opisanej w rozdziale 7. Ich łączny wpływ na zdolność dostaw i poziom ryzyka przedstawi rozdział 9.
+
+# 9. Efekty i monitorowanie
+
+Rozdział pokazuje, co zmienią działania z rozdziału 8: ile wody gmina dostarczy w kryzysie, po czym pozna poprawę i jakie ryzyko pozostanie. Efekty podano w dwóch wariantach:
+
+- **podstawowy** – działania planowane i organizacyjne (D3, D6, D7, D10, D12, D14 w zakresie hydrantów, D16),
+- **pełny** – wszystkie działania z tabeli 8.1.
+
+## 9.1. Zdolność dostaw po realizacji
+
+Punktem odniesienia jest poziom niezbędny: 35,42 m³ na dobę przez 3 doby (rozdz. 4.1).
+
+**Tabela 9.1. Scenariusze kryzysowe przed działaniami i po nich**
+
+| Scenariusz | Stan obecny | Wariant podstawowy | Wariant pełny |
+|---|---|---|---|
+| A. Brak zasilania, 3 doby | Niewystarczająca | **Wystarczająca** dla osób z sieci | **Wystarczająca** także dla osób spoza sieci |
+| B. Skażenie głównego systemu | Niepewna | **Wystarczająca**, jeśli obieg cysterny trwa do 2 godzin | **Wystarczająca**, z niezależnym źródłem i punktami poboru |
+| C. Awaria w rejonie Dosłońca | Wystarczająca przy sprawnej cysternie | Wystarczająca, krótsza przerwa | Wystarczająca, mniejszy obszar wyłączenia |
+
+### Scenariusz A: sieć działa mimo braku prądu
+
+Agregaty utrzymują pracę ujęć i hydroforni. Do sieci może nadal trafiać około 459 m³ wody na dobę, czyli prawie 13 razy więcej, niż wynosi potrzeba kryzysowa. Mieszkańcy korzystają z własnych kranów, a zapas w zbiornikach pozostaje rezerwą.
+
+Warunkiem są właściwy dobór mocy i dostawy paliwa przez całe 3 doby. Około 378 osób spoza sieci potrzebuje w tym czasie 5,67 m³ wody na dobę. W wariancie pełnym zapewniają ją punkty poboru, a w podstawowym trzeba ją dowieźć: wystarczą 2 kursy cysterny.
+
+### Scenariusz B: dwie drogi dostarczania wody
+
+Paczkowarka o wydajności 500 opakowań litrowych na godzinę przygotuje w ciągu 12 godzin 6 m³ wody. Rozwiozą ją inne pojazdy niż cysterna, więc obie ilości można zsumować.
+
+**Tabela 9.2. Dostawy poza siecią w ciągu 12 godzin**
+
+| Czas obiegu cysterny | Cysterna | Woda pakowana | Razem | Poziom niezbędny (35,42 m³) |
+|---|---|---|---|---|
+| 1,5 godziny | 40 m³ | 6 m³ | 46 m³ | Osiągnięty, także z ewakuowanymi (43,67 m³) |
+| 2 godziny | 30 m³ | 6 m³ | 36 m³ | Osiągnięty, bez zapasu |
+| 3 godziny | 20 m³ | 6 m³ | 26 m³ | Nieosiągnięty; osiągnięty poziom minimalny |
+
+*Obliczenie własne. Wydajność paczkowarki jest wymaganiem z działania D10, a czasy obiegu trzeba sprawdzić podczas ćwiczeń.*
+
+Bez paczkowarki obieg musiałby trwać najwyżej 1,5 godziny. **Dzięki niej wystarczą 2 godziny**, a awaria cysterny nie przerywa całkowicie dostaw: 6 m³ wody pakowanej pokrywa poziom fizjologiczny wszystkich mieszkańców (5,90 m³).
+
+Punkty szybkiego napełniania i poboru skracają obieg i zmniejszają ilość wody do rozwiezienia. Źródło awaryjne usuwa ostatnią słabość: zależność od jednego sprawnego systemu.
+
+### Liczba zabezpieczonych mieszkańców
+
+**Tabela 9.3. Mieszkańcy z zapewnioną wodą na poziomie niezbędnym**
+
+| Grupa | Liczba osób | Sposób zabezpieczenia |
+|---|---|---|
+| Przyłączeni do sieci | ok. 1 983 | Zasilanie rezerwowe; przy skażeniu cysterna i woda pakowana |
+| Spoza sieci | ok. 378 | Punkty poboru lub dowóz |
+| **Razem** | **2 361** | **35,42 m³ na dobę** |
+
+## 9.2. Wskaźniki i monitorowanie
+
+Wskaźniki pokazują osobno, co wykonano i co się dzięki temu poprawiło.
+
+**Tabela 9.4. Wskaźniki wykonania**
+
+| Wskaźnik | Działanie | Obecnie | Docelowo |
+|---|---|---|---|
+| Długość wybudowanej sieci wodociągowej | D12 | 0 km | ok. 1,6 km |
+| Liczba systemów zasilania awaryjnego przy obiektach wodociągowych | D6 | 0 | 4 |
+| Liczba obiektów objętych zdalnym nadzorem | D7 | 0 | 3 |
+| Liczba zmodernizowanych zbiorników | D3 | 0 | 3 |
+| Liczba automatycznych paczkowarek gminy | D10 | 0 | 1 |
+| Liczba wymienionych hydrantów | D14 | 0 | Po przeglądzie |
+| Systemy z bilansem wody prowadzonym co miesiąc | D13* | 0 | 3 |
+| Liczba ogólnodostępnych punktów poboru | D1* | 0 | Co najmniej 3 |
+| Dodatkowa pojemność zbiorników w Dziemięrzycach | D4* | 0 m³ | Co najmniej 77 m³ |
+| Cyfrowa mapa sieci | D16 | Brak | 1, aktualizowana |
+
+*Gwiazdka: działanie do decyzji gminy.*
+
+**Tabela 9.5. Wskaźniki efektu**
+
+| Wskaźnik | Obecnie | Docelowo | Sposób pomiaru |
+|---|---|---|---|
+| Systemy zdolne pracować bez sieci energetycznej przez 3 doby | 0 | 3 | Próba pod obciążeniem i dokumenty dostaw paliwa |
+| Ludność zabezpieczona dostawami wody w kryzysie | Brak potwierdzonej zdolności dla całej gminy | 2 361 osób | Obliczenie z rozdz. 9.1 potwierdzone ćwiczeniem |
+| Zapas wody w Dziemięrzycach | ok. 14 godzin | Co najmniej 24 godziny* | Pojemność zbiorników ÷ zmierzony pobór |
+| Roczne straty wody | ok. 76 500 m³ (45,63%) | ok. 49 100 m³ (35%)* | Woda wtłoczona minus sprzedana i zużyta na cele własne |
+| Czas od awarii pompy do alarmu | Niemierzony | Do 15 minut | Dziennik zdarzeń systemu nadzoru |
+| Czas obiegu cysterny | Niemierzony | Do 2 godzin | Ćwiczenie |
+| Nieprawidłowości w badaniach wody | 3 w latach 2025–2026 | 0 w roku | Sprawozdania z badań |
+| Ćwiczenia zaopatrzenia awaryjnego | Brak danych | Co najmniej 1 w roku | Protokół |
+
+*Gwiazdka: wymaga działań do decyzji gminy (D4, D13).*
+
+> **[DO POTWIERDZENIA]** Wartości docelowe strat, czasu alarmu i czasu obiegu cysterny są propozycją. Powinny je zatwierdzić gmina i operator.
+
+### Dlaczego 35% strat
+
+Przy obecnej sprzedaży (91 146 m³ rocznie) zmniejszenie strat dałoby następujące skutki:
+
+**Tabela 9.6. Warianty ograniczenia strat**
+
+| Poziom strat | Straty rocznie | Oszczędność rocznie | Zapas w zbiornikach (700 m³) |
+|---|---|---|---|
+| 45,63% (obecnie) | ok. 76 500 m³ | – | 1,52 doby |
+| 40% | ok. 60 800 m³ | ok. 15 700 m³ | 1,68 doby |
+| **35%** | **ok. 49 100 m³** | **ok. 27 400 m³** | **1,82 doby** |
+| 30% | ok. 39 100 m³ | ok. 37 400 m³ | 1,96 doby |
+
+Poziom 35% wymaga usunięcia wycieków o łącznej wielkości około 75 m³ na dobę, czyli około 3 m³ na godzinę. Można do tego dojść, naprawiając najpierw największe nieszczelności, bez wymiany całej sieci. Dalsza poprawa jest możliwa, lecz jej koszt da się ocenić dopiero po pomiarach.
+
+Cel obowiązuje pod dwoma warunkami:
+
+1. **Najpierw wiarygodny punkt wyjścia.** Pierwszy rok pomiarów zastąpi obecną wartość, opartą na niepotwierdzonym wskaźniku. Jeśli się od niej różni, cel należy przeliczyć.
+2. **Wykonanie działania D13.** Bez pomiaru strefowego i naprawy wycieków nie ma podstaw, by obiecywać określony spadek strat.
+
+Straty należy porównywać w **m³ rocznie i na kilometr sieci**. Sam procent zmienia się także wtedy, gdy rośnie lub maleje sprzedaż.
+
+### Kto i kiedy sprawdza postępy
+
+**Tabela 9.7. Monitorowanie**
+
+| Częstotliwość | Co się sprawdza | Kto |
+|---|---|---|
+| Na bieżąco | Alarmy, praca pomp, poziom wody, ciśnienie | Operator, podgląd gminy |
+| Co miesiąc | Bilans wody w systemach, próba agregatów, zapas paliwa | Operator, gmina |
+| Co rok | Wszystkie wskaźniki, ćwiczenie, wyniki badań wody | Gmina z operatorem |
+| Po poważnej awarii, nie rzadziej niż co 6 lat | Ocena ryzyka i aktualizacja dokumentu | Gmina z operatorem |
+
+Wyniki roczne warto włączać do raportu o stanie gminy, aby poznali je radni i mieszkańcy. Jeśli wskaźnik nie poprawia się przez dwa kolejne lata, gmina i operator ustalają przyczynę i korygują działania.
+
+## 9.3. Ryzyko po realizacji
+
+Ryzyko obliczono metodą z rozdziału 6.1. Działania zmniejszają głównie podatność (W). Prawdopodobieństwo wichury czy konfliktu nie zależy od gminy, dlatego pozostaje bez zmian.
+
+**Tabela 9.8. Ryzyko przed działaniami i po nich: R (P×C×W)**
+
+| Zagrożenie | Obecnie | Wariant podstawowy | Wariant pełny | Co zmienia ocenę |
+|---|---|---|---|---|
+| Straty wody | 80 (5×4×4) | 45 (5×3×3) | 30 (5×3×2) | Agregaty: zapas w zbiornikach przestaje decydować o ciągłości dostaw (C). Nadzór wykrywa duże wycieki, a pomiar strefowy je lokalizuje (W). |
+| Brak zasilania, silny wiatr | 75 (3×5×5) | 30 (3×5×2) | 30 (3×5×2) | Stałe agregaty, samoczynne przełączanie i agregat mobilny w rezerwie. |
+| Brak bieżącej informacji o systemie | 75 (5×3×5) | 24 (4×3×2) | 24 (4×3×2) | Zdalny nadzór i mapa sieci. Pozostają awarie czujników i łączności. |
+| Sabotaż, działania hybrydowe, konflikt | 50 (2×5×5) | 40 (2×5×4) | 30 (2×5×3) | Podstawowy: zasilanie rezerwowe i plan. Pełny: także ochrona obiektów. |
+| Długotrwała awaria sieci | 48 (3×4×4) | 36 (3×4×3) | 24 (3×4×2) | Podstawowy: nowe połączenie i nadzór. Pełny: także zasuwy, większy zapas i szybki dowóz. |
+| Awaria ujęcia lub rury wznoszącej | 48 (3×4×4) | 36 (3×4×3) | 24 (3×4×2) | Podstawowy: połączenie systemów. Pełny: także źródło awaryjne i większy zapas. |
+| Pogorszenie jakości wody | 48 (4×4×3) | 48 (4×4×3) | 32 (4×4×2) | Podstawowy: brak pomiaru ciągłego, ocena bez zmian. Pełny: pomiar jakości i druga bariera dezynfekcji. |
+| Skażenie zasobu | 40 (2×5×4) | 30 (2×5×3) | 20 (2×5×2) | Podstawowy: ochrona stref i woda pakowana. Pełny: także źródło awaryjne. |
+| Brak paliwa lub łączności | 40 (2×4×5) | 24 (2×4×3) | 24 (2×4×3) | Zapas paliwa, umowa na dostawy i łączność radiowa. |
+| Opady nawalne i spływ | 36 (3×4×3) | 36 (3×4×3) | 24 (3×4×2) | Pełny: szybkie wykrycie zmętnienia i lepiej zabezpieczone obiekty. |
+| Awarie sieci i armatury (zwykłe) | 32 (4×2×4) | 24 (4×2×3) | 16 (4×2×2) | Podstawowy: nowe hydranty i nadzór. Pełny: także zasuwy i lokalizacja wycieków. |
+| Uszkodzenie zbiorników, pożar | 30 (2×5×3) | 20 (2×5×2) | 20 (2×5×2) | Modernizacja zbiorników i hydrantów. |
+| Susza i upał | 27 (3×3×3) | 27 (3×3×3) | 18 (3×3×2) | Pełny: mniejsze straty i źródło awaryjne. |
+| Zagrożenia z obszarów sąsiednich | 27 (3×3×3) | 18 (3×3×2) | 18 (3×3×2) | Połączenie z systemem Racławice i porozumienie z operatorem. |
+| Epidemia, brak pracowników | 24 (2×3×4) | 18 (2×3×3) | 18 (2×3×3) | Zdalny nadzór i przeszkolone osoby z OSP i gminy. |
+| Cyberatak | 20 (2×2×5) | 60 (3×4×5) | 24 (3×4×2) | Podstawowy: zdalne sterowanie bez zabezpieczeń zwiększa ryzyko. Pełny: zabezpieczenia i tryb ręczny. |
+| Masowa migracja | 16 (2×2×4) | 12 (2×2×3) | 8 (2×2×2) | Podstawowy: paczkowarka i plan. Pełny: także punkty poboru i szybkie napełnianie. |
+
+*Źródło: ocena własna. Wyniki po realizacji są prognozą i wymagają sprawdzenia po uruchomieniu urządzeń.*
+
+**Tabela 9.9. Liczba zagrożeń w klasach ryzyka**
+
+| Klasa | Obecnie | Wariant podstawowy | Wariant pełny |
+|---|---|---|---|
+| Krytyczne | 1 | 0 | 0 |
+| Wysokie | 8 | 4 | 0 |
+| Średnie | 8 | 12 | 16 |
+| Niskie | 0 | 1 | 1 |
+
+![**Rysunek 9.1.** Ryzyko obecnie i po wykonaniu wszystkich działań](../raporty_i_wykresy/rys_9_1_ryzyko_przed_i_po.png){width=16cm}
+
+### Co wynika z porównania
+
+**Oba warianty usuwają ryzyko krytyczne.** Najbardziej spada ryzyko braku informacji (z 75 do 24) oraz braku zasilania (z 75 do 30).
+
+**Wariant podstawowy pozostawia cztery wysokie ryzyka:** cyberatak (60), pogorszenie jakości wody (48), straty (45) i sabotaż (40). Każde ma odpowiedź w działaniach oczekujących na decyzję: D8, D5, D13 i D9.
+
+**Zdalny nadzór bez zabezpieczeń tworzy nowe zagrożenie.** Ryzyko cyberataku rośnie wtedy z 20 do 60. Nawet w wariancie pełnym wynosi 24, czyli nieco więcej niż dziś. To uzasadniony koszt szybszego wykrywania awarii, pod warunkiem że działania D7 i D8 są wykonywane razem.
+
+**Wariant pełny nie pozostawia wysokich ryzyk.** Najwyższe wyniki mają wtedy pogorszenie jakości wody (32) oraz straty, brak zasilania i sabotaż (po 30). Wymagają stałego nadzoru, regularnych prób i utrzymania urządzeń.
+
+### Warunki utrzymania efektu
+
+Prognoza zakłada, że agregaty są co miesiąc sprawdzane, paliwo jest dostępne, alarmy ktoś odbiera przez całą dobę, a obsługa potrafi przejść na sterowanie ręczne. Jeśli któryś z tych warunków nie jest spełniony, podatność trzeba ocenić wyżej. Zasady utrzymania opisuje rozdział 11.3.
