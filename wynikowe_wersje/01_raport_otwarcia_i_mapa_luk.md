@@ -147,7 +147,7 @@ Sieć w Racławicach obsługuje **ZWiK w Miechowie Sp. z o.o.**, dlatego pytania
 | Termin | Sprawa | Pytanie |
 |---|---|---|
 | **31.12.2026** | Pierwsza ocena ryzyka obszaru zasilania ujęć (Dz.U. 2026 poz. 605). Termin podano za opracowaniami z `dane_zrodlowe/`, do potwierdzenia w ustawie. | **ZWiK:** czy ocena powstała i czy ją przekazano? Prosimy o kopię. |
-| **29.01.2027** | Koniec naboru, wydłużony z 17.12.2026 uchwałą ZWM nr 2656/26 z 1.12.2026. Regulamin w `dane_zrodlowe/` podaje jeszcze starą datę. | **Gmina:** kiedy zapadną decyzje o zakresie (B.6) i czy PFU może powstać przed tym terminem? |
+| **29.01.2027, godz. 15:00** | Koniec naboru, wydłużony z 17.12.2026 uchwałą ZWM nr 2656/26 z 1.12.2026. Kryteria i pozostałe zapisy regulaminu bez zmian. | **Gmina:** kiedy zapadną decyzje o zakresie (B.6) i czy PFU może powstać przed tym terminem? |
 
 ## C.2. Rozbieżności do wyjaśnienia
 

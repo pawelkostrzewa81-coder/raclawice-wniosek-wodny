@@ -9,7 +9,7 @@ Weryfikacja, rozbudowa, uaktualnienie i profesjonalne przeredagowanie dokumentu 
 - **Rozdzielenie dokumentów**: Dokument główny powstaje w `wynikowe_wersje/`, natomiast wszelkie odniesienia do konkursu, listy luk i kryteriów punktowych trafiają wyłącznie do raportów wewnętrznych (np. `01_raport_otwarcia_i_mapa_luk.md`).
 
 ## Terminy Naboru (informacja wewnętrzna – nie umieszczać w dokumencie głównym)
-- **Termin składania wniosków: 29 stycznia 2027 r.** Wydłużony z 17 grudnia 2026 r. Uchwałą Nr 2656/26 Zarządu Województwa Małopolskiego z dnia 1 grudnia 2026 r. Data 17.12.2026 w regulaminie z `dane_zrodlowe/` jest nieaktualna.
+- **Termin składania wniosków: 29 stycznia 2027 r., godz. 15:00** (System IGA). Wydłużony z 17 grudnia 2026 r. Uchwałą Nr 2656/26 Zarządu Województwa Małopolskiego z dnia 1 grudnia 2026 r. Data 17.12.2026 w regulaminie z `dane_zrodlowe/` jest nieaktualna; pozostałe zapisy regulaminu się nie zmieniły.
 
 ## Standardy i Styl Dokumentu
 - **Język**: Profesjonalny język techniczno-urzędowy i inżynierii środowiska.
